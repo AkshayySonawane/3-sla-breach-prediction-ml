@@ -1,0 +1,16 @@
+SLA Breach Prediction - Model Performance
+=============================================
+
+Accuracy : 0.768
+Precision: 0.774
+Recall   : 0.757
+F1 Score : 0.765
+
+              precision    recall  f1-score   support
+
+  Within SLA       0.76      0.78      0.77       226
+    Breached       0.77      0.76      0.77       226
+
+    accuracy                           0.77       452
+   macro avg       0.77      0.77      0.77       452
+weighted avg       0.77      0.77      0.77       452

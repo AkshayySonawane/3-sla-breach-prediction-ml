@@ -1,0 +1,2260 @@
+Ticket ID,Date Created,Hour Created,Day of Week,Department,Priority,Location,Agent,Agent Workload,SLA Target (hrs),Resolution Hours,Within SLA
+TCK-8001,2025-01-01,16,Wednesday,Hardware,Medium,Mumbai,A. Sonavane,0,24,5.47,Yes
+TCK-8002,2025-01-01,9,Wednesday,Hardware,Low,Hyderabad,P. Deshmukh,0,48,17.11,Yes
+TCK-8003,2025-01-01,11,Wednesday,Cloud Support,Medium,Remote - US Client,A. Sonavane,1,24,1.25,Yes
+TCK-8004,2025-01-01,16,Wednesday,Cloud Support,Medium,Pune,A. Sonavane,1,24,17.49,Yes
+TCK-8005,2025-01-01,17,Wednesday,Software,Medium,Remote - US Client,A. Sonavane,2,24,5.36,Yes
+TCK-8006,2025-01-01,9,Wednesday,Cloud Support,Medium,Pune,S. Iyer,0,24,18.93,Yes
+TCK-8007,2025-01-01,15,Wednesday,Networking,Medium,Remote - US Client,R. Kulkarni,0,24,16.51,Yes
+TCK-8008,2025-01-01,11,Wednesday,Cloud Support,Critical,Bengaluru,S. Iyer,0,4,3.06,Yes
+TCK-8009,2025-01-01,15,Wednesday,Hardware,Low,Bengaluru,M. Nair,0,48,25.96,Yes
+TCK-8010,2025-01-01,20,Wednesday,Networking,Low,Hyderabad,R. Kulkarni,0,48,11.45,Yes
+TCK-8011,2025-01-02,16,Thursday,Access Management,Low,Mumbai,J. Verma,0,48,2.13,Yes
+TCK-8012,2025-01-02,15,Thursday,Software,Medium,Remote - US Client,J. Verma,0,24,13.76,Yes
+TCK-8013,2025-01-02,18,Thursday,Networking,Critical,Hyderabad,K. Shah,0,4,0.54,Yes
+TCK-8014,2025-01-02,19,Thursday,Cloud Support,Critical,Hyderabad,S. Iyer,1,4,2.21,Yes
+TCK-8015,2025-01-02,10,Thursday,Software,Low,Hyderabad,S. Iyer,1,48,35.41,Yes
+TCK-8016,2025-01-02,14,Thursday,Software,Low,Pune,P. Deshmukh,0,48,6.83,Yes
+TCK-8017,2025-01-02,16,Thursday,Access Management,Low,Hyderabad,P. Deshmukh,1,48,20.2,Yes
+TCK-8018,2025-01-02,18,Thursday,Cloud Support,Low,Hyderabad,S. Iyer,1,48,24.9,Yes
+TCK-8019,2025-01-02,11,Thursday,Hardware,Low,Pune,R. Kulkarni,0,48,7.3,Yes
+TCK-8020,2025-01-02,14,Thursday,Hardware,Low,Mumbai,R. Kulkarni,1,48,9.59,Yes
+TCK-8021,2025-01-02,16,Thursday,Cloud Support,Medium,Pune,K. Shah,0,24,14.11,Yes
+TCK-8022,2025-01-02,14,Thursday,Access Management,High,Remote - US Client,P. Deshmukh,1,8,1.73,Yes
+TCK-8023,2025-01-03,9,Friday,Access Management,Medium,Mumbai,R. Kulkarni,1,24,3.9,Yes
+TCK-8024,2025-01-03,10,Friday,Cloud Support,Low,Mumbai,M. Nair,0,48,10.46,Yes
+TCK-8025,2025-01-03,11,Friday,Software,Medium,Mumbai,J. Verma,0,24,21.39,Yes
+TCK-8026,2025-01-03,9,Friday,Software,Medium,Hyderabad,A. Sonavane,2,24,20.51,Yes
+TCK-8027,2025-01-03,10,Friday,Access Management,Medium,Bengaluru,A. Sonavane,3,24,2.98,Yes
+TCK-8028,2025-01-03,13,Friday,Hardware,Medium,Pune,M. Nair,0,24,13.28,Yes
+TCK-8029,2025-01-04,9,Saturday,Networking,High,Bengaluru,K. Shah,1,8,3.42,Yes
+TCK-8030,2025-01-04,16,Saturday,Hardware,Medium,Pune,M. Nair,0,24,1.19,Yes
+TCK-8031,2025-01-04,20,Saturday,Software,Medium,Remote - US Client,J. Verma,0,24,6.1,Yes
+TCK-8032,2025-01-04,16,Saturday,Access Management,High,Pune,R. Kulkarni,1,8,5.12,Yes
+TCK-8033,2025-01-05,12,Sunday,Networking,Critical,Bengaluru,P. Deshmukh,1,4,0.56,Yes
+TCK-8034,2025-01-05,11,Sunday,Software,Critical,Bengaluru,A. Sonavane,3,4,3.66,Yes
+TCK-8035,2025-01-05,17,Sunday,Access Management,Low,Pune,P. Deshmukh,1,48,13.38,Yes
+TCK-8036,2025-01-05,18,Sunday,Software,High,Mumbai,J. Verma,1,8,2.97,Yes
+TCK-8037,2025-01-05,10,Sunday,Access Management,High,Pune,P. Deshmukh,1,8,7.24,Yes
+TCK-8038,2025-01-06,10,Monday,Access Management,Medium,Mumbai,K. Shah,1,24,3.61,Yes
+TCK-8039,2025-01-06,20,Monday,Hardware,Low,Remote - US Client,P. Deshmukh,1,48,6.39,Yes
+TCK-8040,2025-01-06,16,Monday,Access Management,Medium,Bengaluru,R. Kulkarni,1,24,11.03,Yes
+TCK-8041,2025-01-06,19,Monday,Networking,Low,Mumbai,M. Nair,1,48,14.63,Yes
+TCK-8042,2025-01-06,16,Monday,Hardware,Low,Pune,S. Iyer,2,48,14.88,Yes
+TCK-8043,2025-01-06,10,Monday,Cloud Support,Low,Remote - US Client,P. Deshmukh,1,48,26.78,Yes
+TCK-8044,2025-01-06,16,Monday,Cloud Support,High,Remote - US Client,P. Deshmukh,2,8,7.25,Yes
+TCK-8045,2025-01-06,15,Monday,Hardware,Medium,Mumbai,J. Verma,1,24,9.75,Yes
+TCK-8046,2025-01-06,19,Monday,Hardware,Low,Hyderabad,M. Nair,2,48,2.48,Yes
+TCK-8047,2025-01-06,16,Monday,Networking,Low,Remote - US Client,M. Nair,2,48,17.32,Yes
+TCK-8048,2025-01-06,20,Monday,Networking,Low,Bengaluru,A. Sonavane,3,48,38.96,Yes
+TCK-8049,2025-01-06,13,Monday,Access Management,Medium,Mumbai,P. Deshmukh,2,24,10.15,Yes
+TCK-8050,2025-01-06,15,Monday,Software,Medium,Remote - US Client,J. Verma,2,24,1.86,Yes
+TCK-8051,2025-01-06,11,Monday,Hardware,Medium,Bengaluru,M. Nair,3,24,6.07,Yes
+TCK-8052,2025-01-06,9,Monday,Access Management,Low,Pune,P. Deshmukh,2,48,10.73,Yes
+TCK-8053,2025-01-06,18,Monday,Software,High,Pune,K. Shah,1,8,2.99,Yes
+TCK-8054,2025-01-07,15,Tuesday,Hardware,High,Mumbai,P. Deshmukh,2,8,2.76,Yes
+TCK-8055,2025-01-07,14,Tuesday,Hardware,Low,Hyderabad,M. Nair,3,48,30.76,Yes
+TCK-8056,2025-01-07,15,Tuesday,Software,Low,Remote - US Client,P. Deshmukh,2,48,32.93,Yes
+TCK-8057,2025-01-07,16,Tuesday,Access Management,Low,Remote - US Client,S. Iyer,2,48,2.52,Yes
+TCK-8058,2025-01-07,12,Tuesday,Hardware,Critical,Mumbai,A. Sonavane,3,4,0.98,Yes
+TCK-8059,2025-01-07,14,Tuesday,Hardware,Low,Pune,J. Verma,2,48,37.58,Yes
+TCK-8060,2025-01-07,15,Tuesday,Access Management,Low,Remote - US Client,M. Nair,3,48,39.99,Yes
+TCK-8061,2025-01-07,9,Tuesday,Networking,Low,Pune,P. Deshmukh,3,48,36.06,Yes
+TCK-8062,2025-01-07,12,Tuesday,Software,Low,Pune,A. Sonavane,3,48,8.49,Yes
+TCK-8063,2025-01-07,12,Tuesday,Access Management,Low,Remote - US Client,P. Deshmukh,3,48,31.75,Yes
+TCK-8064,2025-01-07,10,Tuesday,Networking,Critical,Bengaluru,A. Sonavane,4,4,0.75,Yes
+TCK-8065,2025-01-07,11,Tuesday,Software,Medium,Remote - US Client,J. Verma,3,24,15.56,Yes
+TCK-8066,2025-01-08,8,Wednesday,Networking,Critical,Mumbai,A. Sonavane,4,4,1.23,Yes
+TCK-8067,2025-01-08,11,Wednesday,Cloud Support,Critical,Remote - US Client,P. Deshmukh,4,4,3.27,Yes
+TCK-8068,2025-01-08,14,Wednesday,Access Management,Medium,Remote - US Client,J. Verma,3,24,19.31,Yes
+TCK-8069,2025-01-08,11,Wednesday,Software,Medium,Pune,S. Iyer,3,24,10.92,Yes
+TCK-8070,2025-01-08,10,Wednesday,Access Management,Critical,Mumbai,J. Verma,4,4,2.89,Yes
+TCK-8071,2025-01-08,18,Wednesday,Software,Medium,Mumbai,A. Sonavane,5,24,21.57,Yes
+TCK-8072,2025-01-08,15,Wednesday,Software,Medium,Bengaluru,A. Sonavane,6,24,20.42,Yes
+TCK-8073,2025-01-08,13,Wednesday,Software,Medium,Bengaluru,S. Iyer,4,24,14.94,Yes
+TCK-8074,2025-01-08,13,Wednesday,Software,Low,Pune,A. Sonavane,6,48,28.28,Yes
+TCK-8075,2025-01-08,16,Wednesday,Access Management,Low,Pune,R. Kulkarni,1,48,16.6,Yes
+TCK-8076,2025-01-09,12,Thursday,Access Management,Medium,Hyderabad,A. Sonavane,6,24,15.74,Yes
+TCK-8077,2025-01-09,20,Thursday,Hardware,Low,Remote - US Client,J. Verma,4,48,6.85,Yes
+TCK-8078,2025-01-09,15,Thursday,Cloud Support,Medium,Bengaluru,K. Shah,2,24,10.71,Yes
+TCK-8079,2025-01-09,19,Thursday,Cloud Support,Medium,Mumbai,J. Verma,5,24,2.4,Yes
+TCK-8080,2025-01-09,16,Thursday,Cloud Support,Low,Remote - US Client,J. Verma,6,48,4.65,Yes
+TCK-8081,2025-01-09,19,Thursday,Networking,High,Remote - US Client,J. Verma,6,8,5.24,Yes
+TCK-8082,2025-01-09,14,Thursday,Networking,Low,Bengaluru,A. Sonavane,6,48,19.72,Yes
+TCK-8083,2025-01-10,11,Friday,Networking,Medium,Remote - US Client,K. Shah,2,24,5.13,Yes
+TCK-8084,2025-01-10,16,Friday,Cloud Support,High,Mumbai,K. Shah,3,8,7.24,Yes
+TCK-8085,2025-01-10,12,Friday,Access Management,Low,Mumbai,J. Verma,6,48,13.6,Yes
+TCK-8086,2025-01-10,15,Friday,Access Management,Medium,Hyderabad,A. Sonavane,7,24,12.53,Yes
+TCK-8087,2025-01-10,18,Friday,Software,High,Remote - US Client,K. Shah,3,8,3.98,Yes
+TCK-8088,2025-01-10,15,Friday,Software,Medium,Pune,A. Sonavane,8,24,4.62,Yes
+TCK-8089,2025-01-10,11,Friday,Software,Critical,Mumbai,K. Shah,3,4,3.78,Yes
+TCK-8090,2025-01-10,11,Friday,Access Management,Medium,Mumbai,M. Nair,4,24,17.41,Yes
+TCK-8091,2025-01-10,15,Friday,Networking,Critical,Mumbai,S. Iyer,4,4,3.44,Yes
+TCK-8092,2025-01-10,17,Friday,Software,Medium,Pune,A. Sonavane,8,24,7.18,Yes
+TCK-8093,2025-01-10,17,Friday,Cloud Support,Low,Bengaluru,R. Kulkarni,2,48,41.58,Yes
+TCK-8094,2025-01-10,8,Friday,Software,Low,Hyderabad,P. Deshmukh,5,48,41.54,Yes
+TCK-8095,2025-01-10,19,Friday,Access Management,Medium,Hyderabad,S. Iyer,5,24,21.5,Yes
+TCK-8096,2025-01-11,14,Saturday,Networking,Low,Bengaluru,J. Verma,6,48,8.52,Yes
+TCK-8097,2025-01-11,13,Saturday,Hardware,High,Bengaluru,S. Iyer,5,8,1.61,Yes
+TCK-8098,2025-01-11,12,Saturday,Networking,Medium,Hyderabad,J. Verma,6,24,2.36,Yes
+TCK-8099,2025-01-12,10,Sunday,Networking,Low,Bengaluru,K. Shah,3,48,4.56,Yes
+TCK-8100,2025-01-12,20,Sunday,Hardware,High,Hyderabad,A. Sonavane,8,8,18.22,No
+TCK-8101,2025-01-12,11,Sunday,Access Management,High,Remote - US Client,M. Nair,4,8,0.86,Yes
+TCK-8102,2025-01-13,8,Monday,Cloud Support,High,Bengaluru,P. Deshmukh,5,8,3.8,Yes
+TCK-8103,2025-01-13,13,Monday,Cloud Support,Low,Hyderabad,P. Deshmukh,6,48,16.51,Yes
+TCK-8104,2025-01-13,15,Monday,Software,Medium,Pune,S. Iyer,6,24,16.74,Yes
+TCK-8105,2025-01-13,11,Monday,Access Management,Low,Pune,A. Sonavane,9,48,2.6,Yes
+TCK-8106,2025-01-13,10,Monday,Access Management,High,Hyderabad,P. Deshmukh,7,8,5.62,Yes
+TCK-8107,2025-01-13,9,Monday,Hardware,Low,Bengaluru,M. Nair,5,48,43.71,Yes
+TCK-8108,2025-01-13,14,Monday,Hardware,High,Hyderabad,P. Deshmukh,7,8,2.61,Yes
+TCK-8109,2025-01-13,8,Monday,Hardware,Medium,Bengaluru,J. Verma,7,24,9.5,Yes
+TCK-8110,2025-01-13,12,Monday,Cloud Support,Medium,Pune,A. Sonavane,9,24,17.02,Yes
+TCK-8111,2025-01-13,12,Monday,Access Management,Medium,Hyderabad,P. Deshmukh,8,24,7.31,Yes
+TCK-8112,2025-01-13,15,Monday,Networking,Medium,Hyderabad,M. Nair,6,24,19.37,Yes
+TCK-8113,2025-01-13,15,Monday,Access Management,Critical,Remote - US Client,J. Verma,7,4,3.79,Yes
+TCK-8114,2025-01-14,19,Tuesday,Hardware,Medium,Mumbai,J. Verma,7,24,5.46,Yes
+TCK-8115,2025-01-14,20,Tuesday,Access Management,Low,Mumbai,A. Sonavane,10,48,21.71,Yes
+TCK-8116,2025-01-14,18,Tuesday,Software,Critical,Bengaluru,M. Nair,6,4,0.98,Yes
+TCK-8117,2025-01-14,17,Tuesday,Networking,Low,Bengaluru,M. Nair,6,48,25.65,Yes
+TCK-8118,2025-01-14,12,Tuesday,Networking,Low,Bengaluru,P. Deshmukh,8,48,18.24,Yes
+TCK-8119,2025-01-14,11,Tuesday,Hardware,Medium,Pune,M. Nair,7,24,22.18,Yes
+TCK-8120,2025-01-14,18,Tuesday,Networking,Low,Hyderabad,K. Shah,3,48,33.29,Yes
+TCK-8121,2025-01-15,15,Wednesday,Hardware,Medium,Bengaluru,R. Kulkarni,3,24,22.63,Yes
+TCK-8122,2025-01-15,16,Wednesday,Access Management,Low,Bengaluru,K. Shah,3,48,37.05,Yes
+TCK-8123,2025-01-15,11,Wednesday,Access Management,Critical,Bengaluru,J. Verma,8,4,3.22,Yes
+TCK-8124,2025-01-15,17,Wednesday,Software,Low,Remote - US Client,P. Deshmukh,9,48,17.75,Yes
+TCK-8125,2025-01-15,10,Wednesday,Hardware,Medium,Mumbai,M. Nair,8,24,15.33,Yes
+TCK-8126,2025-01-15,8,Wednesday,Cloud Support,Low,Mumbai,K. Shah,3,48,5.6,Yes
+TCK-8127,2025-01-15,9,Wednesday,Access Management,High,Bengaluru,K. Shah,3,8,2.97,Yes
+TCK-8128,2025-01-15,15,Wednesday,Hardware,Medium,Remote - US Client,K. Shah,3,24,21.04,Yes
+TCK-8129,2025-01-15,10,Wednesday,Access Management,High,Bengaluru,P. Deshmukh,9,8,7.46,Yes
+TCK-8130,2025-01-16,13,Thursday,Networking,Medium,Pune,P. Deshmukh,9,24,4.36,Yes
+TCK-8131,2025-01-16,8,Thursday,Software,High,Hyderabad,A. Sonavane,10,8,4.01,Yes
+TCK-8132,2025-01-16,15,Thursday,Access Management,Low,Bengaluru,K. Shah,3,48,18.76,Yes
+TCK-8133,2025-01-16,14,Thursday,Access Management,Low,Hyderabad,A. Sonavane,10,48,28.47,Yes
+TCK-8134,2025-01-16,13,Thursday,Software,Low,Mumbai,M. Nair,8,48,27.28,Yes
+TCK-8135,2025-01-16,12,Thursday,Software,Critical,Remote - US Client,A. Sonavane,11,4,6.03,No
+TCK-8136,2025-01-16,18,Thursday,Software,Low,Remote - US Client,J. Verma,9,48,40.18,Yes
+TCK-8137,2025-01-16,15,Thursday,Networking,Low,Pune,A. Sonavane,12,48,20.8,Yes
+TCK-8138,2025-01-16,15,Thursday,Software,High,Hyderabad,R. Kulkarni,3,8,6.01,Yes
+TCK-8139,2025-01-16,11,Thursday,Software,High,Pune,M. Nair,8,8,5.63,Yes
+TCK-8140,2025-01-16,20,Thursday,Cloud Support,Low,Pune,P. Deshmukh,10,48,132.74,No
+TCK-8141,2025-01-17,16,Friday,Networking,Medium,Hyderabad,M. Nair,8,24,11.99,Yes
+TCK-8142,2025-01-17,9,Friday,Networking,Low,Mumbai,R. Kulkarni,3,48,27.06,Yes
+TCK-8143,2025-01-17,15,Friday,Access Management,Low,Pune,P. Deshmukh,10,48,35.31,Yes
+TCK-8144,2025-01-17,12,Friday,Networking,High,Bengaluru,S. Iyer,6,8,2.13,Yes
+TCK-8145,2025-01-17,15,Friday,Software,Low,Bengaluru,R. Kulkarni,3,48,2.53,Yes
+TCK-8146,2025-01-17,12,Friday,Cloud Support,Low,Mumbai,P. Deshmukh,11,48,37.17,Yes
+TCK-8147,2025-01-17,15,Friday,Cloud Support,Medium,Mumbai,K. Shah,3,24,15.98,Yes
+TCK-8148,2025-01-17,12,Friday,Hardware,High,Bengaluru,A. Sonavane,12,8,18.9,No
+TCK-8149,2025-01-17,9,Friday,Networking,Low,Remote - US Client,R. Kulkarni,3,48,36.59,Yes
+TCK-8150,2025-01-17,18,Friday,Software,High,Mumbai,A. Sonavane,11,8,11.21,No
+TCK-8151,2025-01-17,13,Friday,Cloud Support,Low,Mumbai,S. Iyer,6,48,40.09,Yes
+TCK-8152,2025-01-18,18,Saturday,Hardware,High,Bengaluru,P. Deshmukh,12,8,17.36,No
+TCK-8153,2025-01-18,20,Saturday,Cloud Support,Low,Pune,A. Sonavane,11,48,129.73,No
+TCK-8154,2025-01-18,16,Saturday,Access Management,Medium,Pune,K. Shah,3,24,12.9,Yes
+TCK-8155,2025-01-18,12,Saturday,Hardware,Medium,Bengaluru,P. Deshmukh,11,24,19.8,Yes
+TCK-8156,2025-01-19,8,Sunday,Cloud Support,High,Hyderabad,P. Deshmukh,11,8,9.2,No
+TCK-8157,2025-01-19,14,Sunday,Software,Medium,Hyderabad,K. Shah,3,24,4.19,Yes
+TCK-8158,2025-01-19,17,Sunday,Access Management,Low,Mumbai,P. Deshmukh,12,48,96.86,No
+TCK-8159,2025-01-19,8,Sunday,Access Management,High,Pune,A. Sonavane,11,8,17.75,No
+TCK-8160,2025-01-19,16,Sunday,Networking,Medium,Bengaluru,K. Shah,4,24,9.11,Yes
+TCK-8161,2025-01-20,9,Monday,Software,Low,Pune,A. Sonavane,12,48,3.75,Yes
+TCK-8162,2025-01-20,13,Monday,Hardware,Low,Mumbai,P. Deshmukh,12,48,124.82,No
+TCK-8163,2025-01-20,10,Monday,Access Management,Low,Remote - US Client,K. Shah,4,48,3.73,Yes
+TCK-8164,2025-01-20,17,Monday,Cloud Support,High,Hyderabad,R. Kulkarni,3,8,6.81,Yes
+TCK-8165,2025-01-20,13,Monday,Access Management,Critical,Pune,P. Deshmukh,11,4,5.83,No
+TCK-8166,2025-01-20,20,Monday,Hardware,Low,Remote - US Client,J. Verma,10,48,32.34,Yes
+TCK-8167,2025-01-20,16,Monday,Software,Low,Remote - US Client,P. Deshmukh,12,48,100.22,No
+TCK-8168,2025-01-20,18,Monday,Software,Medium,Hyderabad,P. Deshmukh,12,24,5.77,Yes
+TCK-8169,2025-01-20,17,Monday,Cloud Support,Medium,Mumbai,A. Sonavane,12,24,38.99,No
+TCK-8170,2025-01-20,10,Monday,Cloud Support,High,Hyderabad,J. Verma,11,8,11.78,No
+TCK-8171,2025-01-21,13,Tuesday,Networking,Low,Bengaluru,P. Deshmukh,11,48,24.54,Yes
+TCK-8172,2025-01-21,19,Tuesday,Networking,Low,Pune,A. Sonavane,11,48,73.74,No
+TCK-8173,2025-01-21,18,Tuesday,Cloud Support,Low,Remote - US Client,P. Deshmukh,11,48,96.08,No
+TCK-8174,2025-01-21,10,Tuesday,Cloud Support,High,Mumbai,R. Kulkarni,3,8,2.5,Yes
+TCK-8175,2025-01-21,20,Tuesday,Access Management,Low,Pune,K. Shah,5,48,5.93,Yes
+TCK-8176,2025-01-21,17,Tuesday,Cloud Support,High,Pune,S. Iyer,6,8,5.45,Yes
+TCK-8177,2025-01-21,11,Tuesday,Access Management,Low,Remote - US Client,P. Deshmukh,12,48,12.3,Yes
+TCK-8178,2025-01-21,10,Tuesday,Software,Low,Pune,P. Deshmukh,11,48,43.28,Yes
+TCK-8179,2025-01-21,20,Tuesday,Software,Medium,Hyderabad,R. Kulkarni,4,24,9.54,Yes
+TCK-8180,2025-01-21,16,Tuesday,Software,Critical,Hyderabad,M. Nair,9,4,1.37,Yes
+TCK-8181,2025-01-21,14,Tuesday,Networking,Low,Remote - US Client,K. Shah,6,48,32.89,Yes
+TCK-8182,2025-01-22,9,Wednesday,Cloud Support,Low,Bengaluru,J. Verma,12,48,41.15,Yes
+TCK-8183,2025-01-22,16,Wednesday,Hardware,Medium,Mumbai,S. Iyer,6,24,8.76,Yes
+TCK-8184,2025-01-22,8,Wednesday,Cloud Support,Critical,Bengaluru,K. Shah,6,4,2.92,Yes
+TCK-8185,2025-01-22,14,Wednesday,Hardware,Low,Remote - US Client,K. Shah,7,48,15.45,Yes
+TCK-8186,2025-01-22,8,Wednesday,Access Management,Low,Mumbai,A. Sonavane,11,48,45.33,Yes
+TCK-8187,2025-01-22,16,Wednesday,Software,Low,Remote - US Client,S. Iyer,7,48,14.04,Yes
+TCK-8188,2025-01-22,10,Wednesday,Hardware,Medium,Hyderabad,R. Kulkarni,4,24,1.32,Yes
+TCK-8189,2025-01-22,9,Wednesday,Hardware,High,Hyderabad,A. Sonavane,11,8,0.53,Yes
+TCK-8190,2025-01-22,18,Wednesday,Access Management,High,Mumbai,A. Sonavane,12,8,16.0,No
+TCK-8191,2025-01-22,17,Wednesday,Software,Medium,Remote - US Client,P. Deshmukh,12,24,51.43,No
+TCK-8192,2025-01-23,10,Thursday,Networking,Low,Mumbai,P. Deshmukh,11,48,13.41,Yes
+TCK-8193,2025-01-23,17,Thursday,Networking,High,Mumbai,A. Sonavane,12,8,14.2,No
+TCK-8194,2025-01-23,18,Thursday,Hardware,Medium,Remote - US Client,K. Shah,7,24,9.61,Yes
+TCK-8195,2025-01-23,12,Thursday,Cloud Support,Low,Bengaluru,A. Sonavane,11,48,16.89,Yes
+TCK-8196,2025-01-23,14,Thursday,Access Management,High,Mumbai,P. Deshmukh,11,8,1.84,Yes
+TCK-8197,2025-01-24,11,Friday,Networking,High,Hyderabad,R. Kulkarni,4,8,4.37,Yes
+TCK-8198,2025-01-24,8,Friday,Networking,Low,Bengaluru,K. Shah,7,48,30.55,Yes
+TCK-8199,2025-01-24,12,Friday,Cloud Support,Medium,Remote - US Client,S. Iyer,7,24,1.1,Yes
+TCK-8200,2025-01-24,19,Friday,Cloud Support,Low,Bengaluru,R. Kulkarni,5,48,40.24,Yes
+TCK-8201,2025-01-24,14,Friday,Hardware,High,Bengaluru,R. Kulkarni,5,8,2.34,Yes
+TCK-8202,2025-01-24,8,Friday,Cloud Support,Medium,Remote - US Client,K. Shah,7,24,11.1,Yes
+TCK-8203,2025-01-24,12,Friday,Access Management,Critical,Pune,M. Nair,9,4,5.72,No
+TCK-8204,2025-01-24,8,Friday,Cloud Support,High,Pune,A. Sonavane,12,8,17.83,No
+TCK-8205,2025-01-24,19,Friday,Cloud Support,Critical,Bengaluru,R. Kulkarni,6,4,1.84,Yes
+TCK-8206,2025-01-24,17,Friday,Networking,Medium,Mumbai,A. Sonavane,11,24,49.61,No
+TCK-8207,2025-01-24,9,Friday,Hardware,High,Remote - US Client,K. Shah,8,8,3.4,Yes
+TCK-8208,2025-01-24,9,Friday,Access Management,Low,Pune,R. Kulkarni,7,48,23.42,Yes
+TCK-8209,2025-01-25,9,Saturday,Networking,High,Bengaluru,P. Deshmukh,12,8,9.61,No
+TCK-8210,2025-01-25,8,Saturday,Software,Low,Hyderabad,S. Iyer,7,48,44.77,Yes
+TCK-8211,2025-01-25,20,Saturday,Software,Low,Bengaluru,S. Iyer,7,48,19.7,Yes
+TCK-8212,2025-01-25,14,Saturday,Cloud Support,High,Hyderabad,A. Sonavane,12,8,13.03,No
+TCK-8213,2025-01-25,17,Saturday,Networking,Low,Mumbai,M. Nair,9,48,121.52,No
+TCK-8214,2025-01-26,12,Sunday,Hardware,Medium,Remote - US Client,R. Kulkarni,7,24,7.07,Yes
+TCK-8215,2025-01-26,15,Sunday,Networking,Low,Hyderabad,A. Sonavane,11,48,36.18,Yes
+TCK-8216,2025-01-26,17,Sunday,Cloud Support,Low,Remote - US Client,S. Iyer,8,48,19.63,Yes
+TCK-8217,2025-01-27,10,Monday,Hardware,Critical,Pune,P. Deshmukh,12,4,5.02,No
+TCK-8218,2025-01-27,9,Monday,Cloud Support,High,Bengaluru,S. Iyer,9,8,16.44,No
+TCK-8219,2025-01-27,18,Monday,Access Management,High,Mumbai,P. Deshmukh,11,8,12.32,No
+TCK-8220,2025-01-27,11,Monday,Cloud Support,Medium,Hyderabad,K. Shah,9,24,4.99,Yes
+TCK-8221,2025-01-27,8,Monday,Hardware,Medium,Remote - US Client,K. Shah,10,24,22.57,Yes
+TCK-8222,2025-01-27,15,Monday,Access Management,Medium,Bengaluru,R. Kulkarni,8,24,21.4,Yes
+TCK-8223,2025-01-27,15,Monday,Software,Medium,Pune,S. Iyer,9,24,11.02,Yes
+TCK-8224,2025-01-27,19,Monday,Software,Low,Remote - US Client,R. Kulkarni,8,48,36.92,Yes
+TCK-8225,2025-01-27,13,Monday,Hardware,High,Remote - US Client,M. Nair,9,8,5.26,Yes
+TCK-8226,2025-01-28,14,Tuesday,Networking,Low,Mumbai,R. Kulkarni,8,48,14.15,Yes
+TCK-8227,2025-01-28,12,Tuesday,Hardware,High,Bengaluru,P. Deshmukh,11,8,10.21,No
+TCK-8228,2025-01-28,8,Tuesday,Hardware,High,Hyderabad,A. Sonavane,12,8,16.54,No
+TCK-8229,2025-01-28,12,Tuesday,Access Management,Medium,Remote - US Client,K. Shah,10,24,4.75,Yes
+TCK-8230,2025-01-28,14,Tuesday,Access Management,Low,Pune,J. Verma,11,48,34.55,Yes
+TCK-8231,2025-01-28,11,Tuesday,Cloud Support,High,Hyderabad,J. Verma,12,8,16.73,No
+TCK-8232,2025-01-28,9,Tuesday,Cloud Support,High,Pune,K. Shah,11,8,2.06,Yes
+TCK-8233,2025-01-28,11,Tuesday,Software,Low,Mumbai,P. Deshmukh,11,48,35.53,Yes
+TCK-8234,2025-01-28,8,Tuesday,Software,High,Hyderabad,P. Deshmukh,12,8,7.37,Yes
+TCK-8235,2025-01-28,13,Tuesday,Access Management,Medium,Pune,K. Shah,11,24,11.2,Yes
+TCK-8236,2025-01-28,10,Tuesday,Networking,Low,Remote - US Client,R. Kulkarni,8,48,44.24,Yes
+TCK-8237,2025-01-28,17,Tuesday,Hardware,Medium,Mumbai,J. Verma,12,24,44.09,No
+TCK-8238,2025-01-28,13,Tuesday,Networking,Medium,Bengaluru,M. Nair,9,24,0.89,Yes
+TCK-8239,2025-01-28,16,Tuesday,Access Management,Low,Pune,P. Deshmukh,12,48,21.35,Yes
+TCK-8240,2025-01-28,14,Tuesday,Software,Medium,Bengaluru,S. Iyer,9,24,8.36,Yes
+TCK-8241,2025-01-28,19,Tuesday,Networking,Low,Hyderabad,K. Shah,11,48,41.88,Yes
+TCK-8242,2025-01-29,20,Wednesday,Access Management,Critical,Remote - US Client,R. Kulkarni,9,4,2.22,Yes
+TCK-8243,2025-01-29,9,Wednesday,Access Management,Low,Pune,J. Verma,11,48,43.83,Yes
+TCK-8244,2025-01-29,18,Wednesday,Cloud Support,High,Pune,S. Iyer,9,8,1.65,Yes
+TCK-8245,2025-01-29,16,Wednesday,Access Management,Medium,Bengaluru,J. Verma,11,24,9.04,Yes
+TCK-8246,2025-01-29,12,Wednesday,Hardware,Low,Hyderabad,K. Shah,11,48,1.14,Yes
+TCK-8247,2025-01-29,11,Wednesday,Hardware,Medium,Bengaluru,S. Iyer,10,24,1.65,Yes
+TCK-8248,2025-01-29,12,Wednesday,Cloud Support,Medium,Bengaluru,R. Kulkarni,10,24,16.36,Yes
+TCK-8249,2025-01-29,20,Wednesday,Networking,Low,Remote - US Client,S. Iyer,10,48,53.17,No
+TCK-8250,2025-01-29,9,Wednesday,Cloud Support,Low,Mumbai,R. Kulkarni,11,48,10.52,Yes
+TCK-8251,2025-01-30,11,Thursday,Cloud Support,Low,Pune,J. Verma,11,48,20.09,Yes
+TCK-8252,2025-01-30,17,Thursday,Hardware,High,Remote - US Client,R. Kulkarni,12,8,21.29,No
+TCK-8253,2025-01-30,16,Thursday,Cloud Support,Critical,Mumbai,K. Shah,12,4,5.85,No
+TCK-8254,2025-01-30,9,Thursday,Hardware,Medium,Hyderabad,K. Shah,11,24,0.6,Yes
+TCK-8255,2025-01-30,15,Thursday,Software,Medium,Pune,P. Deshmukh,12,24,16.14,Yes
+TCK-8256,2025-01-30,17,Thursday,Access Management,Low,Pune,M. Nair,9,48,31.91,Yes
+TCK-8257,2025-01-30,19,Thursday,Networking,Low,Bengaluru,P. Deshmukh,12,48,6.75,Yes
+TCK-8258,2025-01-30,18,Thursday,Software,Medium,Mumbai,R. Kulkarni,12,24,64.18,No
+TCK-8259,2025-01-30,19,Thursday,Networking,Low,Mumbai,K. Shah,11,48,123.09,No
+TCK-8260,2025-01-31,11,Friday,Access Management,Medium,Pune,A. Sonavane,11,24,21.38,Yes
+TCK-8261,2025-01-31,15,Friday,Hardware,Low,Bengaluru,S. Iyer,10,48,37.65,Yes
+TCK-8262,2025-01-31,16,Friday,Software,Medium,Hyderabad,S. Iyer,11,24,12.69,Yes
+TCK-8263,2025-01-31,13,Friday,Software,Low,Hyderabad,P. Deshmukh,12,48,32.13,Yes
+TCK-8264,2025-01-31,11,Friday,Hardware,Medium,Mumbai,S. Iyer,11,24,3.26,Yes
+TCK-8265,2025-01-31,8,Friday,Software,Low,Mumbai,J. Verma,12,48,29.54,Yes
+TCK-8266,2025-01-31,8,Friday,Cloud Support,Low,Bengaluru,A. Sonavane,12,48,80.18,No
+TCK-8267,2025-01-31,16,Friday,Access Management,Medium,Mumbai,J. Verma,11,24,39.3,No
+TCK-8268,2025-01-31,8,Friday,Cloud Support,High,Mumbai,R. Kulkarni,11,8,2.72,Yes
+TCK-8269,2025-01-31,18,Friday,Access Management,Medium,Pune,A. Sonavane,11,24,28.6,No
+TCK-8270,2025-01-31,12,Friday,Networking,Medium,Pune,J. Verma,12,24,59.24,No
+TCK-8271,2025-01-31,8,Friday,Software,High,Pune,P. Deshmukh,11,8,5.93,Yes
+TCK-8272,2025-01-31,9,Friday,Networking,Medium,Remote - US Client,A. Sonavane,12,24,25.59,No
+TCK-8273,2025-02-01,9,Saturday,Cloud Support,Medium,Hyderabad,P. Deshmukh,12,24,46.74,No
+TCK-8274,2025-02-01,9,Saturday,Hardware,Medium,Hyderabad,M. Nair,10,24,1.01,Yes
+TCK-8275,2025-02-01,8,Saturday,Access Management,Low,Pune,K. Shah,12,48,96.19,No
+TCK-8276,2025-02-02,8,Sunday,Hardware,High,Pune,P. Deshmukh,11,8,10.74,No
+TCK-8277,2025-02-02,13,Sunday,Cloud Support,Low,Pune,A. Sonavane,12,48,131.11,No
+TCK-8278,2025-02-03,15,Monday,Networking,Low,Remote - US Client,K. Shah,12,48,14.88,Yes
+TCK-8279,2025-02-03,8,Monday,Software,High,Mumbai,K. Shah,11,8,15.73,No
+TCK-8280,2025-02-03,19,Monday,Cloud Support,Low,Bengaluru,S. Iyer,11,48,72.43,No
+TCK-8281,2025-02-03,17,Monday,Access Management,Medium,Bengaluru,S. Iyer,12,24,63.17,No
+TCK-8282,2025-02-03,20,Monday,Networking,Medium,Pune,K. Shah,12,24,25.55,No
+TCK-8283,2025-02-03,20,Monday,Access Management,High,Hyderabad,S. Iyer,11,8,12.64,No
+TCK-8284,2025-02-03,17,Monday,Cloud Support,Critical,Remote - US Client,S. Iyer,11,4,5.78,No
+TCK-8285,2025-02-03,12,Monday,Networking,High,Remote - US Client,J. Verma,11,8,5.8,Yes
+TCK-8286,2025-02-03,11,Monday,Access Management,Medium,Remote - US Client,J. Verma,11,24,8.79,Yes
+TCK-8287,2025-02-03,12,Monday,Software,Medium,Bengaluru,S. Iyer,12,24,19.72,Yes
+TCK-8288,2025-02-03,17,Monday,Networking,Low,Pune,J. Verma,12,48,77.92,No
+TCK-8289,2025-02-03,16,Monday,Cloud Support,Medium,Hyderabad,S. Iyer,12,24,30.49,No
+TCK-8290,2025-02-03,17,Monday,Hardware,High,Pune,S. Iyer,12,8,14.77,No
+TCK-8291,2025-02-03,17,Monday,Access Management,Medium,Pune,S. Iyer,11,24,28.82,No
+TCK-8292,2025-02-03,9,Monday,Networking,Medium,Bengaluru,J. Verma,11,24,3.9,Yes
+TCK-8293,2025-02-03,16,Monday,Cloud Support,Medium,Bengaluru,J. Verma,11,24,12.16,Yes
+TCK-8294,2025-02-04,17,Tuesday,Hardware,Low,Bengaluru,S. Iyer,11,48,98.64,No
+TCK-8295,2025-02-04,8,Tuesday,Access Management,High,Pune,R. Kulkarni,12,8,11.39,No
+TCK-8296,2025-02-04,13,Tuesday,Software,Medium,Mumbai,R. Kulkarni,12,24,4.51,Yes
+TCK-8297,2025-02-04,9,Tuesday,Software,Low,Remote - US Client,A. Sonavane,12,48,94.21,No
+TCK-8298,2025-02-04,20,Tuesday,Access Management,Medium,Pune,S. Iyer,11,24,43.9,No
+TCK-8299,2025-02-04,17,Tuesday,Networking,Critical,Remote - US Client,J. Verma,11,4,7.57,No
+TCK-8300,2025-02-04,8,Tuesday,Hardware,Critical,Hyderabad,A. Sonavane,12,4,8.9,No
+TCK-8301,2025-02-04,9,Tuesday,Cloud Support,Medium,Hyderabad,P. Deshmukh,11,24,31.12,No
+TCK-8302,2025-02-05,18,Wednesday,Networking,Low,Remote - US Client,R. Kulkarni,11,48,1.03,Yes
+TCK-8303,2025-02-05,10,Wednesday,Cloud Support,Medium,Hyderabad,J. Verma,11,24,1.94,Yes
+TCK-8304,2025-02-05,8,Wednesday,Hardware,Low,Bengaluru,S. Iyer,11,48,36.35,Yes
+TCK-8305,2025-02-05,20,Wednesday,Networking,High,Mumbai,S. Iyer,12,8,18.24,No
+TCK-8306,2025-02-05,20,Wednesday,Access Management,Low,Pune,S. Iyer,12,48,63.29,No
+TCK-8307,2025-02-05,17,Wednesday,Hardware,Medium,Bengaluru,M. Nair,10,24,7.87,Yes
+TCK-8308,2025-02-05,15,Wednesday,Software,Low,Mumbai,S. Iyer,11,48,14.39,Yes
+TCK-8309,2025-02-05,8,Wednesday,Access Management,Low,Pune,K. Shah,11,48,42.12,Yes
+TCK-8310,2025-02-05,17,Wednesday,Hardware,Critical,Pune,A. Sonavane,11,4,7.09,No
+TCK-8311,2025-02-05,8,Wednesday,Hardware,High,Mumbai,P. Deshmukh,12,8,18.4,No
+TCK-8312,2025-02-05,13,Wednesday,Hardware,Medium,Bengaluru,R. Kulkarni,11,24,2.42,Yes
+TCK-8313,2025-02-05,10,Wednesday,Networking,Low,Hyderabad,M. Nair,10,48,2.37,Yes
+TCK-8314,2025-02-05,12,Wednesday,Hardware,Low,Bengaluru,M. Nair,10,48,10.65,Yes
+TCK-8315,2025-02-05,15,Wednesday,Hardware,Low,Mumbai,S. Iyer,11,48,29.44,Yes
+TCK-8316,2025-02-05,15,Wednesday,Networking,Medium,Pune,M. Nair,10,24,10.47,Yes
+TCK-8317,2025-02-05,14,Wednesday,Networking,Low,Pune,S. Iyer,12,48,123.66,No
+TCK-8318,2025-02-06,19,Thursday,Access Management,Low,Pune,A. Sonavane,12,48,119.48,No
+TCK-8319,2025-02-06,20,Thursday,Hardware,Critical,Mumbai,P. Deshmukh,11,4,8.85,No
+TCK-8320,2025-02-06,8,Thursday,Cloud Support,Low,Bengaluru,P. Deshmukh,11,48,45.47,Yes
+TCK-8321,2025-02-06,10,Thursday,Hardware,Low,Pune,R. Kulkarni,11,48,43.8,Yes
+TCK-8322,2025-02-06,19,Thursday,Cloud Support,Low,Mumbai,M. Nair,11,48,124.57,No
+TCK-8323,2025-02-06,18,Thursday,Software,Low,Pune,M. Nair,11,48,4.53,Yes
+TCK-8324,2025-02-07,19,Friday,Networking,Low,Remote - US Client,P. Deshmukh,12,48,18.53,Yes
+TCK-8325,2025-02-07,18,Friday,Cloud Support,High,Bengaluru,S. Iyer,12,8,10.44,No
+TCK-8326,2025-02-07,10,Friday,Access Management,Low,Bengaluru,R. Kulkarni,11,48,28.1,Yes
+TCK-8327,2025-02-07,17,Friday,Software,Low,Bengaluru,M. Nair,11,48,92.83,No
+TCK-8328,2025-02-07,11,Friday,Cloud Support,Low,Bengaluru,K. Shah,12,48,4.66,Yes
+TCK-8329,2025-02-07,20,Friday,Software,High,Hyderabad,M. Nair,12,8,9.51,No
+TCK-8330,2025-02-07,20,Friday,Access Management,Medium,Mumbai,M. Nair,11,24,10.87,Yes
+TCK-8331,2025-02-07,17,Friday,Networking,Low,Mumbai,R. Kulkarni,11,48,102.88,No
+TCK-8332,2025-02-08,8,Saturday,Networking,Low,Pune,S. Iyer,11,48,84.51,No
+TCK-8333,2025-02-08,15,Saturday,Cloud Support,Medium,Pune,K. Shah,12,24,45.01,No
+TCK-8334,2025-02-09,16,Sunday,Software,Low,Hyderabad,M. Nair,11,48,103.68,No
+TCK-8335,2025-02-09,16,Sunday,Networking,Low,Hyderabad,R. Kulkarni,11,48,31.98,Yes
+TCK-8336,2025-02-10,8,Monday,Access Management,High,Pune,J. Verma,12,8,5.53,Yes
+TCK-8337,2025-02-10,17,Monday,Access Management,Medium,Remote - US Client,J. Verma,12,24,9.76,Yes
+TCK-8338,2025-02-10,13,Monday,Software,Low,Pune,J. Verma,12,48,8.25,Yes
+TCK-8339,2025-02-10,14,Monday,Cloud Support,High,Bengaluru,J. Verma,12,8,20.58,No
+TCK-8340,2025-02-10,18,Monday,Software,Low,Hyderabad,K. Shah,12,48,53.82,No
+TCK-8341,2025-02-10,14,Monday,Networking,Medium,Mumbai,S. Iyer,12,24,33.84,No
+TCK-8342,2025-02-10,8,Monday,Access Management,Critical,Hyderabad,K. Shah,11,4,5.53,No
+TCK-8343,2025-02-10,18,Monday,Networking,Low,Remote - US Client,S. Iyer,11,48,27.3,Yes
+TCK-8344,2025-02-10,16,Monday,Networking,Medium,Bengaluru,A. Sonavane,12,24,14.36,Yes
+TCK-8345,2025-02-10,12,Monday,Hardware,Critical,Bengaluru,A. Sonavane,11,4,4.9,No
+TCK-8346,2025-02-10,17,Monday,Cloud Support,High,Mumbai,P. Deshmukh,12,8,15.6,No
+TCK-8347,2025-02-10,12,Monday,Hardware,Medium,Remote - US Client,R. Kulkarni,11,24,49.34,No
+TCK-8348,2025-02-10,15,Monday,Networking,High,Bengaluru,J. Verma,11,8,5.38,Yes
+TCK-8349,2025-02-10,16,Monday,Cloud Support,Low,Hyderabad,R. Kulkarni,11,48,3.83,Yes
+TCK-8350,2025-02-11,11,Tuesday,Access Management,Medium,Bengaluru,A. Sonavane,11,24,16.71,Yes
+TCK-8351,2025-02-11,14,Tuesday,Hardware,Medium,Hyderabad,M. Nair,12,24,36.55,No
+TCK-8352,2025-02-11,12,Tuesday,Hardware,Low,Bengaluru,P. Deshmukh,11,48,17.85,Yes
+TCK-8353,2025-02-11,16,Tuesday,Hardware,Low,Mumbai,R. Kulkarni,11,48,60.85,No
+TCK-8354,2025-02-11,19,Tuesday,Networking,Medium,Hyderabad,S. Iyer,12,24,60.57,No
+TCK-8355,2025-02-11,13,Tuesday,Cloud Support,Low,Pune,P. Deshmukh,11,48,28.37,Yes
+TCK-8356,2025-02-11,19,Tuesday,Cloud Support,High,Remote - US Client,A. Sonavane,11,8,19.78,No
+TCK-8357,2025-02-11,9,Tuesday,Access Management,Low,Pune,P. Deshmukh,11,48,93.64,No
+TCK-8358,2025-02-11,14,Tuesday,Access Management,Medium,Remote - US Client,R. Kulkarni,11,24,2.96,Yes
+TCK-8359,2025-02-11,14,Tuesday,Software,High,Remote - US Client,A. Sonavane,12,8,14.02,No
+TCK-8360,2025-02-11,16,Tuesday,Software,Low,Hyderabad,M. Nair,12,48,4.05,Yes
+TCK-8361,2025-02-11,15,Tuesday,Software,Low,Hyderabad,P. Deshmukh,11,48,4.95,Yes
+TCK-8362,2025-02-11,9,Tuesday,Access Management,Medium,Remote - US Client,R. Kulkarni,12,24,59.07,No
+TCK-8363,2025-02-11,11,Tuesday,Software,Low,Remote - US Client,J. Verma,12,48,0.5,Yes
+TCK-8364,2025-02-12,12,Wednesday,Networking,Low,Remote - US Client,P. Deshmukh,12,48,18.05,Yes
+TCK-8365,2025-02-12,16,Wednesday,Software,Medium,Hyderabad,M. Nair,11,24,1.43,Yes
+TCK-8366,2025-02-12,8,Wednesday,Networking,Medium,Bengaluru,P. Deshmukh,12,24,17.54,Yes
+TCK-8367,2025-02-12,16,Wednesday,Cloud Support,Low,Hyderabad,S. Iyer,12,48,45.18,Yes
+TCK-8368,2025-02-12,15,Wednesday,Hardware,Critical,Hyderabad,P. Deshmukh,12,4,4.43,No
+TCK-8369,2025-02-13,13,Thursday,Software,Medium,Mumbai,R. Kulkarni,12,24,8.61,Yes
+TCK-8370,2025-02-13,13,Thursday,Cloud Support,Low,Bengaluru,K. Shah,12,48,132.37,No
+TCK-8371,2025-02-13,10,Thursday,Cloud Support,High,Hyderabad,K. Shah,12,8,2.28,Yes
+TCK-8372,2025-02-13,17,Thursday,Hardware,Medium,Mumbai,K. Shah,11,24,7.41,Yes
+TCK-8373,2025-02-13,14,Thursday,Software,Medium,Mumbai,K. Shah,12,24,22.52,Yes
+TCK-8374,2025-02-13,9,Thursday,Cloud Support,Low,Bengaluru,P. Deshmukh,12,48,42.05,Yes
+TCK-8375,2025-02-13,16,Thursday,Networking,Low,Hyderabad,J. Verma,11,48,17.92,Yes
+TCK-8376,2025-02-13,14,Thursday,Cloud Support,Critical,Remote - US Client,R. Kulkarni,12,4,8.89,No
+TCK-8377,2025-02-13,8,Thursday,Hardware,Low,Remote - US Client,A. Sonavane,11,48,36.31,Yes
+TCK-8378,2025-02-13,8,Thursday,Access Management,Medium,Mumbai,K. Shah,12,24,40.09,No
+TCK-8379,2025-02-13,12,Thursday,Cloud Support,Low,Pune,S. Iyer,11,48,0.6,Yes
+TCK-8380,2025-02-13,17,Thursday,Cloud Support,Low,Pune,P. Deshmukh,11,48,81.81,No
+TCK-8381,2025-02-13,20,Thursday,Networking,Low,Hyderabad,M. Nair,11,48,108.57,No
+TCK-8382,2025-02-13,10,Thursday,Hardware,Low,Pune,M. Nair,12,48,43.99,Yes
+TCK-8383,2025-02-14,9,Friday,Software,Medium,Bengaluru,P. Deshmukh,11,24,10.35,Yes
+TCK-8384,2025-02-14,15,Friday,Hardware,Medium,Hyderabad,K. Shah,12,24,42.46,No
+TCK-8385,2025-02-14,14,Friday,Hardware,Low,Pune,S. Iyer,11,48,17.67,Yes
+TCK-8386,2025-02-14,14,Friday,Cloud Support,Medium,Bengaluru,M. Nair,11,24,50.7,No
+TCK-8387,2025-02-14,13,Friday,Networking,Critical,Hyderabad,J. Verma,12,4,4.36,No
+TCK-8388,2025-02-14,18,Friday,Software,Low,Mumbai,S. Iyer,11,48,41.67,Yes
+TCK-8389,2025-02-14,11,Friday,Hardware,Low,Pune,A. Sonavane,11,48,43.53,Yes
+TCK-8390,2025-02-14,13,Friday,Access Management,Medium,Pune,R. Kulkarni,12,24,26.51,No
+TCK-8391,2025-02-14,12,Friday,Access Management,Medium,Remote - US Client,R. Kulkarni,11,24,25.46,No
+TCK-8392,2025-02-14,15,Friday,Access Management,Medium,Bengaluru,M. Nair,11,24,7.5,Yes
+TCK-8393,2025-02-14,16,Friday,Software,Medium,Hyderabad,M. Nair,11,24,3.75,Yes
+TCK-8394,2025-02-14,20,Friday,Cloud Support,Low,Bengaluru,K. Shah,11,48,115.04,No
+TCK-8395,2025-02-15,19,Saturday,Cloud Support,Low,Mumbai,P. Deshmukh,12,48,123.47,No
+TCK-8396,2025-02-15,16,Saturday,Software,Low,Mumbai,A. Sonavane,11,48,96.26,No
+TCK-8397,2025-02-16,11,Sunday,Software,Low,Bengaluru,A. Sonavane,12,48,129.69,No
+TCK-8398,2025-02-16,18,Sunday,Software,Medium,Hyderabad,J. Verma,11,24,34.78,No
+TCK-8399,2025-02-16,13,Sunday,Hardware,Critical,Pune,A. Sonavane,11,4,5.57,No
+TCK-8400,2025-02-16,14,Sunday,Access Management,Low,Hyderabad,R. Kulkarni,11,48,17.8,Yes
+TCK-8401,2025-02-17,17,Monday,Networking,Low,Mumbai,S. Iyer,11,48,20.86,Yes
+TCK-8402,2025-02-17,20,Monday,Networking,Medium,Hyderabad,R. Kulkarni,11,24,4.92,Yes
+TCK-8403,2025-02-17,18,Monday,Access Management,High,Remote - US Client,S. Iyer,11,8,21.29,No
+TCK-8404,2025-02-17,14,Monday,Cloud Support,Medium,Remote - US Client,S. Iyer,12,24,17.24,Yes
+TCK-8405,2025-02-17,20,Monday,Cloud Support,Low,Mumbai,A. Sonavane,11,48,74.61,No
+TCK-8406,2025-02-17,18,Monday,Cloud Support,Medium,Mumbai,R. Kulkarni,11,24,5.55,Yes
+TCK-8407,2025-02-17,9,Monday,Software,Low,Bengaluru,K. Shah,12,48,13.29,Yes
+TCK-8408,2025-02-17,9,Monday,Cloud Support,High,Bengaluru,M. Nair,11,8,13.94,No
+TCK-8409,2025-02-17,16,Monday,Access Management,Medium,Bengaluru,K. Shah,12,24,15.09,Yes
+TCK-8410,2025-02-17,18,Monday,Access Management,Medium,Pune,P. Deshmukh,12,24,17.81,Yes
+TCK-8411,2025-02-17,19,Monday,Hardware,Medium,Pune,A. Sonavane,11,24,65.1,No
+TCK-8412,2025-02-17,12,Monday,Hardware,Critical,Pune,M. Nair,11,4,4.77,No
+TCK-8413,2025-02-17,9,Monday,Networking,Low,Bengaluru,P. Deshmukh,11,48,9.32,Yes
+TCK-8414,2025-02-17,11,Monday,Access Management,Medium,Pune,K. Shah,12,24,41.16,No
+TCK-8415,2025-02-17,12,Monday,Access Management,Low,Bengaluru,K. Shah,11,48,43.44,Yes
+TCK-8416,2025-02-18,14,Tuesday,Software,Medium,Mumbai,M. Nair,11,24,44.41,No
+TCK-8417,2025-02-18,15,Tuesday,Hardware,Medium,Pune,M. Nair,12,24,55.4,No
+TCK-8418,2025-02-18,8,Tuesday,Software,Low,Hyderabad,R. Kulkarni,11,48,37.9,Yes
+TCK-8419,2025-02-18,12,Tuesday,Software,Low,Mumbai,K. Shah,11,48,21.28,Yes
+TCK-8420,2025-02-18,16,Tuesday,Access Management,Medium,Bengaluru,R. Kulkarni,11,24,8.91,Yes
+TCK-8421,2025-02-18,19,Tuesday,Networking,Medium,Hyderabad,A. Sonavane,11,24,57.8,No
+TCK-8422,2025-02-18,11,Tuesday,Networking,Medium,Hyderabad,P. Deshmukh,11,24,14.78,Yes
+TCK-8423,2025-02-18,12,Tuesday,Software,Low,Mumbai,K. Shah,11,48,45.28,Yes
+TCK-8424,2025-02-19,20,Wednesday,Hardware,Low,Mumbai,A. Sonavane,11,48,12.71,Yes
+TCK-8425,2025-02-19,16,Wednesday,Hardware,Low,Pune,K. Shah,12,48,130.48,No
+TCK-8426,2025-02-19,10,Wednesday,Software,High,Bengaluru,P. Deshmukh,12,8,3.95,Yes
+TCK-8427,2025-02-19,16,Wednesday,Software,Low,Bengaluru,R. Kulkarni,11,48,123.38,No
+TCK-8428,2025-02-19,18,Wednesday,Networking,Low,Remote - US Client,J. Verma,12,48,29.42,Yes
+TCK-8429,2025-02-19,14,Wednesday,Access Management,High,Pune,P. Deshmukh,12,8,16.29,No
+TCK-8430,2025-02-19,11,Wednesday,Cloud Support,Medium,Pune,K. Shah,11,24,19.57,Yes
+TCK-8431,2025-02-19,8,Wednesday,Access Management,Medium,Hyderabad,A. Sonavane,11,24,2.3,Yes
+TCK-8432,2025-02-19,20,Wednesday,Software,Low,Remote - US Client,J. Verma,12,48,13.16,Yes
+TCK-8433,2025-02-20,19,Thursday,Software,Low,Mumbai,M. Nair,11,48,22.49,Yes
+TCK-8434,2025-02-20,12,Thursday,Hardware,High,Pune,P. Deshmukh,11,8,19.88,No
+TCK-8435,2025-02-20,15,Thursday,Cloud Support,Medium,Remote - US Client,R. Kulkarni,11,24,33.02,No
+TCK-8436,2025-02-20,17,Thursday,Cloud Support,High,Pune,P. Deshmukh,11,8,19.32,No
+TCK-8437,2025-02-20,18,Thursday,Networking,High,Bengaluru,M. Nair,11,8,9.63,No
+TCK-8438,2025-02-20,13,Thursday,Access Management,Medium,Pune,S. Iyer,12,24,39.91,No
+TCK-8439,2025-02-20,19,Thursday,Networking,High,Pune,K. Shah,11,8,14.89,No
+TCK-8440,2025-02-21,16,Friday,Cloud Support,Medium,Hyderabad,S. Iyer,11,24,16.45,Yes
+TCK-8441,2025-02-21,10,Friday,Access Management,Medium,Mumbai,R. Kulkarni,11,24,12.16,Yes
+TCK-8442,2025-02-21,9,Friday,Hardware,High,Bengaluru,K. Shah,12,8,20.29,No
+TCK-8443,2025-02-21,15,Friday,Software,High,Pune,M. Nair,12,8,18.1,No
+TCK-8444,2025-02-21,14,Friday,Cloud Support,High,Remote - US Client,A. Sonavane,11,8,13.77,No
+TCK-8445,2025-02-21,16,Friday,Access Management,Low,Remote - US Client,M. Nair,11,48,23.99,Yes
+TCK-8446,2025-02-21,10,Friday,Cloud Support,Low,Hyderabad,M. Nair,11,48,18.05,Yes
+TCK-8447,2025-02-21,13,Friday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,19.96,Yes
+TCK-8448,2025-02-21,15,Friday,Software,Low,Remote - US Client,R. Kulkarni,11,48,14.2,Yes
+TCK-8449,2025-02-21,11,Friday,Hardware,Medium,Mumbai,M. Nair,12,24,4.53,Yes
+TCK-8450,2025-02-22,20,Saturday,Software,High,Bengaluru,J. Verma,11,8,11.82,No
+TCK-8451,2025-02-22,13,Saturday,Networking,High,Mumbai,R. Kulkarni,11,8,11.91,No
+TCK-8452,2025-02-23,13,Sunday,Networking,High,Bengaluru,A. Sonavane,12,8,19.73,No
+TCK-8453,2025-02-23,13,Sunday,Cloud Support,Low,Pune,S. Iyer,11,48,108.09,No
+TCK-8454,2025-02-23,9,Sunday,Cloud Support,Medium,Mumbai,P. Deshmukh,12,24,35.5,No
+TCK-8455,2025-02-23,18,Sunday,Software,Low,Remote - US Client,S. Iyer,12,48,85.68,No
+TCK-8456,2025-02-24,8,Monday,Cloud Support,Critical,Bengaluru,P. Deshmukh,11,4,10.46,No
+TCK-8457,2025-02-24,8,Monday,Hardware,Medium,Hyderabad,J. Verma,12,24,21.93,Yes
+TCK-8458,2025-02-24,19,Monday,Cloud Support,Medium,Hyderabad,R. Kulkarni,11,24,34.55,No
+TCK-8459,2025-02-24,9,Monday,Access Management,Low,Remote - US Client,M. Nair,12,48,43.07,Yes
+TCK-8460,2025-02-24,10,Monday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,27.65,No
+TCK-8461,2025-02-24,13,Monday,Access Management,Low,Hyderabad,P. Deshmukh,11,48,45.54,Yes
+TCK-8462,2025-02-24,8,Monday,Hardware,Low,Hyderabad,M. Nair,11,48,14.97,Yes
+TCK-8463,2025-02-24,16,Monday,Hardware,Low,Bengaluru,A. Sonavane,11,48,43.54,Yes
+TCK-8464,2025-02-24,20,Monday,Cloud Support,Critical,Mumbai,M. Nair,12,4,4.42,No
+TCK-8465,2025-02-25,20,Tuesday,Access Management,Medium,Mumbai,S. Iyer,11,24,15.85,Yes
+TCK-8466,2025-02-25,13,Tuesday,Hardware,Medium,Bengaluru,J. Verma,11,24,64.03,No
+TCK-8467,2025-02-25,16,Tuesday,Cloud Support,High,Pune,S. Iyer,12,8,19.88,No
+TCK-8468,2025-02-25,13,Tuesday,Software,High,Hyderabad,M. Nair,11,8,4.56,Yes
+TCK-8469,2025-02-25,11,Tuesday,Hardware,Critical,Pune,R. Kulkarni,12,4,5.29,No
+TCK-8470,2025-02-25,17,Tuesday,Access Management,Medium,Bengaluru,R. Kulkarni,11,24,35.15,No
+TCK-8471,2025-02-25,17,Tuesday,Software,High,Bengaluru,K. Shah,11,8,7.2,Yes
+TCK-8472,2025-02-25,10,Tuesday,Hardware,Medium,Mumbai,M. Nair,12,24,19.83,Yes
+TCK-8473,2025-02-26,9,Wednesday,Access Management,Medium,Hyderabad,K. Shah,11,24,5.43,Yes
+TCK-8474,2025-02-26,12,Wednesday,Software,Medium,Pune,K. Shah,11,24,8.17,Yes
+TCK-8475,2025-02-26,11,Wednesday,Networking,Low,Hyderabad,P. Deshmukh,11,48,28.15,Yes
+TCK-8476,2025-02-26,17,Wednesday,Networking,Low,Mumbai,R. Kulkarni,11,48,14.18,Yes
+TCK-8477,2025-02-26,19,Wednesday,Networking,High,Remote - US Client,S. Iyer,12,8,11.39,No
+TCK-8478,2025-02-26,13,Wednesday,Networking,Medium,Mumbai,R. Kulkarni,11,24,61.69,No
+TCK-8479,2025-02-26,18,Wednesday,Networking,Medium,Hyderabad,M. Nair,11,24,29.87,No
+TCK-8480,2025-02-26,20,Wednesday,Networking,Low,Remote - US Client,S. Iyer,11,48,29.04,Yes
+TCK-8481,2025-02-26,8,Wednesday,Cloud Support,Medium,Hyderabad,J. Verma,12,24,42.24,No
+TCK-8482,2025-02-26,19,Wednesday,Software,Low,Remote - US Client,K. Shah,11,48,21.71,Yes
+TCK-8483,2025-02-27,16,Thursday,Networking,Low,Pune,R. Kulkarni,11,48,39.81,Yes
+TCK-8484,2025-02-27,16,Thursday,Access Management,Low,Remote - US Client,J. Verma,12,48,34.13,Yes
+TCK-8485,2025-02-27,17,Thursday,Cloud Support,Medium,Pune,K. Shah,12,24,57.73,No
+TCK-8486,2025-02-27,15,Thursday,Software,Medium,Remote - US Client,K. Shah,12,24,25.89,No
+TCK-8487,2025-02-27,12,Thursday,Software,Medium,Bengaluru,R. Kulkarni,12,24,59.23,No
+TCK-8488,2025-02-27,20,Thursday,Software,Low,Pune,P. Deshmukh,11,48,36.25,Yes
+TCK-8489,2025-02-27,16,Thursday,Networking,Medium,Mumbai,A. Sonavane,11,24,0.51,Yes
+TCK-8490,2025-02-28,19,Friday,Software,High,Pune,J. Verma,11,8,11.56,No
+TCK-8491,2025-02-28,19,Friday,Hardware,Medium,Bengaluru,J. Verma,12,24,55.88,No
+TCK-8492,2025-02-28,11,Friday,Software,High,Hyderabad,P. Deshmukh,12,8,20.57,No
+TCK-8493,2025-02-28,20,Friday,Networking,Low,Mumbai,A. Sonavane,11,48,24.82,Yes
+TCK-8494,2025-02-28,14,Friday,Networking,Low,Hyderabad,P. Deshmukh,11,48,40.59,Yes
+TCK-8495,2025-02-28,19,Friday,Hardware,Low,Mumbai,S. Iyer,11,48,4.46,Yes
+TCK-8496,2025-02-28,11,Friday,Access Management,Medium,Bengaluru,P. Deshmukh,12,24,36.11,No
+TCK-8497,2025-02-28,10,Friday,Hardware,Medium,Bengaluru,J. Verma,11,24,18.79,Yes
+TCK-8498,2025-02-28,13,Friday,Access Management,High,Pune,R. Kulkarni,12,8,19.51,No
+TCK-8499,2025-02-28,8,Friday,Cloud Support,Critical,Pune,M. Nair,12,4,5.76,No
+TCK-8500,2025-02-28,14,Friday,Software,Low,Hyderabad,R. Kulkarni,12,48,26.17,Yes
+TCK-8501,2025-02-28,8,Friday,Software,Medium,Mumbai,R. Kulkarni,12,24,43.61,No
+TCK-8502,2025-02-28,18,Friday,Software,Low,Pune,P. Deshmukh,12,48,112.45,No
+TCK-8503,2025-02-28,8,Friday,Access Management,Low,Hyderabad,S. Iyer,11,48,18.47,Yes
+TCK-8504,2025-03-01,17,Saturday,Networking,Low,Remote - US Client,R. Kulkarni,11,48,77.19,No
+TCK-8505,2025-03-01,9,Saturday,Networking,High,Mumbai,S. Iyer,12,8,19.07,No
+TCK-8506,2025-03-02,18,Sunday,Cloud Support,Medium,Pune,R. Kulkarni,11,24,54.42,No
+TCK-8507,2025-03-02,13,Sunday,Cloud Support,Medium,Mumbai,M. Nair,12,24,40.39,No
+TCK-8508,2025-03-03,10,Monday,Hardware,High,Bengaluru,K. Shah,11,8,5.57,Yes
+TCK-8509,2025-03-03,16,Monday,Software,Low,Mumbai,R. Kulkarni,11,48,72.43,No
+TCK-8510,2025-03-03,15,Monday,Software,Low,Mumbai,K. Shah,11,48,23.08,Yes
+TCK-8511,2025-03-03,19,Monday,Cloud Support,Low,Hyderabad,J. Verma,11,48,8.96,Yes
+TCK-8512,2025-03-03,20,Monday,Access Management,Medium,Pune,P. Deshmukh,11,24,8.17,Yes
+TCK-8513,2025-03-03,17,Monday,Access Management,High,Mumbai,R. Kulkarni,12,8,3.47,Yes
+TCK-8514,2025-03-03,9,Monday,Access Management,Critical,Pune,K. Shah,11,4,4.82,No
+TCK-8515,2025-03-03,19,Monday,Cloud Support,High,Mumbai,P. Deshmukh,11,8,12.76,No
+TCK-8516,2025-03-04,15,Tuesday,Software,Medium,Remote - US Client,A. Sonavane,12,24,8.34,Yes
+TCK-8517,2025-03-04,14,Tuesday,Access Management,Medium,Remote - US Client,M. Nair,11,24,7.79,Yes
+TCK-8518,2025-03-04,16,Tuesday,Access Management,Medium,Mumbai,P. Deshmukh,11,24,46.48,No
+TCK-8519,2025-03-04,11,Tuesday,Software,Low,Remote - US Client,K. Shah,11,48,125.96,No
+TCK-8520,2025-03-04,17,Tuesday,Access Management,High,Bengaluru,M. Nair,12,8,20.29,No
+TCK-8521,2025-03-04,16,Tuesday,Hardware,Critical,Mumbai,J. Verma,11,4,6.27,No
+TCK-8522,2025-03-04,18,Tuesday,Software,Low,Pune,R. Kulkarni,12,48,61.71,No
+TCK-8523,2025-03-04,14,Tuesday,Networking,Low,Bengaluru,J. Verma,11,48,4.46,Yes
+TCK-8524,2025-03-04,12,Tuesday,Networking,Medium,Remote - US Client,M. Nair,11,24,62.39,No
+TCK-8525,2025-03-04,19,Tuesday,Networking,Low,Bengaluru,P. Deshmukh,11,48,114.23,No
+TCK-8526,2025-03-04,18,Tuesday,Hardware,High,Pune,A. Sonavane,12,8,18.74,No
+TCK-8527,2025-03-04,13,Tuesday,Access Management,Medium,Pune,M. Nair,11,24,20.75,Yes
+TCK-8528,2025-03-04,8,Tuesday,Cloud Support,Low,Remote - US Client,S. Iyer,11,48,18.59,Yes
+TCK-8529,2025-03-04,12,Tuesday,Software,High,Bengaluru,S. Iyer,11,8,10.8,No
+TCK-8530,2025-03-04,14,Tuesday,Access Management,High,Pune,R. Kulkarni,11,8,9.67,No
+TCK-8531,2025-03-05,15,Wednesday,Cloud Support,High,Mumbai,K. Shah,11,8,13.99,No
+TCK-8532,2025-03-05,12,Wednesday,Access Management,Medium,Remote - US Client,J. Verma,11,24,17.63,Yes
+TCK-8533,2025-03-05,11,Wednesday,Access Management,High,Pune,M. Nair,11,8,9.59,No
+TCK-8534,2025-03-05,9,Wednesday,Networking,Medium,Bengaluru,J. Verma,11,24,10.26,Yes
+TCK-8535,2025-03-05,15,Wednesday,Access Management,Medium,Remote - US Client,P. Deshmukh,12,24,28.62,No
+TCK-8536,2025-03-05,19,Wednesday,Networking,Medium,Hyderabad,P. Deshmukh,12,24,34.2,No
+TCK-8537,2025-03-05,15,Wednesday,Access Management,Critical,Pune,A. Sonavane,11,4,8.07,No
+TCK-8538,2025-03-05,16,Wednesday,Networking,Medium,Pune,P. Deshmukh,12,24,52.5,No
+TCK-8539,2025-03-05,15,Wednesday,Software,Medium,Hyderabad,J. Verma,11,24,21.52,Yes
+TCK-8540,2025-03-06,15,Thursday,Networking,Medium,Pune,M. Nair,11,24,38.66,No
+TCK-8541,2025-03-06,8,Thursday,Hardware,High,Hyderabad,J. Verma,11,8,2.15,Yes
+TCK-8542,2025-03-06,18,Thursday,Hardware,Critical,Mumbai,J. Verma,12,4,4.63,No
+TCK-8543,2025-03-06,16,Thursday,Software,Low,Mumbai,R. Kulkarni,12,48,8.97,Yes
+TCK-8544,2025-03-06,14,Thursday,Software,Medium,Bengaluru,M. Nair,11,24,1.28,Yes
+TCK-8545,2025-03-07,14,Friday,Networking,Low,Pune,J. Verma,11,48,0.56,Yes
+TCK-8546,2025-03-07,18,Friday,Hardware,Low,Pune,M. Nair,11,48,5.7,Yes
+TCK-8547,2025-03-07,13,Friday,Access Management,Medium,Remote - US Client,R. Kulkarni,11,24,12.47,Yes
+TCK-8548,2025-03-07,16,Friday,Cloud Support,Medium,Bengaluru,A. Sonavane,12,24,10.68,Yes
+TCK-8549,2025-03-07,11,Friday,Cloud Support,High,Mumbai,S. Iyer,11,8,21.09,No
+TCK-8550,2025-03-07,15,Friday,Cloud Support,Medium,Hyderabad,K. Shah,12,24,11.33,Yes
+TCK-8551,2025-03-07,18,Friday,Hardware,Low,Hyderabad,J. Verma,11,48,4.42,Yes
+TCK-8552,2025-03-07,16,Friday,Cloud Support,Medium,Mumbai,K. Shah,11,24,31.33,No
+TCK-8553,2025-03-07,11,Friday,Hardware,Medium,Bengaluru,J. Verma,12,24,16.12,Yes
+TCK-8554,2025-03-07,11,Friday,Hardware,Medium,Hyderabad,A. Sonavane,11,24,22.36,Yes
+TCK-8555,2025-03-07,15,Friday,Networking,Medium,Bengaluru,K. Shah,12,24,56.67,No
+TCK-8556,2025-03-08,20,Saturday,Hardware,Low,Hyderabad,S. Iyer,12,48,70.11,No
+TCK-8557,2025-03-08,10,Saturday,Cloud Support,High,Remote - US Client,K. Shah,11,8,13.24,No
+TCK-8558,2025-03-08,8,Saturday,Hardware,Low,Pune,P. Deshmukh,11,48,87.14,No
+TCK-8559,2025-03-08,16,Saturday,Hardware,Medium,Pune,K. Shah,11,24,43.4,No
+TCK-8560,2025-03-08,8,Saturday,Hardware,Medium,Hyderabad,A. Sonavane,12,24,37.07,No
+TCK-8561,2025-03-09,9,Sunday,Hardware,Critical,Remote - US Client,M. Nair,11,4,5.28,No
+TCK-8562,2025-03-09,15,Sunday,Access Management,High,Mumbai,R. Kulkarni,11,8,8.77,No
+TCK-8563,2025-03-10,10,Monday,Cloud Support,Medium,Mumbai,R. Kulkarni,11,24,20.13,Yes
+TCK-8564,2025-03-10,17,Monday,Hardware,Medium,Bengaluru,A. Sonavane,12,24,66.16,No
+TCK-8565,2025-03-10,12,Monday,Networking,Low,Pune,K. Shah,11,48,44.61,Yes
+TCK-8566,2025-03-10,9,Monday,Hardware,Low,Bengaluru,R. Kulkarni,12,48,17.64,Yes
+TCK-8567,2025-03-10,9,Monday,Software,High,Remote - US Client,P. Deshmukh,11,8,18.02,No
+TCK-8568,2025-03-10,16,Monday,Access Management,Medium,Mumbai,A. Sonavane,11,24,5.11,Yes
+TCK-8569,2025-03-10,17,Monday,Access Management,Medium,Pune,P. Deshmukh,11,24,29.93,No
+TCK-8570,2025-03-10,8,Monday,Hardware,Medium,Mumbai,S. Iyer,11,24,0.56,Yes
+TCK-8571,2025-03-10,9,Monday,Access Management,Low,Bengaluru,A. Sonavane,11,48,15.52,Yes
+TCK-8572,2025-03-11,10,Tuesday,Cloud Support,Low,Hyderabad,R. Kulkarni,12,48,36.48,Yes
+TCK-8573,2025-03-11,12,Tuesday,Networking,Medium,Bengaluru,R. Kulkarni,11,24,12.27,Yes
+TCK-8574,2025-03-11,11,Tuesday,Hardware,High,Remote - US Client,M. Nair,12,8,11.67,No
+TCK-8575,2025-03-11,20,Tuesday,Networking,Low,Mumbai,P. Deshmukh,12,48,90.84,No
+TCK-8576,2025-03-11,12,Tuesday,Hardware,Low,Pune,R. Kulkarni,11,48,24.89,Yes
+TCK-8577,2025-03-11,12,Tuesday,Access Management,Medium,Remote - US Client,A. Sonavane,11,24,4.86,Yes
+TCK-8578,2025-03-11,20,Tuesday,Hardware,Low,Remote - US Client,J. Verma,12,48,88.0,No
+TCK-8579,2025-03-11,13,Tuesday,Networking,High,Mumbai,M. Nair,12,8,21.41,No
+TCK-8580,2025-03-11,20,Tuesday,Hardware,High,Bengaluru,A. Sonavane,12,8,14.67,No
+TCK-8581,2025-03-11,14,Tuesday,Cloud Support,Critical,Mumbai,S. Iyer,12,4,11.13,No
+TCK-8582,2025-03-11,20,Tuesday,Hardware,High,Pune,R. Kulkarni,12,8,18.52,No
+TCK-8583,2025-03-11,13,Tuesday,Hardware,Low,Pune,K. Shah,11,48,6.3,Yes
+TCK-8584,2025-03-11,13,Tuesday,Access Management,Low,Remote - US Client,J. Verma,11,48,41.93,Yes
+TCK-8585,2025-03-12,13,Wednesday,Networking,Low,Mumbai,J. Verma,12,48,31.72,Yes
+TCK-8586,2025-03-12,20,Wednesday,Software,Medium,Hyderabad,K. Shah,11,24,10.38,Yes
+TCK-8587,2025-03-12,19,Wednesday,Hardware,Low,Bengaluru,A. Sonavane,12,48,9.01,Yes
+TCK-8588,2025-03-12,19,Wednesday,Hardware,Medium,Remote - US Client,S. Iyer,12,24,52.86,No
+TCK-8589,2025-03-12,20,Wednesday,Cloud Support,Medium,Mumbai,A. Sonavane,12,24,33.19,No
+TCK-8590,2025-03-12,16,Wednesday,Hardware,Low,Remote - US Client,P. Deshmukh,12,48,21.31,Yes
+TCK-8591,2025-03-12,18,Wednesday,Access Management,Medium,Mumbai,P. Deshmukh,11,24,31.55,No
+TCK-8592,2025-03-12,11,Wednesday,Software,High,Hyderabad,A. Sonavane,12,8,3.44,Yes
+TCK-8593,2025-03-12,12,Wednesday,Software,Medium,Hyderabad,J. Verma,12,24,65.83,No
+TCK-8594,2025-03-12,14,Wednesday,Networking,High,Hyderabad,P. Deshmukh,12,8,16.77,No
+TCK-8595,2025-03-12,9,Wednesday,Access Management,Low,Remote - US Client,R. Kulkarni,11,48,23.62,Yes
+TCK-8596,2025-03-12,19,Wednesday,Software,Low,Bengaluru,R. Kulkarni,12,48,102.35,No
+TCK-8597,2025-03-12,11,Wednesday,Access Management,Medium,Pune,A. Sonavane,12,24,15.1,Yes
+TCK-8598,2025-03-12,13,Wednesday,Hardware,Medium,Bengaluru,R. Kulkarni,12,24,13.93,Yes
+TCK-8599,2025-03-13,15,Thursday,Cloud Support,High,Hyderabad,S. Iyer,12,8,12.39,No
+TCK-8600,2025-03-13,16,Thursday,Cloud Support,Low,Pune,P. Deshmukh,12,48,68.25,No
+TCK-8601,2025-03-13,17,Thursday,Hardware,Low,Pune,P. Deshmukh,11,48,27.85,Yes
+TCK-8602,2025-03-13,14,Thursday,Networking,Critical,Remote - US Client,K. Shah,12,4,10.71,No
+TCK-8603,2025-03-13,17,Thursday,Software,Medium,Mumbai,M. Nair,12,24,61.82,No
+TCK-8604,2025-03-13,20,Thursday,Software,Medium,Hyderabad,M. Nair,11,24,45.71,No
+TCK-8605,2025-03-13,18,Thursday,Access Management,Medium,Mumbai,A. Sonavane,12,24,37.59,No
+TCK-8606,2025-03-13,15,Thursday,Cloud Support,High,Remote - US Client,K. Shah,11,8,16.62,No
+TCK-8607,2025-03-13,10,Thursday,Software,Medium,Mumbai,S. Iyer,12,24,27.16,No
+TCK-8608,2025-03-13,12,Thursday,Access Management,Low,Remote - US Client,K. Shah,11,48,92.13,No
+TCK-8609,2025-03-14,16,Friday,Software,High,Mumbai,P. Deshmukh,11,8,19.37,No
+TCK-8610,2025-03-14,12,Friday,Access Management,Medium,Bengaluru,K. Shah,12,24,22.07,Yes
+TCK-8611,2025-03-14,16,Friday,Cloud Support,Medium,Mumbai,J. Verma,11,24,2.53,Yes
+TCK-8612,2025-03-14,18,Friday,Networking,Low,Remote - US Client,R. Kulkarni,11,48,67.23,No
+TCK-8613,2025-03-14,13,Friday,Networking,Medium,Hyderabad,J. Verma,11,24,45.35,No
+TCK-8614,2025-03-14,14,Friday,Access Management,Low,Bengaluru,P. Deshmukh,12,48,27.96,Yes
+TCK-8615,2025-03-14,20,Friday,Software,Medium,Bengaluru,P. Deshmukh,11,24,65.68,No
+TCK-8616,2025-03-14,10,Friday,Cloud Support,Medium,Hyderabad,K. Shah,11,24,2.89,Yes
+TCK-8617,2025-03-15,18,Saturday,Networking,Low,Remote - US Client,P. Deshmukh,11,48,61.22,No
+TCK-8618,2025-03-15,20,Saturday,Software,Medium,Hyderabad,M. Nair,12,24,45.55,No
+TCK-8619,2025-03-15,16,Saturday,Networking,Low,Mumbai,A. Sonavane,11,48,117.04,No
+TCK-8620,2025-03-16,9,Sunday,Software,Critical,Mumbai,M. Nair,11,4,4.4,No
+TCK-8621,2025-03-16,10,Sunday,Access Management,High,Mumbai,S. Iyer,11,8,3.2,Yes
+TCK-8622,2025-03-16,20,Sunday,Networking,High,Hyderabad,J. Verma,11,8,18.35,No
+TCK-8623,2025-03-17,10,Monday,Access Management,Medium,Bengaluru,S. Iyer,12,24,9.88,Yes
+TCK-8624,2025-03-17,11,Monday,Access Management,Medium,Bengaluru,R. Kulkarni,11,24,4.5,Yes
+TCK-8625,2025-03-17,8,Monday,Networking,Critical,Mumbai,M. Nair,12,4,4.7,No
+TCK-8626,2025-03-17,18,Monday,Access Management,Low,Bengaluru,J. Verma,12,48,34.82,Yes
+TCK-8627,2025-03-17,9,Monday,Hardware,Low,Pune,M. Nair,11,48,93.26,No
+TCK-8628,2025-03-17,19,Monday,Access Management,High,Pune,K. Shah,12,8,15.93,No
+TCK-8629,2025-03-17,9,Monday,Access Management,Medium,Bengaluru,K. Shah,12,24,15.74,Yes
+TCK-8630,2025-03-17,9,Monday,Cloud Support,Low,Pune,S. Iyer,12,48,34.9,Yes
+TCK-8631,2025-03-17,8,Monday,Cloud Support,Critical,Mumbai,S. Iyer,11,4,7.01,No
+TCK-8632,2025-03-17,20,Monday,Software,Low,Hyderabad,K. Shah,11,48,16.98,Yes
+TCK-8633,2025-03-18,16,Tuesday,Cloud Support,Low,Hyderabad,M. Nair,12,48,41.95,Yes
+TCK-8634,2025-03-18,18,Tuesday,Access Management,Low,Pune,S. Iyer,12,48,56.77,No
+TCK-8635,2025-03-18,16,Tuesday,Software,Medium,Pune,R. Kulkarni,11,24,17.82,Yes
+TCK-8636,2025-03-18,20,Tuesday,Cloud Support,Medium,Mumbai,R. Kulkarni,12,24,44.56,No
+TCK-8637,2025-03-18,18,Tuesday,Cloud Support,Low,Bengaluru,A. Sonavane,11,48,95.16,No
+TCK-8638,2025-03-18,11,Tuesday,Access Management,Medium,Remote - US Client,P. Deshmukh,12,24,35.73,No
+TCK-8639,2025-03-18,18,Tuesday,Networking,High,Remote - US Client,S. Iyer,12,8,21.6,No
+TCK-8640,2025-03-18,11,Tuesday,Hardware,Medium,Remote - US Client,P. Deshmukh,12,24,7.28,Yes
+TCK-8641,2025-03-18,20,Tuesday,Hardware,Low,Pune,S. Iyer,11,48,77.32,No
+TCK-8642,2025-03-19,12,Wednesday,Hardware,High,Pune,J. Verma,12,8,9.23,No
+TCK-8643,2025-03-19,19,Wednesday,Software,High,Mumbai,K. Shah,11,8,20.88,No
+TCK-8644,2025-03-19,16,Wednesday,Access Management,Low,Remote - US Client,S. Iyer,11,48,37.92,Yes
+TCK-8645,2025-03-19,12,Wednesday,Hardware,Medium,Bengaluru,S. Iyer,11,24,27.32,No
+TCK-8646,2025-03-19,9,Wednesday,Access Management,High,Hyderabad,J. Verma,11,8,10.47,No
+TCK-8647,2025-03-19,9,Wednesday,Hardware,Medium,Hyderabad,P. Deshmukh,11,24,37.31,No
+TCK-8648,2025-03-19,12,Wednesday,Hardware,High,Remote - US Client,M. Nair,11,8,0.7,Yes
+TCK-8649,2025-03-19,19,Wednesday,Hardware,Medium,Mumbai,R. Kulkarni,11,24,11.6,Yes
+TCK-8650,2025-03-19,10,Wednesday,Access Management,Low,Hyderabad,R. Kulkarni,11,48,121.66,No
+TCK-8651,2025-03-19,8,Wednesday,Hardware,High,Remote - US Client,P. Deshmukh,11,8,18.48,No
+TCK-8652,2025-03-19,16,Wednesday,Access Management,High,Pune,M. Nair,11,8,15.44,No
+TCK-8653,2025-03-19,15,Wednesday,Software,Low,Remote - US Client,P. Deshmukh,12,48,44.66,Yes
+TCK-8654,2025-03-20,17,Thursday,Software,Medium,Mumbai,A. Sonavane,11,24,7.29,Yes
+TCK-8655,2025-03-20,18,Thursday,Hardware,Medium,Remote - US Client,M. Nair,12,24,7.59,Yes
+TCK-8656,2025-03-20,15,Thursday,Cloud Support,High,Mumbai,J. Verma,11,8,2.39,Yes
+TCK-8657,2025-03-20,15,Thursday,Hardware,High,Hyderabad,K. Shah,11,8,4.78,Yes
+TCK-8658,2025-03-20,11,Thursday,Access Management,Low,Pune,J. Verma,11,48,21.53,Yes
+TCK-8659,2025-03-20,19,Thursday,Cloud Support,High,Pune,K. Shah,11,8,10.14,No
+TCK-8660,2025-03-20,8,Thursday,Hardware,High,Mumbai,P. Deshmukh,11,8,4.0,Yes
+TCK-8661,2025-03-20,18,Thursday,Hardware,High,Mumbai,M. Nair,12,8,21.93,No
+TCK-8662,2025-03-21,19,Friday,Networking,Medium,Mumbai,J. Verma,11,24,62.04,No
+TCK-8663,2025-03-21,16,Friday,Hardware,High,Pune,M. Nair,11,8,4.93,Yes
+TCK-8664,2025-03-21,8,Friday,Access Management,High,Mumbai,A. Sonavane,12,8,20.47,No
+TCK-8665,2025-03-21,17,Friday,Networking,Medium,Remote - US Client,M. Nair,12,24,45.63,No
+TCK-8666,2025-03-21,18,Friday,Cloud Support,Medium,Hyderabad,P. Deshmukh,11,24,11.57,Yes
+TCK-8667,2025-03-21,15,Friday,Hardware,Low,Remote - US Client,J. Verma,11,48,31.89,Yes
+TCK-8668,2025-03-21,16,Friday,Access Management,Critical,Remote - US Client,A. Sonavane,11,4,5.61,No
+TCK-8669,2025-03-21,9,Friday,Networking,Low,Pune,J. Verma,12,48,100.24,No
+TCK-8670,2025-03-21,13,Friday,Software,Low,Remote - US Client,M. Nair,12,48,23.13,Yes
+TCK-8671,2025-03-21,18,Friday,Networking,Low,Mumbai,A. Sonavane,11,48,13.94,Yes
+TCK-8672,2025-03-21,18,Friday,Access Management,Critical,Remote - US Client,M. Nair,12,4,7.68,No
+TCK-8673,2025-03-21,19,Friday,Networking,High,Mumbai,K. Shah,11,8,10.89,No
+TCK-8674,2025-03-22,12,Saturday,Networking,Low,Bengaluru,P. Deshmukh,11,48,104.38,No
+TCK-8675,2025-03-22,13,Saturday,Software,High,Bengaluru,A. Sonavane,11,8,10.0,No
+TCK-8676,2025-03-22,20,Saturday,Access Management,High,Bengaluru,S. Iyer,12,8,14.65,No
+TCK-8677,2025-03-23,13,Sunday,Cloud Support,Low,Pune,M. Nair,11,48,55.07,No
+TCK-8678,2025-03-23,10,Sunday,Hardware,High,Mumbai,M. Nair,12,8,15.96,No
+TCK-8679,2025-03-23,9,Sunday,Software,Medium,Bengaluru,S. Iyer,11,24,2.66,Yes
+TCK-8680,2025-03-24,14,Monday,Networking,Medium,Remote - US Client,R. Kulkarni,11,24,18.87,Yes
+TCK-8681,2025-03-24,11,Monday,Cloud Support,Medium,Mumbai,K. Shah,12,24,25.96,No
+TCK-8682,2025-03-24,17,Monday,Software,Medium,Mumbai,R. Kulkarni,12,24,59.08,No
+TCK-8683,2025-03-24,14,Monday,Hardware,Medium,Bengaluru,J. Verma,11,24,7.17,Yes
+TCK-8684,2025-03-24,18,Monday,Hardware,Medium,Remote - US Client,K. Shah,12,24,65.28,No
+TCK-8685,2025-03-24,19,Monday,Hardware,Medium,Remote - US Client,A. Sonavane,11,24,7.83,Yes
+TCK-8686,2025-03-24,10,Monday,Cloud Support,Low,Bengaluru,A. Sonavane,12,48,62.54,No
+TCK-8687,2025-03-24,12,Monday,Access Management,Medium,Remote - US Client,K. Shah,12,24,53.32,No
+TCK-8688,2025-03-24,19,Monday,Software,Low,Hyderabad,K. Shah,12,48,11.48,Yes
+TCK-8689,2025-03-24,13,Monday,Networking,High,Hyderabad,S. Iyer,11,8,19.78,No
+TCK-8690,2025-03-24,13,Monday,Hardware,Low,Pune,J. Verma,11,48,22.05,Yes
+TCK-8691,2025-03-24,9,Monday,Software,Medium,Pune,A. Sonavane,11,24,6.46,Yes
+TCK-8692,2025-03-24,9,Monday,Software,Low,Pune,P. Deshmukh,12,48,100.04,No
+TCK-8693,2025-03-25,17,Tuesday,Access Management,Low,Mumbai,M. Nair,11,48,10.56,Yes
+TCK-8694,2025-03-25,16,Tuesday,Hardware,Critical,Bengaluru,S. Iyer,12,4,6.05,No
+TCK-8695,2025-03-25,13,Tuesday,Hardware,Medium,Bengaluru,S. Iyer,12,24,28.65,No
+TCK-8696,2025-03-25,8,Tuesday,Hardware,Low,Hyderabad,J. Verma,12,48,70.37,No
+TCK-8697,2025-03-25,13,Tuesday,Hardware,High,Hyderabad,J. Verma,11,8,11.46,No
+TCK-8698,2025-03-26,13,Wednesday,Networking,Low,Hyderabad,J. Verma,11,48,63.76,No
+TCK-8699,2025-03-26,9,Wednesday,Networking,Medium,Hyderabad,A. Sonavane,11,24,9.78,Yes
+TCK-8700,2025-03-26,14,Wednesday,Networking,Medium,Pune,R. Kulkarni,11,24,44.07,No
+TCK-8701,2025-03-26,15,Wednesday,Networking,Low,Bengaluru,S. Iyer,12,48,27.31,Yes
+TCK-8702,2025-03-26,11,Wednesday,Networking,Medium,Hyderabad,K. Shah,11,24,48.35,No
+TCK-8703,2025-03-27,8,Thursday,Networking,Low,Hyderabad,M. Nair,11,48,31.27,Yes
+TCK-8704,2025-03-27,15,Thursday,Hardware,Low,Hyderabad,S. Iyer,11,48,28.18,Yes
+TCK-8705,2025-03-27,20,Thursday,Access Management,High,Pune,A. Sonavane,11,8,14.99,No
+TCK-8706,2025-03-27,12,Thursday,Software,Low,Hyderabad,P. Deshmukh,12,48,39.04,Yes
+TCK-8707,2025-03-27,18,Thursday,Networking,Medium,Remote - US Client,A. Sonavane,11,24,3.65,Yes
+TCK-8708,2025-03-27,18,Thursday,Hardware,High,Remote - US Client,R. Kulkarni,11,8,12.25,No
+TCK-8709,2025-03-27,8,Thursday,Access Management,High,Bengaluru,K. Shah,11,8,8.57,No
+TCK-8710,2025-03-27,15,Thursday,Hardware,Medium,Mumbai,M. Nair,12,24,20.79,Yes
+TCK-8711,2025-03-27,15,Thursday,Networking,Medium,Mumbai,S. Iyer,12,24,62.16,No
+TCK-8712,2025-03-27,8,Thursday,Software,Medium,Mumbai,P. Deshmukh,11,24,9.59,Yes
+TCK-8713,2025-03-27,9,Thursday,Networking,Medium,Hyderabad,R. Kulkarni,11,24,19.29,Yes
+TCK-8714,2025-03-28,15,Friday,Hardware,Medium,Pune,R. Kulkarni,12,24,13.03,Yes
+TCK-8715,2025-03-28,14,Friday,Access Management,Low,Bengaluru,A. Sonavane,11,48,42.48,Yes
+TCK-8716,2025-03-28,8,Friday,Cloud Support,Medium,Pune,R. Kulkarni,11,24,63.06,No
+TCK-8717,2025-03-28,16,Friday,Software,Medium,Hyderabad,M. Nair,12,24,7.89,Yes
+TCK-8718,2025-03-28,10,Friday,Networking,Low,Hyderabad,R. Kulkarni,11,48,13.08,Yes
+TCK-8719,2025-03-28,11,Friday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,9.77,Yes
+TCK-8720,2025-03-28,11,Friday,Access Management,Low,Remote - US Client,K. Shah,12,48,43.62,Yes
+TCK-8721,2025-03-28,8,Friday,Software,Critical,Hyderabad,A. Sonavane,12,4,7.48,No
+TCK-8722,2025-03-28,10,Friday,Software,Low,Pune,J. Verma,11,48,16.82,Yes
+TCK-8723,2025-03-28,18,Friday,Cloud Support,Medium,Bengaluru,J. Verma,11,24,26.2,No
+TCK-8724,2025-03-28,18,Friday,Hardware,Medium,Remote - US Client,M. Nair,11,24,9.08,Yes
+TCK-8725,2025-03-28,9,Friday,Cloud Support,Critical,Pune,P. Deshmukh,12,4,10.68,No
+TCK-8726,2025-03-29,16,Saturday,Software,Medium,Hyderabad,S. Iyer,11,24,42.8,No
+TCK-8727,2025-03-29,18,Saturday,Networking,High,Mumbai,M. Nair,12,8,19.53,No
+TCK-8728,2025-03-29,20,Saturday,Networking,Medium,Bengaluru,K. Shah,12,24,62.87,No
+TCK-8729,2025-03-29,11,Saturday,Hardware,Medium,Bengaluru,J. Verma,11,24,64.56,No
+TCK-8730,2025-03-29,11,Saturday,Cloud Support,Medium,Pune,K. Shah,12,24,55.98,No
+TCK-8731,2025-03-30,13,Sunday,Software,Medium,Hyderabad,J. Verma,12,24,46.07,No
+TCK-8732,2025-03-30,14,Sunday,Software,Low,Remote - US Client,R. Kulkarni,12,48,75.59,No
+TCK-8733,2025-03-30,17,Sunday,Networking,Medium,Hyderabad,S. Iyer,11,24,64.7,No
+TCK-8734,2025-03-30,8,Sunday,Software,Low,Hyderabad,K. Shah,11,48,36.81,Yes
+TCK-8735,2025-03-30,20,Sunday,Hardware,Medium,Mumbai,K. Shah,12,24,56.41,No
+TCK-8736,2025-03-31,20,Monday,Cloud Support,Critical,Pune,S. Iyer,12,4,4.59,No
+TCK-8737,2025-03-31,15,Monday,Software,Low,Mumbai,M. Nair,12,48,104.86,No
+TCK-8738,2025-03-31,14,Monday,Hardware,High,Remote - US Client,M. Nair,11,8,5.4,Yes
+TCK-8739,2025-03-31,10,Monday,Software,Low,Mumbai,J. Verma,11,48,6.58,Yes
+TCK-8740,2025-03-31,8,Monday,Hardware,Low,Pune,A. Sonavane,12,48,15.23,Yes
+TCK-8741,2025-03-31,13,Monday,Networking,Critical,Pune,P. Deshmukh,11,4,7.38,No
+TCK-8742,2025-03-31,9,Monday,Access Management,High,Bengaluru,A. Sonavane,11,8,11.95,No
+TCK-8743,2025-03-31,19,Monday,Software,Low,Remote - US Client,A. Sonavane,11,48,59.41,No
+TCK-8744,2025-04-01,17,Tuesday,Software,Medium,Pune,R. Kulkarni,12,24,31.59,No
+TCK-8745,2025-04-01,19,Tuesday,Cloud Support,High,Pune,J. Verma,11,8,14.8,No
+TCK-8746,2025-04-01,9,Tuesday,Software,High,Hyderabad,A. Sonavane,12,8,8.59,No
+TCK-8747,2025-04-01,15,Tuesday,Hardware,High,Hyderabad,J. Verma,11,8,19.5,No
+TCK-8748,2025-04-01,11,Tuesday,Access Management,Medium,Pune,A. Sonavane,11,24,9.8,Yes
+TCK-8749,2025-04-01,20,Tuesday,Hardware,Low,Hyderabad,R. Kulkarni,12,48,73.81,No
+TCK-8750,2025-04-01,16,Tuesday,Networking,Low,Mumbai,R. Kulkarni,11,48,71.51,No
+TCK-8751,2025-04-01,12,Tuesday,Access Management,Medium,Pune,R. Kulkarni,11,24,38.48,No
+TCK-8752,2025-04-01,19,Tuesday,Networking,Low,Bengaluru,J. Verma,11,48,100.7,No
+TCK-8753,2025-04-01,12,Tuesday,Software,Medium,Remote - US Client,K. Shah,11,24,55.23,No
+TCK-8754,2025-04-02,18,Wednesday,Software,Medium,Pune,R. Kulkarni,11,24,43.27,No
+TCK-8755,2025-04-02,20,Wednesday,Access Management,Low,Bengaluru,A. Sonavane,12,48,32.74,Yes
+TCK-8756,2025-04-02,18,Wednesday,Access Management,Medium,Mumbai,A. Sonavane,11,24,49.26,No
+TCK-8757,2025-04-02,20,Wednesday,Access Management,Medium,Mumbai,S. Iyer,12,24,59.27,No
+TCK-8758,2025-04-02,19,Wednesday,Access Management,Critical,Hyderabad,J. Verma,12,4,9.3,No
+TCK-8759,2025-04-03,15,Thursday,Software,Medium,Mumbai,J. Verma,11,24,57.33,No
+TCK-8760,2025-04-03,17,Thursday,Cloud Support,Low,Hyderabad,K. Shah,11,48,52.44,No
+TCK-8761,2025-04-03,16,Thursday,Networking,High,Bengaluru,P. Deshmukh,11,8,13.32,No
+TCK-8762,2025-04-03,9,Thursday,Networking,Low,Pune,M. Nair,12,48,60.11,No
+TCK-8763,2025-04-03,14,Thursday,Software,Low,Remote - US Client,M. Nair,12,48,37.94,Yes
+TCK-8764,2025-04-03,11,Thursday,Access Management,High,Bengaluru,A. Sonavane,11,8,10.7,No
+TCK-8765,2025-04-03,19,Thursday,Cloud Support,Low,Bengaluru,K. Shah,11,48,128.0,No
+TCK-8766,2025-04-03,19,Thursday,Cloud Support,High,Hyderabad,P. Deshmukh,11,8,13.2,No
+TCK-8767,2025-04-03,16,Thursday,Hardware,High,Hyderabad,A. Sonavane,11,8,1.58,Yes
+TCK-8768,2025-04-03,17,Thursday,Access Management,High,Pune,J. Verma,11,8,18.16,No
+TCK-8769,2025-04-03,11,Thursday,Hardware,High,Bengaluru,K. Shah,12,8,10.99,No
+TCK-8770,2025-04-03,20,Thursday,Hardware,Medium,Mumbai,J. Verma,11,24,8.61,Yes
+TCK-8771,2025-04-04,13,Friday,Networking,Critical,Bengaluru,R. Kulkarni,12,4,7.27,No
+TCK-8772,2025-04-04,12,Friday,Software,Medium,Hyderabad,P. Deshmukh,11,24,14.63,Yes
+TCK-8773,2025-04-04,18,Friday,Hardware,Low,Hyderabad,J. Verma,11,48,23.85,Yes
+TCK-8774,2025-04-04,10,Friday,Networking,Critical,Pune,J. Verma,12,4,8.85,No
+TCK-8775,2025-04-04,14,Friday,Software,Medium,Bengaluru,P. Deshmukh,11,24,18.17,Yes
+TCK-8776,2025-04-05,13,Saturday,Networking,Low,Pune,J. Verma,12,48,131.65,No
+TCK-8777,2025-04-05,8,Saturday,Hardware,High,Remote - US Client,K. Shah,11,8,17.09,No
+TCK-8778,2025-04-05,19,Saturday,Software,Medium,Hyderabad,J. Verma,12,24,43.11,No
+TCK-8779,2025-04-06,9,Sunday,Software,Medium,Mumbai,A. Sonavane,11,24,46.04,No
+TCK-8780,2025-04-06,15,Sunday,Hardware,Medium,Remote - US Client,A. Sonavane,12,24,39.79,No
+TCK-8781,2025-04-07,15,Monday,Access Management,Medium,Bengaluru,J. Verma,12,24,60.22,No
+TCK-8782,2025-04-07,12,Monday,Cloud Support,Medium,Bengaluru,K. Shah,12,24,48.15,No
+TCK-8783,2025-04-07,17,Monday,Software,Medium,Mumbai,M. Nair,12,24,54.45,No
+TCK-8784,2025-04-07,11,Monday,Access Management,Medium,Pune,R. Kulkarni,11,24,18.77,Yes
+TCK-8785,2025-04-07,17,Monday,Software,Critical,Mumbai,K. Shah,12,4,9.07,No
+TCK-8786,2025-04-07,16,Monday,Hardware,Medium,Mumbai,R. Kulkarni,11,24,20.28,Yes
+TCK-8787,2025-04-07,11,Monday,Cloud Support,High,Bengaluru,A. Sonavane,12,8,14.75,No
+TCK-8788,2025-04-07,14,Monday,Software,High,Hyderabad,R. Kulkarni,11,8,5.45,Yes
+TCK-8789,2025-04-08,16,Tuesday,Access Management,Low,Bengaluru,S. Iyer,11,48,40.42,Yes
+TCK-8790,2025-04-08,14,Tuesday,Cloud Support,Low,Pune,M. Nair,11,48,22.5,Yes
+TCK-8791,2025-04-08,8,Tuesday,Cloud Support,High,Pune,R. Kulkarni,12,8,19.89,No
+TCK-8792,2025-04-08,16,Tuesday,Cloud Support,Medium,Mumbai,R. Kulkarni,12,24,6.73,Yes
+TCK-8793,2025-04-08,15,Tuesday,Cloud Support,High,Pune,M. Nair,12,8,10.63,No
+TCK-8794,2025-04-08,17,Tuesday,Access Management,High,Hyderabad,R. Kulkarni,11,8,20.33,No
+TCK-8795,2025-04-09,18,Wednesday,Software,Low,Pune,M. Nair,11,48,25.38,Yes
+TCK-8796,2025-04-09,20,Wednesday,Software,High,Pune,K. Shah,11,8,21.87,No
+TCK-8797,2025-04-09,17,Wednesday,Software,Low,Pune,R. Kulkarni,12,48,100.67,No
+TCK-8798,2025-04-09,11,Wednesday,Networking,High,Remote - US Client,K. Shah,11,8,12.01,No
+TCK-8799,2025-04-09,8,Wednesday,Access Management,Critical,Mumbai,P. Deshmukh,11,4,5.05,No
+TCK-8800,2025-04-09,15,Wednesday,Cloud Support,Medium,Pune,S. Iyer,11,24,20.53,Yes
+TCK-8801,2025-04-09,20,Wednesday,Hardware,Critical,Bengaluru,P. Deshmukh,11,4,5.97,No
+TCK-8802,2025-04-09,12,Wednesday,Access Management,Medium,Hyderabad,S. Iyer,11,24,4.19,Yes
+TCK-8803,2025-04-09,17,Wednesday,Hardware,Medium,Pune,R. Kulkarni,12,24,47.38,No
+TCK-8804,2025-04-09,15,Wednesday,Access Management,High,Remote - US Client,P. Deshmukh,11,8,18.45,No
+TCK-8805,2025-04-09,16,Wednesday,Access Management,Medium,Hyderabad,M. Nair,11,24,13.3,Yes
+TCK-8806,2025-04-09,13,Wednesday,Access Management,Critical,Hyderabad,A. Sonavane,11,4,4.53,No
+TCK-8807,2025-04-09,10,Wednesday,Software,Medium,Hyderabad,K. Shah,11,24,17.93,Yes
+TCK-8808,2025-04-09,16,Wednesday,Networking,High,Hyderabad,S. Iyer,11,8,17.85,No
+TCK-8809,2025-04-10,10,Thursday,Access Management,Critical,Remote - US Client,S. Iyer,12,4,6.47,No
+TCK-8810,2025-04-10,13,Thursday,Hardware,Medium,Hyderabad,J. Verma,12,24,21.07,Yes
+TCK-8811,2025-04-10,16,Thursday,Hardware,Low,Pune,M. Nair,11,48,22.81,Yes
+TCK-8812,2025-04-10,15,Thursday,Networking,Medium,Hyderabad,P. Deshmukh,12,24,57.44,No
+TCK-8813,2025-04-10,16,Thursday,Cloud Support,High,Bengaluru,M. Nair,11,8,9.67,No
+TCK-8814,2025-04-10,17,Thursday,Networking,Low,Hyderabad,M. Nair,12,48,76.2,No
+TCK-8815,2025-04-10,13,Thursday,Software,Low,Hyderabad,A. Sonavane,12,48,34.6,Yes
+TCK-8816,2025-04-10,19,Thursday,Software,Low,Hyderabad,R. Kulkarni,11,48,31.35,Yes
+TCK-8817,2025-04-10,20,Thursday,Networking,Low,Mumbai,K. Shah,11,48,109.34,No
+TCK-8818,2025-04-10,16,Thursday,Access Management,Low,Mumbai,R. Kulkarni,11,48,31.76,Yes
+TCK-8819,2025-04-10,11,Thursday,Networking,High,Pune,P. Deshmukh,11,8,8.79,No
+TCK-8820,2025-04-10,10,Thursday,Access Management,Low,Pune,M. Nair,11,48,39.09,Yes
+TCK-8821,2025-04-10,8,Thursday,Networking,Low,Pune,A. Sonavane,11,48,53.9,No
+TCK-8822,2025-04-10,11,Thursday,Networking,Medium,Mumbai,R. Kulkarni,11,24,5.9,Yes
+TCK-8823,2025-04-10,14,Thursday,Hardware,Medium,Hyderabad,S. Iyer,12,24,7.25,Yes
+TCK-8824,2025-04-11,13,Friday,Hardware,Low,Pune,J. Verma,11,48,23.04,Yes
+TCK-8825,2025-04-11,8,Friday,Networking,Medium,Remote - US Client,K. Shah,11,24,2.64,Yes
+TCK-8826,2025-04-11,18,Friday,Networking,Medium,Mumbai,M. Nair,12,24,43.2,No
+TCK-8827,2025-04-11,8,Friday,Access Management,Medium,Pune,J. Verma,12,24,31.08,No
+TCK-8828,2025-04-11,18,Friday,Hardware,Medium,Pune,K. Shah,12,24,39.28,No
+TCK-8829,2025-04-12,19,Saturday,Cloud Support,Critical,Bengaluru,P. Deshmukh,12,4,6.61,No
+TCK-8830,2025-04-12,17,Saturday,Access Management,Low,Hyderabad,M. Nair,11,48,5.61,Yes
+TCK-8831,2025-04-12,18,Saturday,Access Management,Low,Pune,J. Verma,11,48,117.85,No
+TCK-8832,2025-04-12,20,Saturday,Software,Low,Remote - US Client,S. Iyer,11,48,1.88,Yes
+TCK-8833,2025-04-12,12,Saturday,Hardware,Medium,Remote - US Client,P. Deshmukh,12,24,33.64,No
+TCK-8834,2025-04-13,14,Sunday,Hardware,Medium,Mumbai,M. Nair,11,24,20.41,Yes
+TCK-8835,2025-04-13,17,Sunday,Cloud Support,Medium,Mumbai,A. Sonavane,12,24,42.22,No
+TCK-8836,2025-04-14,20,Monday,Cloud Support,High,Hyderabad,K. Shah,11,8,21.64,No
+TCK-8837,2025-04-14,15,Monday,Access Management,Medium,Mumbai,A. Sonavane,11,24,7.36,Yes
+TCK-8838,2025-04-14,16,Monday,Software,Low,Bengaluru,R. Kulkarni,12,48,23.9,Yes
+TCK-8839,2025-04-14,20,Monday,Cloud Support,Medium,Remote - US Client,K. Shah,11,24,47.34,No
+TCK-8840,2025-04-14,8,Monday,Software,Medium,Hyderabad,A. Sonavane,11,24,9.53,Yes
+TCK-8841,2025-04-14,17,Monday,Hardware,High,Bengaluru,A. Sonavane,12,8,22.25,No
+TCK-8842,2025-04-15,11,Tuesday,Software,Medium,Hyderabad,J. Verma,12,24,9.47,Yes
+TCK-8843,2025-04-15,9,Tuesday,Cloud Support,Low,Hyderabad,A. Sonavane,12,48,117.35,No
+TCK-8844,2025-04-15,9,Tuesday,Hardware,Medium,Hyderabad,K. Shah,12,24,46.5,No
+TCK-8845,2025-04-15,10,Tuesday,Software,High,Remote - US Client,R. Kulkarni,12,8,2.98,Yes
+TCK-8846,2025-04-15,11,Tuesday,Cloud Support,Low,Pune,R. Kulkarni,12,48,38.65,Yes
+TCK-8847,2025-04-15,10,Tuesday,Hardware,Low,Mumbai,R. Kulkarni,11,48,42.17,Yes
+TCK-8848,2025-04-15,15,Tuesday,Networking,Medium,Remote - US Client,M. Nair,12,24,0.84,Yes
+TCK-8849,2025-04-16,14,Wednesday,Access Management,High,Mumbai,K. Shah,12,8,16.78,No
+TCK-8850,2025-04-16,18,Wednesday,Hardware,Critical,Pune,M. Nair,11,4,9.48,No
+TCK-8851,2025-04-16,15,Wednesday,Software,Medium,Pune,R. Kulkarni,12,24,11.81,Yes
+TCK-8852,2025-04-16,10,Wednesday,Networking,Medium,Remote - US Client,S. Iyer,12,24,42.17,No
+TCK-8853,2025-04-16,15,Wednesday,Networking,Medium,Mumbai,R. Kulkarni,11,24,16.54,Yes
+TCK-8854,2025-04-16,11,Wednesday,Cloud Support,Low,Mumbai,S. Iyer,11,48,7.57,Yes
+TCK-8855,2025-04-16,20,Wednesday,Software,Medium,Bengaluru,M. Nair,11,24,45.15,No
+TCK-8856,2025-04-16,11,Wednesday,Hardware,Medium,Pune,S. Iyer,11,24,4.96,Yes
+TCK-8857,2025-04-16,17,Wednesday,Software,Low,Pune,K. Shah,12,48,123.0,No
+TCK-8858,2025-04-16,11,Wednesday,Hardware,Medium,Mumbai,J. Verma,11,24,18.02,Yes
+TCK-8859,2025-04-16,17,Wednesday,Software,Critical,Pune,K. Shah,11,4,6.98,No
+TCK-8860,2025-04-17,19,Thursday,Networking,Critical,Bengaluru,M. Nair,11,4,9.7,No
+TCK-8861,2025-04-17,10,Thursday,Access Management,Medium,Remote - US Client,M. Nair,11,24,12.6,Yes
+TCK-8862,2025-04-17,17,Thursday,Hardware,Low,Mumbai,S. Iyer,12,48,105.38,No
+TCK-8863,2025-04-17,19,Thursday,Cloud Support,Critical,Hyderabad,P. Deshmukh,11,4,5.87,No
+TCK-8864,2025-04-17,10,Thursday,Access Management,Low,Bengaluru,M. Nair,11,48,35.32,Yes
+TCK-8865,2025-04-17,17,Thursday,Networking,Critical,Mumbai,P. Deshmukh,12,4,8.74,No
+TCK-8866,2025-04-17,12,Thursday,Software,Medium,Bengaluru,S. Iyer,12,24,22.73,Yes
+TCK-8867,2025-04-17,17,Thursday,Hardware,Low,Pune,A. Sonavane,12,48,72.43,No
+TCK-8868,2025-04-17,14,Thursday,Cloud Support,Medium,Remote - US Client,P. Deshmukh,11,24,9.47,Yes
+TCK-8869,2025-04-17,10,Thursday,Networking,High,Pune,P. Deshmukh,11,8,19.31,No
+TCK-8870,2025-04-17,15,Thursday,Software,Low,Mumbai,J. Verma,12,48,72.14,No
+TCK-8871,2025-04-18,18,Friday,Software,Medium,Mumbai,R. Kulkarni,11,24,57.35,No
+TCK-8872,2025-04-18,11,Friday,Hardware,Critical,Remote - US Client,R. Kulkarni,12,4,10.15,No
+TCK-8873,2025-04-18,18,Friday,Networking,High,Mumbai,S. Iyer,11,8,10.72,No
+TCK-8874,2025-04-18,12,Friday,Access Management,Low,Pune,R. Kulkarni,11,48,33.33,Yes
+TCK-8875,2025-04-18,17,Friday,Networking,High,Hyderabad,R. Kulkarni,11,8,12.47,No
+TCK-8876,2025-04-18,16,Friday,Hardware,High,Mumbai,S. Iyer,11,8,12.22,No
+TCK-8877,2025-04-18,14,Friday,Networking,Low,Pune,M. Nair,11,48,16.38,Yes
+TCK-8878,2025-04-18,19,Friday,Access Management,Low,Hyderabad,A. Sonavane,11,48,115.82,No
+TCK-8879,2025-04-18,16,Friday,Access Management,Low,Hyderabad,A. Sonavane,11,48,29.28,Yes
+TCK-8880,2025-04-18,8,Friday,Software,Medium,Bengaluru,R. Kulkarni,12,24,9.06,Yes
+TCK-8881,2025-04-18,8,Friday,Access Management,Low,Mumbai,A. Sonavane,11,48,31.28,Yes
+TCK-8882,2025-04-19,11,Saturday,Access Management,Medium,Hyderabad,S. Iyer,11,24,18.6,Yes
+TCK-8883,2025-04-19,9,Saturday,Access Management,Medium,Hyderabad,S. Iyer,11,24,33.44,No
+TCK-8884,2025-04-20,18,Sunday,Networking,Medium,Pune,K. Shah,11,24,61.52,No
+TCK-8885,2025-04-20,19,Sunday,Hardware,Medium,Mumbai,J. Verma,11,24,47.08,No
+TCK-8886,2025-04-21,10,Monday,Networking,Low,Bengaluru,S. Iyer,11,48,29.17,Yes
+TCK-8887,2025-04-21,15,Monday,Software,Medium,Bengaluru,R. Kulkarni,11,24,19.69,Yes
+TCK-8888,2025-04-21,12,Monday,Access Management,High,Pune,K. Shah,11,8,11.39,No
+TCK-8889,2025-04-21,11,Monday,Networking,High,Mumbai,K. Shah,12,8,14.95,No
+TCK-8890,2025-04-21,19,Monday,Software,Critical,Bengaluru,J. Verma,12,4,9.17,No
+TCK-8891,2025-04-21,11,Monday,Cloud Support,Medium,Remote - US Client,M. Nair,11,24,0.86,Yes
+TCK-8892,2025-04-21,17,Monday,Hardware,Medium,Remote - US Client,M. Nair,12,24,41.64,No
+TCK-8893,2025-04-21,16,Monday,Cloud Support,Low,Remote - US Client,R. Kulkarni,11,48,95.9,No
+TCK-8894,2025-04-22,18,Tuesday,Cloud Support,Low,Mumbai,J. Verma,12,48,88.12,No
+TCK-8895,2025-04-22,16,Tuesday,Software,Medium,Pune,K. Shah,11,24,11.75,Yes
+TCK-8896,2025-04-22,19,Tuesday,Networking,High,Hyderabad,S. Iyer,12,8,20.12,No
+TCK-8897,2025-04-22,13,Tuesday,Access Management,High,Bengaluru,P. Deshmukh,11,8,10.0,No
+TCK-8898,2025-04-22,19,Tuesday,Hardware,Critical,Hyderabad,K. Shah,11,4,9.24,No
+TCK-8899,2025-04-23,8,Wednesday,Software,Medium,Bengaluru,M. Nair,12,24,6.79,Yes
+TCK-8900,2025-04-23,20,Wednesday,Cloud Support,Medium,Bengaluru,J. Verma,12,24,28.71,No
+TCK-8901,2025-04-23,9,Wednesday,Software,Medium,Pune,P. Deshmukh,12,24,10.8,Yes
+TCK-8902,2025-04-23,15,Wednesday,Hardware,High,Hyderabad,J. Verma,11,8,10.21,No
+TCK-8903,2025-04-23,10,Wednesday,Hardware,Low,Pune,K. Shah,12,48,21.19,Yes
+TCK-8904,2025-04-23,14,Wednesday,Hardware,Low,Pune,A. Sonavane,12,48,8.1,Yes
+TCK-8905,2025-04-23,9,Wednesday,Hardware,High,Bengaluru,M. Nair,11,8,14.62,No
+TCK-8906,2025-04-23,14,Wednesday,Cloud Support,Critical,Mumbai,P. Deshmukh,11,4,5.16,No
+TCK-8907,2025-04-23,13,Wednesday,Networking,High,Mumbai,J. Verma,11,8,7.57,Yes
+TCK-8908,2025-04-23,17,Wednesday,Hardware,Low,Remote - US Client,K. Shah,12,48,67.99,No
+TCK-8909,2025-04-23,15,Wednesday,Software,Low,Pune,R. Kulkarni,11,48,20.51,Yes
+TCK-8910,2025-04-23,17,Wednesday,Networking,Medium,Remote - US Client,K. Shah,12,24,50.57,No
+TCK-8911,2025-04-23,12,Wednesday,Access Management,Low,Pune,P. Deshmukh,11,48,107.01,No
+TCK-8912,2025-04-23,18,Wednesday,Hardware,Low,Hyderabad,R. Kulkarni,11,48,6.33,Yes
+TCK-8913,2025-04-23,18,Wednesday,Hardware,Low,Pune,P. Deshmukh,11,48,121.61,No
+TCK-8914,2025-04-24,8,Thursday,Access Management,High,Hyderabad,P. Deshmukh,12,8,13.61,No
+TCK-8915,2025-04-24,10,Thursday,Access Management,Medium,Remote - US Client,M. Nair,11,24,2.35,Yes
+TCK-8916,2025-04-24,20,Thursday,Access Management,Low,Mumbai,S. Iyer,12,48,19.9,Yes
+TCK-8917,2025-04-24,15,Thursday,Access Management,Critical,Mumbai,S. Iyer,12,4,8.56,No
+TCK-8918,2025-04-24,14,Thursday,Networking,Low,Mumbai,P. Deshmukh,11,48,16.79,Yes
+TCK-8919,2025-04-24,13,Thursday,Software,High,Bengaluru,M. Nair,11,8,18.59,No
+TCK-8920,2025-04-24,16,Thursday,Access Management,Low,Bengaluru,J. Verma,12,48,14.54,Yes
+TCK-8921,2025-04-24,17,Thursday,Access Management,Medium,Bengaluru,M. Nair,11,24,18.69,Yes
+TCK-8922,2025-04-24,9,Thursday,Cloud Support,Critical,Bengaluru,J. Verma,11,4,10.73,No
+TCK-8923,2025-04-25,10,Friday,Software,Low,Mumbai,S. Iyer,11,48,37.34,Yes
+TCK-8924,2025-04-25,16,Friday,Access Management,Low,Pune,K. Shah,11,48,3.32,Yes
+TCK-8925,2025-04-25,19,Friday,Access Management,Low,Pune,J. Verma,11,48,19.43,Yes
+TCK-8926,2025-04-25,18,Friday,Networking,Low,Pune,S. Iyer,11,48,95.11,No
+TCK-8927,2025-04-25,11,Friday,Networking,Medium,Hyderabad,J. Verma,11,24,9.04,Yes
+TCK-8928,2025-04-25,19,Friday,Hardware,Low,Remote - US Client,R. Kulkarni,12,48,66.0,No
+TCK-8929,2025-04-25,16,Friday,Hardware,Medium,Bengaluru,S. Iyer,11,24,13.62,Yes
+TCK-8930,2025-04-25,18,Friday,Networking,Low,Bengaluru,S. Iyer,12,48,60.41,No
+TCK-8931,2025-04-25,11,Friday,Cloud Support,High,Remote - US Client,J. Verma,11,8,1.69,Yes
+TCK-8932,2025-04-25,15,Friday,Hardware,High,Bengaluru,P. Deshmukh,11,8,3.47,Yes
+TCK-8933,2025-04-25,17,Friday,Hardware,High,Mumbai,A. Sonavane,11,8,22.36,No
+TCK-8934,2025-04-25,9,Friday,Cloud Support,High,Bengaluru,J. Verma,11,8,3.22,Yes
+TCK-8935,2025-04-25,15,Friday,Cloud Support,Low,Remote - US Client,R. Kulkarni,12,48,131.52,No
+TCK-8936,2025-04-26,8,Saturday,Hardware,Low,Bengaluru,M. Nair,12,48,106.94,No
+TCK-8937,2025-04-26,17,Saturday,Software,Low,Mumbai,A. Sonavane,12,48,104.71,No
+TCK-8938,2025-04-27,11,Sunday,Software,Low,Mumbai,J. Verma,11,48,41.71,Yes
+TCK-8939,2025-04-27,8,Sunday,Access Management,Medium,Bengaluru,M. Nair,11,24,49.68,No
+TCK-8940,2025-04-27,17,Sunday,Networking,Critical,Remote - US Client,P. Deshmukh,11,4,9.37,No
+TCK-8941,2025-04-27,14,Sunday,Hardware,Medium,Remote - US Client,P. Deshmukh,12,24,45.03,No
+TCK-8942,2025-04-27,10,Sunday,Hardware,Low,Remote - US Client,R. Kulkarni,11,48,36.38,Yes
+TCK-8943,2025-04-28,20,Monday,Networking,Low,Pune,P. Deshmukh,11,48,39.97,Yes
+TCK-8944,2025-04-28,11,Monday,Networking,Medium,Bengaluru,P. Deshmukh,11,24,25.25,No
+TCK-8945,2025-04-28,16,Monday,Access Management,High,Hyderabad,R. Kulkarni,12,8,21.48,No
+TCK-8946,2025-04-28,19,Monday,Cloud Support,Low,Pune,K. Shah,11,48,1.96,Yes
+TCK-8947,2025-04-28,12,Monday,Cloud Support,High,Mumbai,S. Iyer,11,8,17.36,No
+TCK-8948,2025-04-28,14,Monday,Cloud Support,Medium,Pune,S. Iyer,11,24,28.26,No
+TCK-8949,2025-04-28,16,Monday,Software,Low,Pune,M. Nair,11,48,34.6,Yes
+TCK-8950,2025-04-28,18,Monday,Hardware,Low,Mumbai,J. Verma,12,48,20.02,Yes
+TCK-8951,2025-04-28,9,Monday,Access Management,Medium,Hyderabad,R. Kulkarni,11,24,3.54,Yes
+TCK-8952,2025-04-28,12,Monday,Software,Low,Hyderabad,P. Deshmukh,11,48,38.52,Yes
+TCK-8953,2025-04-28,15,Monday,Hardware,High,Pune,R. Kulkarni,12,8,11.86,No
+TCK-8954,2025-04-29,8,Tuesday,Networking,Low,Pune,P. Deshmukh,11,48,41.13,Yes
+TCK-8955,2025-04-29,20,Tuesday,Cloud Support,Low,Hyderabad,R. Kulkarni,12,48,82.65,No
+TCK-8956,2025-04-29,9,Tuesday,Cloud Support,Low,Bengaluru,S. Iyer,12,48,25.69,Yes
+TCK-8957,2025-04-29,12,Tuesday,Networking,Critical,Pune,K. Shah,11,4,7.32,No
+TCK-8958,2025-04-29,8,Tuesday,Networking,Low,Remote - US Client,J. Verma,11,48,114.37,No
+TCK-8959,2025-04-29,9,Tuesday,Hardware,Low,Bengaluru,J. Verma,11,48,16.49,Yes
+TCK-8960,2025-04-29,19,Tuesday,Access Management,Low,Pune,J. Verma,11,48,93.52,No
+TCK-8961,2025-04-29,19,Tuesday,Hardware,High,Mumbai,S. Iyer,11,8,11.62,No
+TCK-8962,2025-04-29,20,Tuesday,Hardware,Low,Mumbai,S. Iyer,12,48,78.73,No
+TCK-8963,2025-04-29,9,Tuesday,Cloud Support,Medium,Bengaluru,P. Deshmukh,12,24,2.96,Yes
+TCK-8964,2025-04-29,20,Tuesday,Access Management,Medium,Remote - US Client,J. Verma,11,24,6.33,Yes
+TCK-8965,2025-04-29,18,Tuesday,Hardware,High,Hyderabad,R. Kulkarni,11,8,12.29,No
+TCK-8966,2025-04-30,18,Wednesday,Cloud Support,Medium,Mumbai,A. Sonavane,12,24,54.16,No
+TCK-8967,2025-04-30,18,Wednesday,Access Management,Critical,Mumbai,S. Iyer,11,4,5.22,No
+TCK-8968,2025-04-30,18,Wednesday,Hardware,High,Hyderabad,K. Shah,12,8,10.55,No
+TCK-8969,2025-04-30,8,Wednesday,Hardware,Low,Hyderabad,K. Shah,12,48,44.38,Yes
+TCK-8970,2025-04-30,9,Wednesday,Software,Medium,Pune,S. Iyer,11,24,14.81,Yes
+TCK-8971,2025-04-30,20,Wednesday,Networking,Low,Bengaluru,S. Iyer,11,48,4.37,Yes
+TCK-8972,2025-04-30,20,Wednesday,Networking,Critical,Bengaluru,A. Sonavane,11,4,10.25,No
+TCK-8973,2025-04-30,18,Wednesday,Software,High,Remote - US Client,P. Deshmukh,12,8,19.03,No
+TCK-8974,2025-05-01,9,Thursday,Access Management,Low,Hyderabad,P. Deshmukh,11,48,27.99,Yes
+TCK-8975,2025-05-01,15,Thursday,Hardware,Medium,Pune,S. Iyer,11,24,21.95,Yes
+TCK-8976,2025-05-01,8,Thursday,Cloud Support,Low,Mumbai,M. Nair,11,48,24.58,Yes
+TCK-8977,2025-05-01,15,Thursday,Software,High,Pune,R. Kulkarni,12,8,1.49,Yes
+TCK-8978,2025-05-01,12,Thursday,Cloud Support,Medium,Hyderabad,R. Kulkarni,11,24,25.69,No
+TCK-8979,2025-05-01,9,Thursday,Hardware,Low,Mumbai,P. Deshmukh,11,48,4.57,Yes
+TCK-8980,2025-05-01,20,Thursday,Software,High,Hyderabad,K. Shah,11,8,14.89,No
+TCK-8981,2025-05-01,8,Thursday,Networking,Medium,Remote - US Client,K. Shah,11,24,48.43,No
+TCK-8982,2025-05-01,11,Thursday,Networking,Low,Pune,M. Nair,12,48,38.1,Yes
+TCK-8983,2025-05-01,9,Thursday,Networking,Medium,Remote - US Client,M. Nair,12,24,28.16,No
+TCK-8984,2025-05-01,8,Thursday,Software,Medium,Bengaluru,J. Verma,11,24,28.18,No
+TCK-8985,2025-05-01,17,Thursday,Networking,Medium,Hyderabad,S. Iyer,11,24,29.21,No
+TCK-8986,2025-05-01,19,Thursday,Cloud Support,Medium,Remote - US Client,J. Verma,11,24,40.47,No
+TCK-8987,2025-05-02,8,Friday,Access Management,Low,Remote - US Client,P. Deshmukh,12,48,42.71,Yes
+TCK-8988,2025-05-02,9,Friday,Software,Medium,Remote - US Client,A. Sonavane,12,24,57.99,No
+TCK-8989,2025-05-02,13,Friday,Access Management,Low,Bengaluru,A. Sonavane,12,48,2.47,Yes
+TCK-8990,2025-05-02,17,Friday,Software,Low,Remote - US Client,S. Iyer,11,48,27.16,Yes
+TCK-8991,2025-05-02,17,Friday,Hardware,Critical,Hyderabad,S. Iyer,12,4,5.47,No
+TCK-8992,2025-05-02,9,Friday,Hardware,High,Remote - US Client,A. Sonavane,12,8,11.55,No
+TCK-8993,2025-05-02,14,Friday,Hardware,Medium,Remote - US Client,R. Kulkarni,12,24,7.67,Yes
+TCK-8994,2025-05-02,14,Friday,Networking,Low,Remote - US Client,K. Shah,12,48,71.11,No
+TCK-8995,2025-05-02,18,Friday,Hardware,Critical,Hyderabad,P. Deshmukh,11,4,6.27,No
+TCK-8996,2025-05-02,16,Friday,Software,Medium,Remote - US Client,P. Deshmukh,12,24,34.61,No
+TCK-8997,2025-05-02,13,Friday,Access Management,Critical,Remote - US Client,J. Verma,12,4,6.61,No
+TCK-8998,2025-05-02,16,Friday,Hardware,Medium,Mumbai,K. Shah,11,24,13.68,Yes
+TCK-8999,2025-05-02,15,Friday,Software,High,Bengaluru,J. Verma,12,8,4.49,Yes
+TCK-9000,2025-05-02,9,Friday,Hardware,High,Pune,R. Kulkarni,11,8,18.61,No
+TCK-9001,2025-05-02,9,Friday,Cloud Support,Medium,Hyderabad,S. Iyer,11,24,6.74,Yes
+TCK-9002,2025-05-03,14,Saturday,Software,Low,Bengaluru,R. Kulkarni,11,48,1.72,Yes
+TCK-9003,2025-05-03,15,Saturday,Access Management,Low,Hyderabad,A. Sonavane,11,48,98.44,No
+TCK-9004,2025-05-03,17,Saturday,Hardware,Medium,Pune,A. Sonavane,11,24,38.34,No
+TCK-9005,2025-05-04,11,Sunday,Access Management,Medium,Remote - US Client,A. Sonavane,11,24,5.18,Yes
+TCK-9006,2025-05-04,17,Sunday,Cloud Support,Critical,Mumbai,J. Verma,11,4,7.06,No
+TCK-9007,2025-05-04,10,Sunday,Cloud Support,High,Hyderabad,M. Nair,11,8,21.65,No
+TCK-9008,2025-05-04,9,Sunday,Software,Low,Pune,R. Kulkarni,12,48,100.72,No
+TCK-9009,2025-05-04,14,Sunday,Cloud Support,High,Bengaluru,M. Nair,11,8,18.44,No
+TCK-9010,2025-05-05,9,Monday,Networking,Critical,Bengaluru,M. Nair,11,4,4.51,No
+TCK-9011,2025-05-05,12,Monday,Software,High,Bengaluru,K. Shah,12,8,16.01,No
+TCK-9012,2025-05-05,9,Monday,Access Management,Medium,Remote - US Client,S. Iyer,11,24,16.11,Yes
+TCK-9013,2025-05-05,18,Monday,Hardware,High,Pune,K. Shah,11,8,20.51,No
+TCK-9014,2025-05-05,13,Monday,Hardware,Medium,Bengaluru,R. Kulkarni,12,24,17.46,Yes
+TCK-9015,2025-05-05,10,Monday,Access Management,Medium,Mumbai,K. Shah,11,24,1.63,Yes
+TCK-9016,2025-05-05,19,Monday,Networking,Medium,Mumbai,P. Deshmukh,11,24,66.68,No
+TCK-9017,2025-05-05,8,Monday,Networking,Medium,Pune,J. Verma,11,24,0.86,Yes
+TCK-9018,2025-05-05,16,Monday,Access Management,Medium,Mumbai,K. Shah,11,24,17.67,Yes
+TCK-9019,2025-05-05,11,Monday,Networking,Medium,Hyderabad,R. Kulkarni,12,24,44.98,No
+TCK-9020,2025-05-06,15,Tuesday,Access Management,High,Hyderabad,K. Shah,11,8,21.4,No
+TCK-9021,2025-05-06,8,Tuesday,Networking,Medium,Remote - US Client,S. Iyer,12,24,64.98,No
+TCK-9022,2025-05-06,9,Tuesday,Networking,Medium,Remote - US Client,P. Deshmukh,11,24,17.16,Yes
+TCK-9023,2025-05-06,14,Tuesday,Access Management,Medium,Hyderabad,K. Shah,12,24,28.69,No
+TCK-9024,2025-05-06,17,Tuesday,Cloud Support,Medium,Bengaluru,A. Sonavane,11,24,14.93,Yes
+TCK-9025,2025-05-07,15,Wednesday,Cloud Support,Low,Mumbai,J. Verma,11,48,5.82,Yes
+TCK-9026,2025-05-07,8,Wednesday,Access Management,Low,Remote - US Client,M. Nair,11,48,19.65,Yes
+TCK-9027,2025-05-07,17,Wednesday,Cloud Support,Low,Remote - US Client,P. Deshmukh,11,48,61.3,No
+TCK-9028,2025-05-07,17,Wednesday,Cloud Support,Medium,Remote - US Client,R. Kulkarni,11,24,7.22,Yes
+TCK-9029,2025-05-07,19,Wednesday,Software,Medium,Remote - US Client,A. Sonavane,12,24,27.4,No
+TCK-9030,2025-05-07,18,Wednesday,Networking,High,Pune,A. Sonavane,11,8,15.95,No
+TCK-9031,2025-05-07,11,Wednesday,Software,Low,Hyderabad,J. Verma,11,48,4.65,Yes
+TCK-9032,2025-05-07,20,Wednesday,Software,Medium,Pune,J. Verma,12,24,5.93,Yes
+TCK-9033,2025-05-07,13,Wednesday,Networking,Low,Remote - US Client,P. Deshmukh,11,48,35.56,Yes
+TCK-9034,2025-05-07,12,Wednesday,Software,Critical,Mumbai,M. Nair,11,4,6.25,No
+TCK-9035,2025-05-07,8,Wednesday,Networking,Critical,Pune,J. Verma,12,4,8.26,No
+TCK-9036,2025-05-07,14,Wednesday,Networking,Low,Mumbai,R. Kulkarni,12,48,123.07,No
+TCK-9037,2025-05-07,9,Wednesday,Software,Medium,Mumbai,M. Nair,12,24,51.92,No
+TCK-9038,2025-05-07,10,Wednesday,Access Management,High,Mumbai,R. Kulkarni,11,8,6.31,Yes
+TCK-9039,2025-05-07,12,Wednesday,Hardware,High,Mumbai,J. Verma,12,8,21.45,No
+TCK-9040,2025-05-08,10,Thursday,Cloud Support,High,Bengaluru,J. Verma,12,8,11.83,No
+TCK-9041,2025-05-08,10,Thursday,Software,High,Hyderabad,K. Shah,11,8,11.01,No
+TCK-9042,2025-05-08,17,Thursday,Software,Medium,Pune,R. Kulkarni,12,24,22.67,Yes
+TCK-9043,2025-05-08,9,Thursday,Hardware,Low,Mumbai,K. Shah,11,48,41.89,Yes
+TCK-9044,2025-05-08,18,Thursday,Software,Low,Bengaluru,J. Verma,12,48,77.44,No
+TCK-9045,2025-05-08,13,Thursday,Cloud Support,Low,Mumbai,A. Sonavane,11,48,42.27,Yes
+TCK-9046,2025-05-08,10,Thursday,Networking,Low,Hyderabad,A. Sonavane,11,48,4.39,Yes
+TCK-9047,2025-05-08,15,Thursday,Networking,High,Hyderabad,K. Shah,11,8,11.58,No
+TCK-9048,2025-05-08,15,Thursday,Cloud Support,High,Bengaluru,J. Verma,11,8,20.49,No
+TCK-9049,2025-05-08,14,Thursday,Hardware,High,Mumbai,S. Iyer,11,8,1.24,Yes
+TCK-9050,2025-05-08,18,Thursday,Software,Medium,Pune,J. Verma,11,24,61.39,No
+TCK-9051,2025-05-08,15,Thursday,Software,Medium,Mumbai,A. Sonavane,11,24,34.57,No
+TCK-9052,2025-05-08,16,Thursday,Access Management,Low,Mumbai,R. Kulkarni,12,48,35.22,Yes
+TCK-9053,2025-05-08,15,Thursday,Hardware,Medium,Pune,A. Sonavane,11,24,30.55,No
+TCK-9054,2025-05-08,18,Thursday,Software,Medium,Mumbai,M. Nair,12,24,11.67,Yes
+TCK-9055,2025-05-09,16,Friday,Access Management,Medium,Bengaluru,P. Deshmukh,12,24,49.33,No
+TCK-9056,2025-05-09,17,Friday,Software,High,Remote - US Client,P. Deshmukh,12,8,16.22,No
+TCK-9057,2025-05-09,16,Friday,Hardware,Low,Bengaluru,K. Shah,11,48,39.42,Yes
+TCK-9058,2025-05-09,15,Friday,Networking,Low,Remote - US Client,J. Verma,12,48,2.08,Yes
+TCK-9059,2025-05-09,14,Friday,Hardware,Medium,Mumbai,P. Deshmukh,12,24,16.3,Yes
+TCK-9060,2025-05-09,14,Friday,Networking,Low,Pune,S. Iyer,11,48,38.95,Yes
+TCK-9061,2025-05-10,14,Saturday,Cloud Support,Medium,Hyderabad,K. Shah,12,24,47.11,No
+TCK-9062,2025-05-10,14,Saturday,Cloud Support,Low,Hyderabad,J. Verma,11,48,70.2,No
+TCK-9063,2025-05-10,18,Saturday,Cloud Support,Medium,Pune,R. Kulkarni,12,24,58.69,No
+TCK-9064,2025-05-11,15,Sunday,Access Management,Low,Hyderabad,K. Shah,11,48,19.89,Yes
+TCK-9065,2025-05-11,8,Sunday,Access Management,Medium,Pune,K. Shah,11,24,36.18,No
+TCK-9066,2025-05-11,20,Sunday,Networking,High,Pune,P. Deshmukh,12,8,19.22,No
+TCK-9067,2025-05-12,9,Monday,Access Management,Medium,Mumbai,K. Shah,11,24,17.54,Yes
+TCK-9068,2025-05-12,9,Monday,Hardware,High,Bengaluru,S. Iyer,11,8,19.94,No
+TCK-9069,2025-05-12,8,Monday,Software,Medium,Pune,A. Sonavane,12,24,45.94,No
+TCK-9070,2025-05-12,15,Monday,Access Management,Medium,Bengaluru,S. Iyer,11,24,0.84,Yes
+TCK-9071,2025-05-12,20,Monday,Software,Low,Pune,R. Kulkarni,11,48,1.57,Yes
+TCK-9072,2025-05-12,16,Monday,Hardware,Medium,Hyderabad,J. Verma,12,24,48.39,No
+TCK-9073,2025-05-12,11,Monday,Software,Critical,Bengaluru,M. Nair,12,4,4.46,No
+TCK-9074,2025-05-12,8,Monday,Hardware,Medium,Bengaluru,A. Sonavane,12,24,14.36,Yes
+TCK-9075,2025-05-12,15,Monday,Access Management,High,Bengaluru,S. Iyer,12,8,10.26,No
+TCK-9076,2025-05-12,13,Monday,Software,Medium,Hyderabad,M. Nair,11,24,57.8,No
+TCK-9077,2025-05-12,20,Monday,Access Management,Low,Mumbai,M. Nair,12,48,52.07,No
+TCK-9078,2025-05-12,18,Monday,Software,Medium,Hyderabad,J. Verma,11,24,54.19,No
+TCK-9079,2025-05-12,20,Monday,Hardware,Medium,Mumbai,P. Deshmukh,11,24,34.56,No
+TCK-9080,2025-05-13,20,Tuesday,Software,Low,Pune,K. Shah,11,48,45.56,Yes
+TCK-9081,2025-05-13,16,Tuesday,Cloud Support,Medium,Pune,S. Iyer,11,24,11.08,Yes
+TCK-9082,2025-05-13,12,Tuesday,Software,Medium,Mumbai,A. Sonavane,11,24,12.03,Yes
+TCK-9083,2025-05-13,19,Tuesday,Hardware,Medium,Pune,P. Deshmukh,12,24,60.87,No
+TCK-9084,2025-05-13,12,Tuesday,Networking,Low,Remote - US Client,P. Deshmukh,11,48,74.21,No
+TCK-9085,2025-05-13,19,Tuesday,Access Management,Critical,Bengaluru,J. Verma,11,4,11.0,No
+TCK-9086,2025-05-13,20,Tuesday,Networking,Low,Pune,S. Iyer,12,48,13.8,Yes
+TCK-9087,2025-05-13,19,Tuesday,Access Management,Low,Bengaluru,A. Sonavane,11,48,53.5,No
+TCK-9088,2025-05-13,18,Tuesday,Software,Low,Bengaluru,A. Sonavane,11,48,13.12,Yes
+TCK-9089,2025-05-13,9,Tuesday,Networking,Medium,Hyderabad,S. Iyer,11,24,8.69,Yes
+TCK-9090,2025-05-13,14,Tuesday,Cloud Support,Medium,Mumbai,S. Iyer,11,24,13.82,Yes
+TCK-9091,2025-05-13,13,Tuesday,Software,Medium,Hyderabad,P. Deshmukh,12,24,28.0,No
+TCK-9092,2025-05-13,8,Tuesday,Networking,Low,Pune,R. Kulkarni,11,48,41.3,Yes
+TCK-9093,2025-05-13,15,Tuesday,Cloud Support,Low,Remote - US Client,K. Shah,11,48,35.57,Yes
+TCK-9094,2025-05-13,16,Tuesday,Hardware,Medium,Pune,P. Deshmukh,11,24,56.52,No
+TCK-9095,2025-05-13,9,Tuesday,Hardware,Low,Bengaluru,A. Sonavane,11,48,45.08,Yes
+TCK-9096,2025-05-14,17,Wednesday,Hardware,Critical,Mumbai,M. Nair,11,4,4.57,No
+TCK-9097,2025-05-14,20,Wednesday,Access Management,Low,Pune,M. Nair,11,48,31.45,Yes
+TCK-9098,2025-05-14,15,Wednesday,Access Management,Low,Bengaluru,A. Sonavane,11,48,39.11,Yes
+TCK-9099,2025-05-14,19,Wednesday,Hardware,Low,Remote - US Client,A. Sonavane,12,48,65.38,No
+TCK-9100,2025-05-14,9,Wednesday,Cloud Support,High,Bengaluru,R. Kulkarni,11,8,3.42,Yes
+TCK-9101,2025-05-14,18,Wednesday,Cloud Support,High,Bengaluru,S. Iyer,12,8,11.2,No
+TCK-9102,2025-05-14,20,Wednesday,Software,Critical,Hyderabad,J. Verma,11,4,10.68,No
+TCK-9103,2025-05-14,16,Wednesday,Software,High,Bengaluru,J. Verma,11,8,15.0,No
+TCK-9104,2025-05-14,11,Wednesday,Hardware,High,Remote - US Client,P. Deshmukh,12,8,20.02,No
+TCK-9105,2025-05-14,19,Wednesday,Networking,Critical,Mumbai,M. Nair,11,4,5.97,No
+TCK-9106,2025-05-14,18,Wednesday,Cloud Support,Critical,Hyderabad,M. Nair,11,4,8.41,No
+TCK-9107,2025-05-14,12,Wednesday,Software,High,Hyderabad,M. Nair,12,8,18.85,No
+TCK-9108,2025-05-14,10,Wednesday,Hardware,High,Pune,R. Kulkarni,11,8,2.93,Yes
+TCK-9109,2025-05-15,13,Thursday,Cloud Support,Low,Hyderabad,P. Deshmukh,12,48,12.58,Yes
+TCK-9110,2025-05-15,17,Thursday,Networking,Medium,Mumbai,P. Deshmukh,11,24,28.76,No
+TCK-9111,2025-05-15,20,Thursday,Networking,Medium,Pune,P. Deshmukh,12,24,51.59,No
+TCK-9112,2025-05-15,12,Thursday,Hardware,Medium,Hyderabad,S. Iyer,11,24,9.65,Yes
+TCK-9113,2025-05-15,9,Thursday,Networking,Medium,Bengaluru,M. Nair,11,24,33.6,No
+TCK-9114,2025-05-15,13,Thursday,Cloud Support,Low,Mumbai,A. Sonavane,12,48,14.95,Yes
+TCK-9115,2025-05-15,8,Thursday,Hardware,Low,Hyderabad,R. Kulkarni,11,48,14.89,Yes
+TCK-9116,2025-05-15,19,Thursday,Hardware,High,Bengaluru,J. Verma,11,8,10.15,No
+TCK-9117,2025-05-15,20,Thursday,Hardware,Medium,Remote - US Client,P. Deshmukh,11,24,13.72,Yes
+TCK-9118,2025-05-15,11,Thursday,Hardware,High,Mumbai,K. Shah,12,8,10.57,No
+TCK-9119,2025-05-15,16,Thursday,Networking,High,Bengaluru,K. Shah,11,8,11.43,No
+TCK-9120,2025-05-15,15,Thursday,Networking,Medium,Remote - US Client,A. Sonavane,11,24,8.55,Yes
+TCK-9121,2025-05-15,14,Thursday,Access Management,Medium,Pune,S. Iyer,11,24,22.54,Yes
+TCK-9122,2025-05-15,14,Thursday,Cloud Support,Medium,Hyderabad,R. Kulkarni,12,24,54.99,No
+TCK-9123,2025-05-15,8,Thursday,Software,Critical,Mumbai,P. Deshmukh,11,4,5.69,No
+TCK-9124,2025-05-16,17,Friday,Cloud Support,Low,Mumbai,R. Kulkarni,11,48,121.33,No
+TCK-9125,2025-05-16,15,Friday,Networking,Critical,Bengaluru,J. Verma,12,4,10.77,No
+TCK-9126,2025-05-16,12,Friday,Hardware,High,Pune,P. Deshmukh,11,8,2.84,Yes
+TCK-9127,2025-05-16,10,Friday,Access Management,Medium,Mumbai,R. Kulkarni,11,24,18.28,Yes
+TCK-9128,2025-05-16,8,Friday,Networking,Low,Hyderabad,R. Kulkarni,12,48,28.9,Yes
+TCK-9129,2025-05-16,17,Friday,Hardware,Low,Hyderabad,K. Shah,11,48,25.48,Yes
+TCK-9130,2025-05-16,14,Friday,Cloud Support,Low,Remote - US Client,A. Sonavane,11,48,41.3,Yes
+TCK-9131,2025-05-17,11,Saturday,Networking,Medium,Hyderabad,S. Iyer,11,24,53.37,No
+TCK-9132,2025-05-17,19,Saturday,Hardware,High,Remote - US Client,S. Iyer,11,8,17.47,No
+TCK-9133,2025-05-17,12,Saturday,Software,High,Mumbai,A. Sonavane,11,8,21.52,No
+TCK-9134,2025-05-17,13,Saturday,Software,High,Hyderabad,A. Sonavane,12,8,14.78,No
+TCK-9135,2025-05-18,12,Sunday,Software,Medium,Pune,M. Nair,11,24,29.59,No
+TCK-9136,2025-05-18,17,Sunday,Hardware,Low,Hyderabad,R. Kulkarni,11,48,51.03,No
+TCK-9137,2025-05-19,13,Monday,Access Management,Low,Pune,K. Shah,12,48,111.15,No
+TCK-9138,2025-05-19,13,Monday,Access Management,Critical,Pune,J. Verma,12,4,7.49,No
+TCK-9139,2025-05-19,16,Monday,Access Management,High,Bengaluru,R. Kulkarni,11,8,6.72,Yes
+TCK-9140,2025-05-19,15,Monday,Hardware,Low,Bengaluru,K. Shah,11,48,44.35,Yes
+TCK-9141,2025-05-19,13,Monday,Cloud Support,Low,Pune,K. Shah,11,48,71.81,No
+TCK-9142,2025-05-19,11,Monday,Access Management,Low,Bengaluru,A. Sonavane,11,48,9.49,Yes
+TCK-9143,2025-05-19,11,Monday,Software,Medium,Bengaluru,M. Nair,11,24,49.28,No
+TCK-9144,2025-05-19,18,Monday,Networking,Medium,Remote - US Client,K. Shah,11,24,26.09,No
+TCK-9145,2025-05-20,16,Tuesday,Networking,Low,Bengaluru,J. Verma,12,48,58.87,No
+TCK-9146,2025-05-20,20,Tuesday,Hardware,Low,Remote - US Client,J. Verma,12,48,56.62,No
+TCK-9147,2025-05-20,20,Tuesday,Networking,High,Bengaluru,S. Iyer,12,8,12.56,No
+TCK-9148,2025-05-20,11,Tuesday,Cloud Support,Low,Mumbai,K. Shah,11,48,87.47,No
+TCK-9149,2025-05-20,12,Tuesday,Cloud Support,Medium,Bengaluru,S. Iyer,11,24,4.87,Yes
+TCK-9150,2025-05-21,10,Wednesday,Networking,Medium,Bengaluru,M. Nair,12,24,54.08,No
+TCK-9151,2025-05-21,10,Wednesday,Software,Critical,Pune,K. Shah,12,4,9.51,No
+TCK-9152,2025-05-21,10,Wednesday,Software,Low,Mumbai,M. Nair,12,48,38.05,Yes
+TCK-9153,2025-05-21,16,Wednesday,Software,Medium,Hyderabad,R. Kulkarni,12,24,48.15,No
+TCK-9154,2025-05-21,18,Wednesday,Hardware,Low,Mumbai,A. Sonavane,11,48,34.52,Yes
+TCK-9155,2025-05-22,12,Thursday,Networking,Medium,Pune,R. Kulkarni,11,24,18.25,Yes
+TCK-9156,2025-05-22,14,Thursday,Networking,Medium,Pune,J. Verma,11,24,55.79,No
+TCK-9157,2025-05-22,10,Thursday,Cloud Support,Medium,Bengaluru,R. Kulkarni,12,24,7.58,Yes
+TCK-9158,2025-05-22,16,Thursday,Software,Medium,Remote - US Client,S. Iyer,12,24,49.36,No
+TCK-9159,2025-05-22,13,Thursday,Software,High,Mumbai,M. Nair,11,8,6.36,Yes
+TCK-9160,2025-05-22,20,Thursday,Networking,High,Remote - US Client,M. Nair,12,8,11.85,No
+TCK-9161,2025-05-22,10,Thursday,Networking,Medium,Remote - US Client,A. Sonavane,11,24,40.26,No
+TCK-9162,2025-05-23,12,Friday,Networking,Low,Hyderabad,J. Verma,12,48,0.99,Yes
+TCK-9163,2025-05-23,9,Friday,Hardware,High,Bengaluru,K. Shah,11,8,4.77,Yes
+TCK-9164,2025-05-23,12,Friday,Access Management,Medium,Mumbai,S. Iyer,11,24,3.05,Yes
+TCK-9165,2025-05-23,13,Friday,Cloud Support,Low,Bengaluru,A. Sonavane,11,48,20.58,Yes
+TCK-9166,2025-05-23,13,Friday,Software,High,Remote - US Client,M. Nair,12,8,1.83,Yes
+TCK-9167,2025-05-23,9,Friday,Hardware,High,Bengaluru,K. Shah,11,8,1.32,Yes
+TCK-9168,2025-05-23,16,Friday,Networking,High,Remote - US Client,S. Iyer,11,8,6.8,Yes
+TCK-9169,2025-05-23,9,Friday,Hardware,Medium,Remote - US Client,M. Nair,11,24,7.84,Yes
+TCK-9170,2025-05-23,8,Friday,Access Management,Medium,Mumbai,R. Kulkarni,11,24,21.87,Yes
+TCK-9171,2025-05-23,16,Friday,Hardware,High,Pune,P. Deshmukh,12,8,18.73,No
+TCK-9172,2025-05-23,12,Friday,Cloud Support,Medium,Hyderabad,J. Verma,11,24,13.6,Yes
+TCK-9173,2025-05-23,19,Friday,Hardware,Medium,Bengaluru,M. Nair,12,24,45.54,No
+TCK-9174,2025-05-23,10,Friday,Access Management,High,Remote - US Client,P. Deshmukh,12,8,5.11,Yes
+TCK-9175,2025-05-24,19,Saturday,Cloud Support,Low,Mumbai,K. Shah,11,48,118.5,No
+TCK-9176,2025-05-24,17,Saturday,Networking,Low,Hyderabad,S. Iyer,12,48,66.37,No
+TCK-9177,2025-05-24,9,Saturday,Access Management,Low,Mumbai,P. Deshmukh,11,48,95.8,No
+TCK-9178,2025-05-24,16,Saturday,Access Management,Medium,Hyderabad,M. Nair,11,24,36.52,No
+TCK-9179,2025-05-24,13,Saturday,Cloud Support,Low,Remote - US Client,M. Nair,12,48,8.94,Yes
+TCK-9180,2025-05-25,13,Sunday,Access Management,Low,Mumbai,M. Nair,12,48,68.74,No
+TCK-9181,2025-05-25,11,Sunday,Cloud Support,Medium,Pune,R. Kulkarni,11,24,58.32,No
+TCK-9182,2025-05-26,18,Monday,Networking,Low,Hyderabad,S. Iyer,12,48,128.8,No
+TCK-9183,2025-05-26,19,Monday,Access Management,Medium,Bengaluru,J. Verma,11,24,10.15,Yes
+TCK-9184,2025-05-26,8,Monday,Access Management,Medium,Bengaluru,P. Deshmukh,11,24,4.4,Yes
+TCK-9185,2025-05-26,19,Monday,Cloud Support,Low,Remote - US Client,A. Sonavane,12,48,65.25,No
+TCK-9186,2025-05-26,9,Monday,Software,Medium,Remote - US Client,M. Nair,12,24,7.34,Yes
+TCK-9187,2025-05-26,17,Monday,Cloud Support,Medium,Bengaluru,P. Deshmukh,11,24,40.81,No
+TCK-9188,2025-05-26,12,Monday,Software,High,Bengaluru,J. Verma,11,8,6.78,Yes
+TCK-9189,2025-05-26,16,Monday,Networking,Medium,Mumbai,P. Deshmukh,12,24,47.27,No
+TCK-9190,2025-05-26,14,Monday,Cloud Support,Low,Bengaluru,R. Kulkarni,11,48,22.64,Yes
+TCK-9191,2025-05-27,12,Tuesday,Software,Medium,Mumbai,M. Nair,11,24,14.47,Yes
+TCK-9192,2025-05-27,12,Tuesday,Cloud Support,Critical,Hyderabad,M. Nair,11,4,5.44,No
+TCK-9193,2025-05-27,12,Tuesday,Networking,Low,Mumbai,S. Iyer,12,48,81.53,No
+TCK-9194,2025-05-27,17,Tuesday,Cloud Support,High,Hyderabad,A. Sonavane,11,8,14.56,No
+TCK-9195,2025-05-27,9,Tuesday,Networking,Medium,Bengaluru,S. Iyer,11,24,1.96,Yes
+TCK-9196,2025-05-27,19,Tuesday,Access Management,Medium,Pune,R. Kulkarni,11,24,38.05,No
+TCK-9197,2025-05-27,19,Tuesday,Software,Critical,Bengaluru,J. Verma,11,4,8.2,No
+TCK-9198,2025-05-27,8,Tuesday,Cloud Support,Medium,Pune,A. Sonavane,12,24,50.52,No
+TCK-9199,2025-05-27,10,Tuesday,Cloud Support,Low,Hyderabad,S. Iyer,12,48,12.5,Yes
+TCK-9200,2025-05-27,19,Tuesday,Hardware,Low,Mumbai,J. Verma,11,48,56.48,No
+TCK-9201,2025-05-28,18,Wednesday,Software,Medium,Remote - US Client,J. Verma,11,24,49.18,No
+TCK-9202,2025-05-28,8,Wednesday,Networking,Medium,Bengaluru,S. Iyer,11,24,3.95,Yes
+TCK-9203,2025-05-28,15,Wednesday,Software,Low,Remote - US Client,A. Sonavane,11,48,0.68,Yes
+TCK-9204,2025-05-28,17,Wednesday,Networking,Low,Mumbai,P. Deshmukh,11,48,131.33,No
+TCK-9205,2025-05-28,20,Wednesday,Software,Medium,Hyderabad,R. Kulkarni,11,24,16.81,Yes
+TCK-9206,2025-05-28,18,Wednesday,Access Management,Low,Mumbai,K. Shah,11,48,129.09,No
+TCK-9207,2025-05-28,19,Wednesday,Cloud Support,High,Mumbai,A. Sonavane,12,8,12.86,No
+TCK-9208,2025-05-29,15,Thursday,Cloud Support,Medium,Hyderabad,P. Deshmukh,12,24,57.55,No
+TCK-9209,2025-05-29,10,Thursday,Hardware,Medium,Hyderabad,P. Deshmukh,11,24,19.5,Yes
+TCK-9210,2025-05-29,13,Thursday,Cloud Support,Critical,Remote - US Client,R. Kulkarni,11,4,8.6,No
+TCK-9211,2025-05-29,15,Thursday,Cloud Support,Medium,Pune,R. Kulkarni,11,24,1.25,Yes
+TCK-9212,2025-05-29,11,Thursday,Access Management,Medium,Pune,R. Kulkarni,11,24,6.62,Yes
+TCK-9213,2025-05-29,15,Thursday,Software,Low,Bengaluru,A. Sonavane,12,48,17.38,Yes
+TCK-9214,2025-05-30,8,Friday,Access Management,Low,Mumbai,M. Nair,12,48,87.21,No
+TCK-9215,2025-05-30,10,Friday,Hardware,Low,Remote - US Client,K. Shah,11,48,26.32,Yes
+TCK-9216,2025-05-30,16,Friday,Hardware,Medium,Remote - US Client,R. Kulkarni,11,24,33.0,No
+TCK-9217,2025-05-30,13,Friday,Hardware,High,Mumbai,R. Kulkarni,12,8,11.5,No
+TCK-9218,2025-05-30,20,Friday,Software,Low,Mumbai,A. Sonavane,12,48,1.5,Yes
+TCK-9219,2025-05-30,8,Friday,Cloud Support,High,Hyderabad,S. Iyer,11,8,14.03,No
+TCK-9220,2025-05-30,18,Friday,Hardware,Medium,Pune,J. Verma,11,24,3.12,Yes
+TCK-9221,2025-05-30,16,Friday,Access Management,Low,Bengaluru,J. Verma,12,48,11.03,Yes
+TCK-9222,2025-05-30,20,Friday,Networking,Low,Mumbai,P. Deshmukh,11,48,51.96,No
+TCK-9223,2025-05-30,20,Friday,Access Management,High,Hyderabad,J. Verma,12,8,20.2,No
+TCK-9224,2025-05-30,18,Friday,Access Management,Low,Remote - US Client,J. Verma,11,48,69.51,No
+TCK-9225,2025-05-30,18,Friday,Hardware,Medium,Pune,A. Sonavane,12,24,46.52,No
+TCK-9226,2025-05-30,10,Friday,Access Management,Medium,Remote - US Client,M. Nair,11,24,13.39,Yes
+TCK-9227,2025-05-30,10,Friday,Networking,Low,Pune,R. Kulkarni,11,48,2.36,Yes
+TCK-9228,2025-05-30,15,Friday,Networking,Low,Pune,M. Nair,12,48,96.27,No
+TCK-9229,2025-05-31,14,Saturday,Cloud Support,Low,Pune,S. Iyer,12,48,117.76,No
+TCK-9230,2025-05-31,14,Saturday,Hardware,Low,Bengaluru,K. Shah,11,48,70.44,No
+TCK-9231,2025-05-31,9,Saturday,Access Management,Critical,Hyderabad,A. Sonavane,12,4,8.62,No
+TCK-9232,2025-06-01,11,Sunday,Networking,High,Remote - US Client,A. Sonavane,11,8,18.54,No
+TCK-9233,2025-06-01,11,Sunday,Hardware,High,Remote - US Client,M. Nair,11,8,16.25,No
+TCK-9234,2025-06-02,15,Monday,Hardware,Medium,Bengaluru,K. Shah,11,24,8.47,Yes
+TCK-9235,2025-06-02,8,Monday,Hardware,Medium,Remote - US Client,P. Deshmukh,11,24,11.91,Yes
+TCK-9236,2025-06-02,18,Monday,Software,High,Remote - US Client,K. Shah,12,8,17.74,No
+TCK-9237,2025-06-02,16,Monday,Cloud Support,Medium,Mumbai,K. Shah,11,24,10.25,Yes
+TCK-9238,2025-06-02,8,Monday,Hardware,High,Pune,J. Verma,11,8,5.73,Yes
+TCK-9239,2025-06-02,14,Monday,Hardware,Low,Bengaluru,S. Iyer,12,48,34.29,Yes
+TCK-9240,2025-06-02,12,Monday,Hardware,High,Pune,P. Deshmukh,11,8,5.84,Yes
+TCK-9241,2025-06-02,12,Monday,Software,Low,Remote - US Client,J. Verma,11,48,20.07,Yes
+TCK-9242,2025-06-02,18,Monday,Hardware,Low,Hyderabad,P. Deshmukh,11,48,7.09,Yes
+TCK-9243,2025-06-02,15,Monday,Access Management,High,Mumbai,M. Nair,11,8,1.73,Yes
+TCK-9244,2025-06-03,20,Tuesday,Cloud Support,Medium,Remote - US Client,M. Nair,11,24,37.65,No
+TCK-9245,2025-06-03,17,Tuesday,Networking,Medium,Pune,J. Verma,11,24,48.81,No
+TCK-9246,2025-06-03,11,Tuesday,Networking,Low,Bengaluru,A. Sonavane,11,48,3.18,Yes
+TCK-9247,2025-06-03,14,Tuesday,Access Management,Low,Pune,S. Iyer,12,48,14.51,Yes
+TCK-9248,2025-06-03,16,Tuesday,Access Management,Medium,Hyderabad,J. Verma,11,24,3.79,Yes
+TCK-9249,2025-06-03,18,Tuesday,Hardware,High,Pune,K. Shah,11,8,15.89,No
+TCK-9250,2025-06-03,11,Tuesday,Hardware,Medium,Pune,R. Kulkarni,12,24,4.98,Yes
+TCK-9251,2025-06-03,13,Tuesday,Access Management,Low,Bengaluru,K. Shah,12,48,37.6,Yes
+TCK-9252,2025-06-03,18,Tuesday,Cloud Support,Critical,Mumbai,A. Sonavane,11,4,4.64,No
+TCK-9253,2025-06-03,20,Tuesday,Cloud Support,Critical,Mumbai,A. Sonavane,11,4,6.7,No
+TCK-9254,2025-06-03,14,Tuesday,Software,Medium,Hyderabad,M. Nair,11,24,56.57,No
+TCK-9255,2025-06-03,20,Tuesday,Hardware,High,Remote - US Client,K. Shah,11,8,6.42,Yes
+TCK-9256,2025-06-03,15,Tuesday,Hardware,Low,Remote - US Client,P. Deshmukh,11,48,18.16,Yes
+TCK-9257,2025-06-03,19,Tuesday,Access Management,High,Pune,K. Shah,12,8,21.6,No
+TCK-9258,2025-06-04,19,Wednesday,Software,Critical,Hyderabad,J. Verma,11,4,10.35,No
+TCK-9259,2025-06-04,15,Wednesday,Access Management,Medium,Mumbai,P. Deshmukh,12,24,13.05,Yes
+TCK-9260,2025-06-04,15,Wednesday,Cloud Support,High,Bengaluru,A. Sonavane,11,8,13.02,No
+TCK-9261,2025-06-04,13,Wednesday,Networking,High,Hyderabad,P. Deshmukh,11,8,1.87,Yes
+TCK-9262,2025-06-04,16,Wednesday,Cloud Support,Low,Mumbai,K. Shah,11,48,31.57,Yes
+TCK-9263,2025-06-04,13,Wednesday,Software,Low,Bengaluru,J. Verma,11,48,3.2,Yes
+TCK-9264,2025-06-04,11,Wednesday,Networking,Low,Pune,S. Iyer,11,48,104.93,No
+TCK-9265,2025-06-04,17,Wednesday,Access Management,Low,Remote - US Client,P. Deshmukh,11,48,10.84,Yes
+TCK-9266,2025-06-04,19,Wednesday,Cloud Support,High,Pune,S. Iyer,11,8,11.02,No
+TCK-9267,2025-06-05,19,Thursday,Cloud Support,Critical,Remote - US Client,A. Sonavane,11,4,8.51,No
+TCK-9268,2025-06-05,12,Thursday,Access Management,High,Bengaluru,R. Kulkarni,11,8,13.87,No
+TCK-9269,2025-06-05,15,Thursday,Hardware,Low,Bengaluru,R. Kulkarni,11,48,3.05,Yes
+TCK-9270,2025-06-05,16,Thursday,Access Management,High,Mumbai,P. Deshmukh,12,8,1.55,Yes
+TCK-9271,2025-06-05,9,Thursday,Software,High,Mumbai,J. Verma,12,8,6.11,Yes
+TCK-9272,2025-06-05,10,Thursday,Access Management,Medium,Pune,P. Deshmukh,12,24,41.52,No
+TCK-9273,2025-06-05,15,Thursday,Hardware,Medium,Pune,M. Nair,11,24,17.89,Yes
+TCK-9274,2025-06-06,19,Friday,Networking,Low,Bengaluru,K. Shah,11,48,28.37,Yes
+TCK-9275,2025-06-06,9,Friday,Cloud Support,High,Bengaluru,J. Verma,11,8,8.44,No
+TCK-9276,2025-06-06,16,Friday,Hardware,High,Pune,M. Nair,11,8,2.93,Yes
+TCK-9277,2025-06-06,11,Friday,Access Management,Low,Mumbai,R. Kulkarni,12,48,27.56,Yes
+TCK-9278,2025-06-06,11,Friday,Networking,Critical,Hyderabad,A. Sonavane,11,4,5.91,No
+TCK-9279,2025-06-06,11,Friday,Access Management,Low,Mumbai,R. Kulkarni,11,48,6.49,Yes
+TCK-9280,2025-06-06,13,Friday,Access Management,Low,Bengaluru,P. Deshmukh,11,48,45.59,Yes
+TCK-9281,2025-06-06,8,Friday,Hardware,Low,Bengaluru,P. Deshmukh,11,48,15.13,Yes
+TCK-9282,2025-06-06,19,Friday,Networking,Medium,Pune,R. Kulkarni,12,24,52.87,No
+TCK-9283,2025-06-06,18,Friday,Hardware,Low,Bengaluru,A. Sonavane,11,48,87.47,No
+TCK-9284,2025-06-06,16,Friday,Software,Low,Mumbai,J. Verma,11,48,45.09,Yes
+TCK-9285,2025-06-06,15,Friday,Cloud Support,Low,Remote - US Client,K. Shah,12,48,69.47,No
+TCK-9286,2025-06-07,11,Saturday,Networking,Medium,Bengaluru,A. Sonavane,12,24,26.52,No
+TCK-9287,2025-06-07,13,Saturday,Cloud Support,Critical,Bengaluru,J. Verma,11,4,8.75,No
+TCK-9288,2025-06-08,11,Sunday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,54.33,No
+TCK-9289,2025-06-08,19,Sunday,Networking,Medium,Remote - US Client,J. Verma,12,24,60.28,No
+TCK-9290,2025-06-08,9,Sunday,Software,Medium,Pune,J. Verma,12,24,29.84,No
+TCK-9291,2025-06-08,8,Sunday,Software,High,Remote - US Client,M. Nair,12,8,10.87,No
+TCK-9292,2025-06-09,10,Monday,Cloud Support,Low,Mumbai,R. Kulkarni,12,48,90.25,No
+TCK-9293,2025-06-09,19,Monday,Networking,High,Bengaluru,S. Iyer,11,8,12.3,No
+TCK-9294,2025-06-09,17,Monday,Networking,Medium,Pune,A. Sonavane,11,24,3.38,Yes
+TCK-9295,2025-06-09,17,Monday,Networking,Medium,Hyderabad,P. Deshmukh,11,24,3.65,Yes
+TCK-9296,2025-06-09,15,Monday,Networking,Medium,Bengaluru,M. Nair,11,24,27.02,No
+TCK-9297,2025-06-09,13,Monday,Hardware,Low,Remote - US Client,S. Iyer,11,48,19.8,Yes
+TCK-9298,2025-06-09,16,Monday,Networking,Low,Bengaluru,R. Kulkarni,12,48,6.56,Yes
+TCK-9299,2025-06-09,13,Monday,Hardware,Medium,Hyderabad,R. Kulkarni,11,24,1.14,Yes
+TCK-9300,2025-06-09,18,Monday,Software,Low,Mumbai,M. Nair,11,48,58.39,No
+TCK-9301,2025-06-09,17,Monday,Networking,High,Bengaluru,S. Iyer,12,8,18.24,No
+TCK-9302,2025-06-09,15,Monday,Software,Low,Mumbai,K. Shah,11,48,29.63,Yes
+TCK-9303,2025-06-09,8,Monday,Networking,Low,Remote - US Client,S. Iyer,11,48,16.05,Yes
+TCK-9304,2025-06-09,8,Monday,Access Management,Medium,Hyderabad,P. Deshmukh,11,24,59.0,No
+TCK-9305,2025-06-10,8,Tuesday,Networking,Medium,Hyderabad,P. Deshmukh,11,24,1.5,Yes
+TCK-9306,2025-06-10,11,Tuesday,Networking,Medium,Hyderabad,S. Iyer,11,24,42.75,No
+TCK-9307,2025-06-10,14,Tuesday,Networking,Medium,Bengaluru,K. Shah,11,24,21.3,Yes
+TCK-9308,2025-06-10,8,Tuesday,Networking,Medium,Remote - US Client,J. Verma,11,24,1.68,Yes
+TCK-9309,2025-06-10,20,Tuesday,Networking,Low,Mumbai,M. Nair,12,48,62.92,No
+TCK-9310,2025-06-10,18,Tuesday,Networking,Low,Hyderabad,S. Iyer,12,48,90.7,No
+TCK-9311,2025-06-10,9,Tuesday,Cloud Support,High,Mumbai,A. Sonavane,11,8,13.31,No
+TCK-9312,2025-06-10,17,Tuesday,Access Management,High,Mumbai,M. Nair,12,8,9.35,No
+TCK-9313,2025-06-10,8,Tuesday,Software,High,Hyderabad,K. Shah,11,8,20.15,No
+TCK-9314,2025-06-11,14,Wednesday,Networking,Low,Remote - US Client,M. Nair,11,48,36.17,Yes
+TCK-9315,2025-06-11,10,Wednesday,Access Management,Critical,Bengaluru,K. Shah,11,4,8.3,No
+TCK-9316,2025-06-11,18,Wednesday,Hardware,Medium,Bengaluru,S. Iyer,11,24,9.79,Yes
+TCK-9317,2025-06-11,12,Wednesday,Hardware,Medium,Bengaluru,P. Deshmukh,11,24,12.91,Yes
+TCK-9318,2025-06-11,20,Wednesday,Access Management,Medium,Hyderabad,A. Sonavane,12,24,46.2,No
+TCK-9319,2025-06-11,9,Wednesday,Networking,Low,Bengaluru,A. Sonavane,11,48,26.16,Yes
+TCK-9320,2025-06-11,15,Wednesday,Software,Low,Remote - US Client,P. Deshmukh,11,48,14.95,Yes
+TCK-9321,2025-06-12,15,Thursday,Cloud Support,Medium,Mumbai,K. Shah,12,24,59.43,No
+TCK-9322,2025-06-12,10,Thursday,Cloud Support,High,Hyderabad,P. Deshmukh,12,8,15.67,No
+TCK-9323,2025-06-12,8,Thursday,Cloud Support,Medium,Bengaluru,P. Deshmukh,11,24,5.77,Yes
+TCK-9324,2025-06-12,15,Thursday,Software,Low,Pune,S. Iyer,11,48,26.88,Yes
+TCK-9325,2025-06-12,16,Thursday,Hardware,Medium,Bengaluru,S. Iyer,12,24,57.87,No
+TCK-9326,2025-06-12,9,Thursday,Networking,Medium,Bengaluru,M. Nair,12,24,11.61,Yes
+TCK-9327,2025-06-12,16,Thursday,Cloud Support,Medium,Hyderabad,P. Deshmukh,11,24,7.73,Yes
+TCK-9328,2025-06-12,15,Thursday,Networking,Medium,Remote - US Client,A. Sonavane,12,24,48.05,No
+TCK-9329,2025-06-13,13,Friday,Networking,Low,Remote - US Client,K. Shah,12,48,31.62,Yes
+TCK-9330,2025-06-13,9,Friday,Software,Low,Remote - US Client,M. Nair,12,48,65.73,No
+TCK-9331,2025-06-13,8,Friday,Hardware,Medium,Bengaluru,J. Verma,12,24,20.26,Yes
+TCK-9332,2025-06-13,17,Friday,Hardware,Medium,Hyderabad,S. Iyer,11,24,9.63,Yes
+TCK-9333,2025-06-13,8,Friday,Software,High,Bengaluru,R. Kulkarni,11,8,14.26,No
+TCK-9334,2025-06-13,19,Friday,Cloud Support,Low,Mumbai,R. Kulkarni,12,48,23.92,Yes
+TCK-9335,2025-06-13,17,Friday,Access Management,Critical,Mumbai,R. Kulkarni,11,4,9.52,No
+TCK-9336,2025-06-13,20,Friday,Cloud Support,Low,Bengaluru,J. Verma,11,48,8.21,Yes
+TCK-9337,2025-06-14,13,Saturday,Hardware,Medium,Remote - US Client,R. Kulkarni,11,24,32.91,No
+TCK-9338,2025-06-14,8,Saturday,Hardware,Low,Remote - US Client,A. Sonavane,12,48,91.41,No
+TCK-9339,2025-06-14,13,Saturday,Software,High,Remote - US Client,R. Kulkarni,12,8,8.62,No
+TCK-9340,2025-06-15,18,Sunday,Access Management,Medium,Remote - US Client,S. Iyer,11,24,43.46,No
+TCK-9341,2025-06-15,16,Sunday,Access Management,Critical,Pune,R. Kulkarni,11,4,5.1,No
+TCK-9342,2025-06-16,19,Monday,Access Management,Critical,Pune,J. Verma,11,4,5.59,No
+TCK-9343,2025-06-16,14,Monday,Cloud Support,Low,Bengaluru,M. Nair,12,48,81.1,No
+TCK-9344,2025-06-16,12,Monday,Software,Medium,Remote - US Client,J. Verma,11,24,20.48,Yes
+TCK-9345,2025-06-16,16,Monday,Cloud Support,Low,Pune,J. Verma,11,48,28.09,Yes
+TCK-9346,2025-06-16,12,Monday,Software,Medium,Bengaluru,R. Kulkarni,11,24,6.75,Yes
+TCK-9347,2025-06-17,18,Tuesday,Software,Medium,Mumbai,S. Iyer,11,24,14.73,Yes
+TCK-9348,2025-06-17,19,Tuesday,Hardware,Medium,Remote - US Client,S. Iyer,11,24,46.62,No
+TCK-9349,2025-06-17,15,Tuesday,Access Management,Medium,Bengaluru,A. Sonavane,11,24,0.54,Yes
+TCK-9350,2025-06-17,11,Tuesday,Software,Low,Pune,J. Verma,11,48,20.33,Yes
+TCK-9351,2025-06-17,12,Tuesday,Access Management,Low,Remote - US Client,J. Verma,12,48,32.17,Yes
+TCK-9352,2025-06-17,19,Tuesday,Cloud Support,High,Remote - US Client,P. Deshmukh,11,8,19.7,No
+TCK-9353,2025-06-17,18,Tuesday,Software,Medium,Bengaluru,A. Sonavane,11,24,65.76,No
+TCK-9354,2025-06-17,8,Tuesday,Software,Low,Remote - US Client,S. Iyer,12,48,1.27,Yes
+TCK-9355,2025-06-18,13,Wednesday,Networking,Medium,Remote - US Client,R. Kulkarni,12,24,46.78,No
+TCK-9356,2025-06-18,13,Wednesday,Access Management,Low,Pune,R. Kulkarni,12,48,17.66,Yes
+TCK-9357,2025-06-18,10,Wednesday,Cloud Support,Low,Bengaluru,P. Deshmukh,11,48,20.58,Yes
+TCK-9358,2025-06-18,14,Wednesday,Software,Low,Bengaluru,J. Verma,11,48,37.46,Yes
+TCK-9359,2025-06-18,9,Wednesday,Software,High,Bengaluru,A. Sonavane,11,8,14.52,No
+TCK-9360,2025-06-18,16,Wednesday,Software,Low,Pune,P. Deshmukh,11,48,24.99,Yes
+TCK-9361,2025-06-18,11,Wednesday,Hardware,Medium,Remote - US Client,S. Iyer,11,24,17.43,Yes
+TCK-9362,2025-06-19,13,Thursday,Cloud Support,Low,Remote - US Client,P. Deshmukh,12,48,39.69,Yes
+TCK-9363,2025-06-19,16,Thursday,Access Management,Low,Hyderabad,K. Shah,11,48,99.43,No
+TCK-9364,2025-06-19,8,Thursday,Access Management,High,Remote - US Client,S. Iyer,12,8,15.78,No
+TCK-9365,2025-06-19,8,Thursday,Hardware,High,Hyderabad,M. Nair,12,8,9.82,No
+TCK-9366,2025-06-19,14,Thursday,Hardware,Critical,Remote - US Client,A. Sonavane,11,4,6.83,No
+TCK-9367,2025-06-20,16,Friday,Hardware,Medium,Remote - US Client,A. Sonavane,11,24,4.75,Yes
+TCK-9368,2025-06-20,15,Friday,Access Management,High,Mumbai,R. Kulkarni,12,8,5.98,Yes
+TCK-9369,2025-06-20,17,Friday,Networking,Medium,Mumbai,M. Nair,11,24,53.39,No
+TCK-9370,2025-06-20,19,Friday,Access Management,Medium,Remote - US Client,A. Sonavane,11,24,30.91,No
+TCK-9371,2025-06-20,13,Friday,Cloud Support,Low,Mumbai,P. Deshmukh,11,48,99.06,No
+TCK-9372,2025-06-20,9,Friday,Cloud Support,Low,Hyderabad,A. Sonavane,11,48,39.92,Yes
+TCK-9373,2025-06-20,15,Friday,Software,Medium,Mumbai,K. Shah,11,24,60.83,No
+TCK-9374,2025-06-21,11,Saturday,Software,High,Remote - US Client,M. Nair,11,8,3.17,Yes
+TCK-9375,2025-06-21,16,Saturday,Networking,Low,Remote - US Client,A. Sonavane,12,48,81.18,No
+TCK-9376,2025-06-21,20,Saturday,Hardware,Low,Bengaluru,J. Verma,11,48,94.97,No
+TCK-9377,2025-06-22,16,Sunday,Cloud Support,Low,Bengaluru,K. Shah,11,48,85.51,No
+TCK-9378,2025-06-22,19,Sunday,Hardware,Medium,Mumbai,J. Verma,12,24,66.12,No
+TCK-9379,2025-06-22,9,Sunday,Networking,Medium,Bengaluru,S. Iyer,11,24,60.97,No
+TCK-9380,2025-06-23,11,Monday,Cloud Support,Low,Hyderabad,J. Verma,11,48,40.8,Yes
+TCK-9381,2025-06-23,16,Monday,Access Management,Low,Bengaluru,M. Nair,11,48,45.6,Yes
+TCK-9382,2025-06-23,11,Monday,Access Management,Medium,Hyderabad,P. Deshmukh,12,24,2.85,Yes
+TCK-9383,2025-06-23,18,Monday,Access Management,High,Bengaluru,J. Verma,11,8,21.65,No
+TCK-9384,2025-06-23,10,Monday,Software,Low,Remote - US Client,S. Iyer,12,48,16.8,Yes
+TCK-9385,2025-06-23,9,Monday,Networking,Low,Bengaluru,R. Kulkarni,11,48,12.28,Yes
+TCK-9386,2025-06-23,15,Monday,Cloud Support,Low,Bengaluru,R. Kulkarni,11,48,27.6,Yes
+TCK-9387,2025-06-23,18,Monday,Cloud Support,Low,Remote - US Client,A. Sonavane,12,48,18.48,Yes
+TCK-9388,2025-06-23,20,Monday,Cloud Support,High,Remote - US Client,R. Kulkarni,11,8,11.33,No
+TCK-9389,2025-06-23,19,Monday,Hardware,Medium,Mumbai,K. Shah,11,24,66.15,No
+TCK-9390,2025-06-23,19,Monday,Software,Critical,Remote - US Client,M. Nair,11,4,5.48,No
+TCK-9391,2025-06-23,14,Monday,Cloud Support,Low,Remote - US Client,J. Verma,11,48,4.29,Yes
+TCK-9392,2025-06-23,13,Monday,Hardware,Low,Pune,A. Sonavane,11,48,18.22,Yes
+TCK-9393,2025-06-23,20,Monday,Software,High,Remote - US Client,A. Sonavane,12,8,19.95,No
+TCK-9394,2025-06-23,19,Monday,Networking,Low,Bengaluru,A. Sonavane,11,48,36.81,Yes
+TCK-9395,2025-06-23,10,Monday,Software,Low,Remote - US Client,P. Deshmukh,12,48,20.98,Yes
+TCK-9396,2025-06-24,17,Tuesday,Networking,Low,Mumbai,R. Kulkarni,12,48,84.33,No
+TCK-9397,2025-06-24,11,Tuesday,Hardware,Low,Bengaluru,A. Sonavane,11,48,6.79,Yes
+TCK-9398,2025-06-24,13,Tuesday,Networking,High,Remote - US Client,J. Verma,12,8,19.57,No
+TCK-9399,2025-06-24,14,Tuesday,Software,Medium,Pune,K. Shah,11,24,17.4,Yes
+TCK-9400,2025-06-24,18,Tuesday,Hardware,Low,Mumbai,R. Kulkarni,12,48,10.32,Yes
+TCK-9401,2025-06-24,15,Tuesday,Software,High,Bengaluru,A. Sonavane,11,8,5.25,Yes
+TCK-9402,2025-06-24,12,Tuesday,Cloud Support,Low,Remote - US Client,K. Shah,11,48,40.76,Yes
+TCK-9403,2025-06-24,19,Tuesday,Hardware,Low,Remote - US Client,S. Iyer,11,48,80.58,No
+TCK-9404,2025-06-24,16,Tuesday,Cloud Support,High,Mumbai,K. Shah,11,8,2.14,Yes
+TCK-9405,2025-06-24,16,Tuesday,Access Management,Medium,Bengaluru,M. Nair,11,24,17.1,Yes
+TCK-9406,2025-06-24,14,Tuesday,Hardware,Low,Mumbai,J. Verma,11,48,28.6,Yes
+TCK-9407,2025-06-24,8,Tuesday,Networking,High,Bengaluru,R. Kulkarni,12,8,13.93,No
+TCK-9408,2025-06-24,14,Tuesday,Software,Medium,Remote - US Client,K. Shah,12,24,0.6,Yes
+TCK-9409,2025-06-25,10,Wednesday,Cloud Support,Medium,Bengaluru,P. Deshmukh,11,24,38.8,No
+TCK-9410,2025-06-25,16,Wednesday,Cloud Support,Medium,Pune,K. Shah,12,24,16.21,Yes
+TCK-9411,2025-06-25,13,Wednesday,Access Management,Low,Hyderabad,R. Kulkarni,11,48,8.94,Yes
+TCK-9412,2025-06-25,14,Wednesday,Hardware,Low,Remote - US Client,J. Verma,12,48,22.21,Yes
+TCK-9413,2025-06-25,16,Wednesday,Software,Medium,Hyderabad,S. Iyer,11,24,17.68,Yes
+TCK-9414,2025-06-25,12,Wednesday,Networking,Low,Mumbai,K. Shah,11,48,16.18,Yes
+TCK-9415,2025-06-25,18,Wednesday,Networking,High,Pune,M. Nair,12,8,10.15,No
+TCK-9416,2025-06-25,8,Wednesday,Software,High,Mumbai,K. Shah,11,8,5.3,Yes
+TCK-9417,2025-06-25,10,Wednesday,Cloud Support,Low,Bengaluru,R. Kulkarni,11,48,107.97,No
+TCK-9418,2025-06-25,9,Wednesday,Hardware,Low,Pune,P. Deshmukh,12,48,27.94,Yes
+TCK-9419,2025-06-25,19,Wednesday,Networking,Low,Pune,S. Iyer,11,48,126.62,No
+TCK-9420,2025-06-25,17,Wednesday,Software,High,Remote - US Client,A. Sonavane,12,8,13.6,No
+TCK-9421,2025-06-25,12,Wednesday,Cloud Support,Critical,Bengaluru,S. Iyer,12,4,7.77,No
+TCK-9422,2025-06-26,9,Thursday,Networking,Low,Remote - US Client,M. Nair,12,48,20.9,Yes
+TCK-9423,2025-06-26,20,Thursday,Software,High,Bengaluru,K. Shah,12,8,20.38,No
+TCK-9424,2025-06-26,10,Thursday,Cloud Support,Critical,Bengaluru,P. Deshmukh,11,4,6.51,No
+TCK-9425,2025-06-26,12,Thursday,Cloud Support,Medium,Hyderabad,S. Iyer,12,24,35.32,No
+TCK-9426,2025-06-26,13,Thursday,Networking,High,Pune,K. Shah,11,8,13.56,No
+TCK-9427,2025-06-26,15,Thursday,Cloud Support,Critical,Bengaluru,S. Iyer,11,4,9.97,No
+TCK-9428,2025-06-26,18,Thursday,Networking,Medium,Hyderabad,M. Nair,11,24,56.4,No
+TCK-9429,2025-06-26,9,Thursday,Networking,Medium,Mumbai,R. Kulkarni,11,24,4.67,Yes
+TCK-9430,2025-06-26,11,Thursday,Cloud Support,Low,Hyderabad,J. Verma,12,48,37.35,Yes
+TCK-9431,2025-06-26,15,Thursday,Software,Low,Hyderabad,A. Sonavane,11,48,133.34,No
+TCK-9432,2025-06-26,20,Thursday,Networking,Medium,Hyderabad,K. Shah,11,24,39.35,No
+TCK-9433,2025-06-26,15,Thursday,Software,Medium,Pune,P. Deshmukh,11,24,58.35,No
+TCK-9434,2025-06-26,20,Thursday,Cloud Support,Low,Bengaluru,M. Nair,12,48,108.63,No
+TCK-9435,2025-06-26,20,Thursday,Hardware,Medium,Hyderabad,K. Shah,11,24,14.24,Yes
+TCK-9436,2025-06-26,18,Thursday,Hardware,Medium,Hyderabad,M. Nair,12,24,34.94,No
+TCK-9437,2025-06-26,17,Thursday,Hardware,Low,Remote - US Client,K. Shah,11,48,0.54,Yes
+TCK-9438,2025-06-27,20,Friday,Access Management,High,Remote - US Client,A. Sonavane,11,8,20.55,No
+TCK-9439,2025-06-27,13,Friday,Access Management,Low,Bengaluru,P. Deshmukh,12,48,15.46,Yes
+TCK-9440,2025-06-27,16,Friday,Access Management,Critical,Bengaluru,S. Iyer,11,4,9.96,No
+TCK-9441,2025-06-27,14,Friday,Software,Low,Bengaluru,J. Verma,12,48,39.03,Yes
+TCK-9442,2025-06-27,15,Friday,Hardware,Medium,Remote - US Client,P. Deshmukh,12,24,19.61,Yes
+TCK-9443,2025-06-27,16,Friday,Access Management,High,Hyderabad,P. Deshmukh,11,8,18.66,No
+TCK-9444,2025-06-27,10,Friday,Networking,Low,Bengaluru,S. Iyer,12,48,33.25,Yes
+TCK-9445,2025-06-27,11,Friday,Access Management,Low,Hyderabad,R. Kulkarni,12,48,37.49,Yes
+TCK-9446,2025-06-27,11,Friday,Hardware,High,Bengaluru,S. Iyer,12,8,21.59,No
+TCK-9447,2025-06-27,11,Friday,Hardware,Low,Mumbai,M. Nair,12,48,127.64,No
+TCK-9448,2025-06-27,11,Friday,Hardware,Medium,Mumbai,J. Verma,12,24,62.15,No
+TCK-9449,2025-06-27,8,Friday,Hardware,Low,Pune,A. Sonavane,11,48,15.01,Yes
+TCK-9450,2025-06-27,10,Friday,Hardware,Low,Mumbai,S. Iyer,12,48,42.03,Yes
+TCK-9451,2025-06-27,17,Friday,Hardware,Medium,Mumbai,P. Deshmukh,11,24,29.05,No
+TCK-9452,2025-06-27,8,Friday,Cloud Support,Low,Bengaluru,K. Shah,12,48,8.81,Yes
+TCK-9453,2025-06-27,20,Friday,Cloud Support,High,Remote - US Client,K. Shah,11,8,20.54,No
+TCK-9454,2025-06-28,15,Saturday,Networking,Low,Mumbai,M. Nair,11,48,96.35,No
+TCK-9455,2025-06-28,12,Saturday,Hardware,High,Mumbai,R. Kulkarni,11,8,21.75,No
+TCK-9456,2025-06-28,16,Saturday,Networking,Low,Remote - US Client,S. Iyer,12,48,78.21,No
+TCK-9457,2025-06-28,20,Saturday,Access Management,Critical,Remote - US Client,P. Deshmukh,12,4,4.66,No
+TCK-9458,2025-06-28,14,Saturday,Access Management,Medium,Bengaluru,J. Verma,12,24,31.49,No
+TCK-9459,2025-06-29,16,Sunday,Hardware,High,Hyderabad,R. Kulkarni,12,8,20.77,No
+TCK-9460,2025-06-29,18,Sunday,Access Management,Medium,Remote - US Client,P. Deshmukh,11,24,59.15,No
+TCK-9461,2025-06-29,12,Sunday,Networking,Low,Pune,P. Deshmukh,11,48,19.82,Yes
+TCK-9462,2025-06-30,17,Monday,Hardware,High,Pune,M. Nair,12,8,17.55,No
+TCK-9463,2025-06-30,20,Monday,Hardware,Critical,Bengaluru,K. Shah,12,4,4.45,No
+TCK-9464,2025-06-30,14,Monday,Access Management,Critical,Bengaluru,K. Shah,11,4,3.59,Yes
+TCK-9465,2025-06-30,18,Monday,Networking,Low,Mumbai,A. Sonavane,11,48,13.27,Yes
+TCK-9466,2025-06-30,17,Monday,Networking,High,Mumbai,M. Nair,11,8,11.19,No
+TCK-9467,2025-06-30,16,Monday,Networking,Medium,Remote - US Client,S. Iyer,11,24,11.35,Yes
+TCK-9468,2025-06-30,10,Monday,Access Management,Low,Bengaluru,M. Nair,12,48,22.07,Yes
+TCK-9469,2025-06-30,14,Monday,Access Management,High,Mumbai,A. Sonavane,11,8,15.23,No
+TCK-9470,2025-06-30,16,Monday,Hardware,Low,Bengaluru,M. Nair,12,48,32.92,Yes
+TCK-9471,2025-06-30,18,Monday,Hardware,Low,Mumbai,R. Kulkarni,12,48,65.88,No
+TCK-9472,2025-06-30,10,Monday,Software,High,Mumbai,M. Nair,11,8,19.54,No
+TCK-9473,2025-06-30,14,Monday,Cloud Support,Medium,Mumbai,J. Verma,11,24,38.87,No
+TCK-9474,2025-06-30,12,Monday,Software,High,Remote - US Client,P. Deshmukh,11,8,13.99,No
+TCK-9475,2025-06-30,17,Monday,Software,Medium,Hyderabad,A. Sonavane,12,24,20.5,Yes
+TCK-9476,2025-07-01,12,Tuesday,Access Management,High,Remote - US Client,J. Verma,11,8,18.75,No
+TCK-9477,2025-07-01,17,Tuesday,Networking,Medium,Pune,R. Kulkarni,11,24,55.79,No
+TCK-9478,2025-07-01,9,Tuesday,Software,Medium,Mumbai,A. Sonavane,11,24,58.54,No
+TCK-9479,2025-07-01,9,Tuesday,Software,Critical,Remote - US Client,J. Verma,12,4,7.16,No
+TCK-9480,2025-07-01,13,Tuesday,Networking,Low,Bengaluru,J. Verma,12,48,16.13,Yes
+TCK-9481,2025-07-01,16,Tuesday,Networking,Low,Hyderabad,M. Nair,11,48,24.07,Yes
+TCK-9482,2025-07-02,18,Wednesday,Software,Low,Bengaluru,J. Verma,11,48,38.74,Yes
+TCK-9483,2025-07-02,11,Wednesday,Access Management,Critical,Remote - US Client,A. Sonavane,11,4,5.42,No
+TCK-9484,2025-07-02,19,Wednesday,Access Management,Medium,Hyderabad,M. Nair,11,24,54.66,No
+TCK-9485,2025-07-02,12,Wednesday,Access Management,Medium,Mumbai,M. Nair,12,24,45.14,No
+TCK-9486,2025-07-02,16,Wednesday,Software,Low,Remote - US Client,R. Kulkarni,12,48,129.72,No
+TCK-9487,2025-07-02,17,Wednesday,Cloud Support,Critical,Remote - US Client,J. Verma,12,4,9.17,No
+TCK-9488,2025-07-02,13,Wednesday,Software,High,Hyderabad,M. Nair,11,8,21.31,No
+TCK-9489,2025-07-02,18,Wednesday,Cloud Support,Low,Remote - US Client,P. Deshmukh,12,48,85.12,No
+TCK-9490,2025-07-03,17,Thursday,Hardware,High,Bengaluru,A. Sonavane,11,8,14.86,No
+TCK-9491,2025-07-03,8,Thursday,Cloud Support,Low,Bengaluru,J. Verma,12,48,11.75,Yes
+TCK-9492,2025-07-03,16,Thursday,Access Management,Low,Bengaluru,P. Deshmukh,12,48,9.86,Yes
+TCK-9493,2025-07-03,10,Thursday,Hardware,Critical,Bengaluru,K. Shah,12,4,6.39,No
+TCK-9494,2025-07-03,11,Thursday,Access Management,Critical,Mumbai,P. Deshmukh,11,4,1.2,Yes
+TCK-9495,2025-07-03,14,Thursday,Access Management,Low,Remote - US Client,K. Shah,11,48,28.73,Yes
+TCK-9496,2025-07-03,8,Thursday,Software,Medium,Pune,M. Nair,12,24,13.18,Yes
+TCK-9497,2025-07-03,20,Thursday,Software,Medium,Pune,R. Kulkarni,11,24,16.94,Yes
+TCK-9498,2025-07-03,12,Thursday,Software,Low,Pune,A. Sonavane,11,48,113.46,No
+TCK-9499,2025-07-03,11,Thursday,Software,Low,Remote - US Client,J. Verma,11,48,44.26,Yes
+TCK-9500,2025-07-03,14,Thursday,Hardware,Low,Hyderabad,R. Kulkarni,11,48,24.3,Yes
+TCK-9501,2025-07-04,9,Friday,Cloud Support,Low,Bengaluru,R. Kulkarni,12,48,28.27,Yes
+TCK-9502,2025-07-04,19,Friday,Networking,Critical,Hyderabad,R. Kulkarni,12,4,7.9,No
+TCK-9503,2025-07-04,16,Friday,Hardware,Low,Hyderabad,M. Nair,11,48,22.03,Yes
+TCK-9504,2025-07-04,10,Friday,Networking,Low,Hyderabad,A. Sonavane,12,48,15.87,Yes
+TCK-9505,2025-07-04,12,Friday,Hardware,Medium,Mumbai,K. Shah,12,24,38.21,No
+TCK-9506,2025-07-04,9,Friday,Software,Low,Bengaluru,S. Iyer,11,48,15.49,Yes
+TCK-9507,2025-07-04,11,Friday,Networking,Medium,Remote - US Client,M. Nair,11,24,11.84,Yes
+TCK-9508,2025-07-04,15,Friday,Networking,Medium,Bengaluru,P. Deshmukh,12,24,10.41,Yes
+TCK-9509,2025-07-04,13,Friday,Cloud Support,Low,Hyderabad,S. Iyer,11,48,96.36,No
+TCK-9510,2025-07-04,14,Friday,Cloud Support,Medium,Hyderabad,K. Shah,11,24,15.42,Yes
+TCK-9511,2025-07-04,20,Friday,Software,High,Hyderabad,S. Iyer,12,8,22.22,No
+TCK-9512,2025-07-04,9,Friday,Software,High,Bengaluru,P. Deshmukh,11,8,4.64,Yes
+TCK-9513,2025-07-04,10,Friday,Software,Medium,Pune,P. Deshmukh,12,24,22.6,Yes
+TCK-9514,2025-07-04,9,Friday,Cloud Support,Low,Remote - US Client,S. Iyer,11,48,14.78,Yes
+TCK-9515,2025-07-05,15,Saturday,Cloud Support,High,Mumbai,P. Deshmukh,11,8,16.92,No
+TCK-9516,2025-07-05,16,Saturday,Cloud Support,Low,Pune,R. Kulkarni,11,48,99.29,No
+TCK-9517,2025-07-05,9,Saturday,Access Management,Low,Remote - US Client,J. Verma,11,48,20.83,Yes
+TCK-9518,2025-07-05,20,Saturday,Hardware,High,Pune,K. Shah,11,8,14.83,No
+TCK-9519,2025-07-05,12,Saturday,Networking,Low,Mumbai,S. Iyer,11,48,70.25,No
+TCK-9520,2025-07-06,18,Sunday,Access Management,Low,Pune,J. Verma,11,48,132.88,No
+TCK-9521,2025-07-06,13,Sunday,Cloud Support,High,Mumbai,K. Shah,12,8,9.45,No
+TCK-9522,2025-07-06,10,Sunday,Software,Medium,Mumbai,S. Iyer,12,24,59.07,No
+TCK-9523,2025-07-06,12,Sunday,Access Management,Medium,Bengaluru,J. Verma,11,24,11.19,Yes
+TCK-9524,2025-07-06,19,Sunday,Software,Critical,Remote - US Client,A. Sonavane,12,4,6.62,No
+TCK-9525,2025-07-07,9,Monday,Software,Medium,Remote - US Client,J. Verma,11,24,7.35,Yes
+TCK-9526,2025-07-07,13,Monday,Software,Low,Pune,K. Shah,11,48,43.17,Yes
+TCK-9527,2025-07-07,12,Monday,Hardware,Low,Hyderabad,R. Kulkarni,11,48,15.62,Yes
+TCK-9528,2025-07-07,9,Monday,Hardware,High,Remote - US Client,K. Shah,12,8,16.5,No
+TCK-9529,2025-07-07,13,Monday,Access Management,Medium,Bengaluru,P. Deshmukh,11,24,9.77,Yes
+TCK-9530,2025-07-08,17,Tuesday,Networking,Medium,Pune,P. Deshmukh,11,24,53.0,No
+TCK-9531,2025-07-08,15,Tuesday,Access Management,Critical,Mumbai,R. Kulkarni,11,4,8.1,No
+TCK-9532,2025-07-08,15,Tuesday,Software,Medium,Remote - US Client,S. Iyer,11,24,12.36,Yes
+TCK-9533,2025-07-08,14,Tuesday,Cloud Support,Low,Remote - US Client,R. Kulkarni,11,48,5.27,Yes
+TCK-9534,2025-07-08,16,Tuesday,Access Management,High,Remote - US Client,K. Shah,11,8,8.77,No
+TCK-9535,2025-07-08,14,Tuesday,Networking,Medium,Mumbai,A. Sonavane,11,24,15.0,Yes
+TCK-9536,2025-07-08,19,Tuesday,Software,Medium,Mumbai,P. Deshmukh,11,24,25.29,No
+TCK-9537,2025-07-08,12,Tuesday,Hardware,Medium,Pune,A. Sonavane,11,24,12.07,Yes
+TCK-9538,2025-07-08,17,Tuesday,Networking,High,Mumbai,K. Shah,12,8,12.31,No
+TCK-9539,2025-07-08,8,Tuesday,Networking,High,Bengaluru,S. Iyer,11,8,18.78,No
+TCK-9540,2025-07-08,20,Tuesday,Software,Medium,Bengaluru,R. Kulkarni,11,24,38.85,No
+TCK-9541,2025-07-08,19,Tuesday,Access Management,Medium,Pune,R. Kulkarni,12,24,1.59,Yes
+TCK-9542,2025-07-08,9,Tuesday,Hardware,Critical,Hyderabad,R. Kulkarni,11,4,5.31,No
+TCK-9543,2025-07-08,13,Tuesday,Access Management,High,Bengaluru,J. Verma,12,8,13.04,No
+TCK-9544,2025-07-09,13,Wednesday,Cloud Support,Critical,Pune,A. Sonavane,12,4,8.72,No
+TCK-9545,2025-07-09,12,Wednesday,Software,High,Pune,A. Sonavane,11,8,5.5,Yes
+TCK-9546,2025-07-09,20,Wednesday,Networking,Medium,Bengaluru,P. Deshmukh,12,24,60.15,No
+TCK-9547,2025-07-09,16,Wednesday,Cloud Support,High,Hyderabad,J. Verma,12,8,21.78,No
+TCK-9548,2025-07-09,17,Wednesday,Cloud Support,Medium,Hyderabad,S. Iyer,12,24,48.58,No
+TCK-9549,2025-07-09,19,Wednesday,Access Management,Medium,Hyderabad,A. Sonavane,12,24,27.15,No
+TCK-9550,2025-07-09,8,Wednesday,Software,High,Remote - US Client,M. Nair,11,8,5.23,Yes
+TCK-9551,2025-07-09,17,Wednesday,Software,Critical,Mumbai,J. Verma,11,4,6.68,No
+TCK-9552,2025-07-09,9,Wednesday,Networking,High,Hyderabad,M. Nair,12,8,16.89,No
+TCK-9553,2025-07-09,15,Wednesday,Cloud Support,High,Pune,M. Nair,11,8,1.74,Yes
+TCK-9554,2025-07-09,11,Wednesday,Access Management,Medium,Hyderabad,K. Shah,11,24,9.36,Yes
+TCK-9555,2025-07-09,17,Wednesday,Hardware,Low,Mumbai,P. Deshmukh,11,48,11.5,Yes
+TCK-9556,2025-07-09,20,Wednesday,Software,Medium,Pune,S. Iyer,12,24,53.69,No
+TCK-9557,2025-07-09,11,Wednesday,Cloud Support,Medium,Mumbai,S. Iyer,12,24,64.98,No
+TCK-9558,2025-07-09,14,Wednesday,Hardware,High,Hyderabad,P. Deshmukh,12,8,13.55,No
+TCK-9559,2025-07-09,13,Wednesday,Hardware,Medium,Hyderabad,S. Iyer,11,24,11.73,Yes
+TCK-9560,2025-07-10,20,Thursday,Networking,Low,Mumbai,J. Verma,11,48,29.19,Yes
+TCK-9561,2025-07-10,20,Thursday,Cloud Support,Low,Pune,J. Verma,11,48,34.96,Yes
+TCK-9562,2025-07-10,16,Thursday,Software,Low,Remote - US Client,K. Shah,12,48,80.48,No
+TCK-9563,2025-07-10,17,Thursday,Hardware,Critical,Bengaluru,K. Shah,11,4,6.08,No
+TCK-9564,2025-07-10,11,Thursday,Software,Medium,Bengaluru,K. Shah,11,24,15.09,Yes
+TCK-9565,2025-07-10,9,Thursday,Access Management,Low,Remote - US Client,J. Verma,11,48,14.5,Yes
+TCK-9566,2025-07-10,16,Thursday,Cloud Support,Medium,Hyderabad,A. Sonavane,11,24,11.59,Yes
+TCK-9567,2025-07-10,14,Thursday,Cloud Support,Medium,Bengaluru,R. Kulkarni,11,24,14.53,Yes
+TCK-9568,2025-07-10,11,Thursday,Access Management,Critical,Pune,P. Deshmukh,11,4,8.09,No
+TCK-9569,2025-07-10,12,Thursday,Software,Low,Mumbai,S. Iyer,11,48,44.39,Yes
+TCK-9570,2025-07-10,18,Thursday,Access Management,Low,Bengaluru,A. Sonavane,12,48,79.68,No
+TCK-9571,2025-07-10,17,Thursday,Cloud Support,Low,Mumbai,P. Deshmukh,11,48,10.18,Yes
+TCK-9572,2025-07-10,10,Thursday,Software,Medium,Mumbai,S. Iyer,12,24,9.56,Yes
+TCK-9573,2025-07-10,13,Thursday,Hardware,Medium,Mumbai,A. Sonavane,11,24,20.52,Yes
+TCK-9574,2025-07-10,18,Thursday,Access Management,Medium,Remote - US Client,M. Nair,12,24,61.14,No
+TCK-9575,2025-07-11,16,Friday,Software,High,Remote - US Client,K. Shah,12,8,9.24,No
+TCK-9576,2025-07-11,20,Friday,Access Management,High,Mumbai,S. Iyer,12,8,10.83,No
+TCK-9577,2025-07-11,17,Friday,Access Management,Low,Mumbai,M. Nair,12,48,70.21,No
+TCK-9578,2025-07-11,11,Friday,Hardware,Low,Pune,P. Deshmukh,12,48,35.66,Yes
+TCK-9579,2025-07-11,15,Friday,Software,Critical,Bengaluru,P. Deshmukh,11,4,9.04,No
+TCK-9580,2025-07-11,11,Friday,Access Management,Low,Hyderabad,M. Nair,11,48,7.97,Yes
+TCK-9581,2025-07-11,11,Friday,Software,Medium,Remote - US Client,A. Sonavane,12,24,18.12,Yes
+TCK-9582,2025-07-11,12,Friday,Access Management,High,Bengaluru,P. Deshmukh,12,8,6.64,Yes
+TCK-9583,2025-07-11,13,Friday,Networking,Critical,Pune,P. Deshmukh,11,4,9.91,No
+TCK-9584,2025-07-11,15,Friday,Networking,Low,Mumbai,K. Shah,11,48,16.2,Yes
+TCK-9585,2025-07-11,17,Friday,Access Management,Medium,Mumbai,J. Verma,12,24,59.6,No
+TCK-9586,2025-07-12,16,Saturday,Networking,High,Bengaluru,P. Deshmukh,12,8,12.05,No
+TCK-9587,2025-07-12,11,Saturday,Cloud Support,High,Pune,J. Verma,11,8,21.44,No
+TCK-9588,2025-07-12,11,Saturday,Cloud Support,Medium,Mumbai,K. Shah,12,24,31.12,No
+TCK-9589,2025-07-12,18,Saturday,Cloud Support,Low,Bengaluru,R. Kulkarni,12,48,83.46,No
+TCK-9590,2025-07-13,13,Sunday,Hardware,Critical,Bengaluru,P. Deshmukh,11,4,6.33,No
+TCK-9591,2025-07-13,9,Sunday,Networking,High,Bengaluru,S. Iyer,12,8,19.89,No
+TCK-9592,2025-07-14,16,Monday,Access Management,High,Mumbai,K. Shah,12,8,19.1,No
+TCK-9593,2025-07-14,18,Monday,Software,Medium,Mumbai,R. Kulkarni,11,24,47.53,No
+TCK-9594,2025-07-14,13,Monday,Hardware,Medium,Remote - US Client,A. Sonavane,12,24,12.49,Yes
+TCK-9595,2025-07-14,10,Monday,Access Management,Low,Hyderabad,J. Verma,12,48,13.68,Yes
+TCK-9596,2025-07-14,11,Monday,Hardware,Medium,Pune,S. Iyer,12,24,49.86,No
+TCK-9597,2025-07-14,9,Monday,Hardware,Medium,Hyderabad,M. Nair,12,24,1.55,Yes
+TCK-9598,2025-07-14,17,Monday,Hardware,Medium,Remote - US Client,S. Iyer,11,24,16.61,Yes
+TCK-9599,2025-07-15,8,Tuesday,Networking,Medium,Pune,M. Nair,12,24,21.81,Yes
+TCK-9600,2025-07-15,16,Tuesday,Software,Medium,Mumbai,P. Deshmukh,11,24,44.38,No
+TCK-9601,2025-07-15,19,Tuesday,Access Management,Medium,Mumbai,J. Verma,11,24,10.84,Yes
+TCK-9602,2025-07-15,9,Tuesday,Access Management,Low,Remote - US Client,J. Verma,12,48,26.89,Yes
+TCK-9603,2025-07-15,10,Tuesday,Access Management,Medium,Hyderabad,A. Sonavane,12,24,41.14,No
+TCK-9604,2025-07-15,8,Tuesday,Software,High,Bengaluru,A. Sonavane,11,8,7.09,Yes
+TCK-9605,2025-07-15,12,Tuesday,Software,Medium,Pune,K. Shah,12,24,34.19,No
+TCK-9606,2025-07-15,17,Tuesday,Networking,Low,Mumbai,S. Iyer,11,48,91.35,No
+TCK-9607,2025-07-15,12,Tuesday,Access Management,Medium,Hyderabad,A. Sonavane,12,24,54.23,No
+TCK-9608,2025-07-16,8,Wednesday,Hardware,High,Remote - US Client,J. Verma,11,8,5.8,Yes
+TCK-9609,2025-07-16,18,Wednesday,Networking,Medium,Mumbai,R. Kulkarni,12,24,38.09,No
+TCK-9610,2025-07-16,16,Wednesday,Access Management,High,Mumbai,P. Deshmukh,12,8,10.11,No
+TCK-9611,2025-07-16,8,Wednesday,Cloud Support,High,Remote - US Client,J. Verma,12,8,18.06,No
+TCK-9612,2025-07-16,18,Wednesday,Access Management,Medium,Pune,R. Kulkarni,11,24,3.3,Yes
+TCK-9613,2025-07-16,19,Wednesday,Software,Medium,Remote - US Client,P. Deshmukh,11,24,18.88,Yes
+TCK-9614,2025-07-16,15,Wednesday,Hardware,Medium,Pune,K. Shah,12,24,0.93,Yes
+TCK-9615,2025-07-16,19,Wednesday,Cloud Support,Medium,Mumbai,S. Iyer,11,24,62.19,No
+TCK-9616,2025-07-16,20,Wednesday,Hardware,Medium,Pune,R. Kulkarni,12,24,59.44,No
+TCK-9617,2025-07-17,15,Thursday,Access Management,Medium,Pune,M. Nair,11,24,11.79,Yes
+TCK-9618,2025-07-17,15,Thursday,Software,Medium,Mumbai,M. Nair,12,24,62.59,No
+TCK-9619,2025-07-17,20,Thursday,Access Management,Critical,Mumbai,M. Nair,11,4,9.65,No
+TCK-9620,2025-07-17,13,Thursday,Networking,Medium,Hyderabad,J. Verma,11,24,15.49,Yes
+TCK-9621,2025-07-17,13,Thursday,Software,Low,Bengaluru,S. Iyer,12,48,12.2,Yes
+TCK-9622,2025-07-17,8,Thursday,Software,Critical,Remote - US Client,J. Verma,11,4,4.83,No
+TCK-9623,2025-07-17,8,Thursday,Access Management,Low,Mumbai,M. Nair,11,48,5.75,Yes
+TCK-9624,2025-07-17,13,Thursday,Cloud Support,Medium,Mumbai,A. Sonavane,11,24,2.64,Yes
+TCK-9625,2025-07-17,9,Thursday,Access Management,High,Bengaluru,K. Shah,12,8,17.85,No
+TCK-9626,2025-07-17,8,Thursday,Hardware,Low,Remote - US Client,K. Shah,12,48,109.33,No
+TCK-9627,2025-07-17,9,Thursday,Cloud Support,Medium,Remote - US Client,J. Verma,11,24,64.91,No
+TCK-9628,2025-07-17,10,Thursday,Cloud Support,High,Hyderabad,J. Verma,11,8,3.22,Yes
+TCK-9629,2025-07-17,11,Thursday,Cloud Support,Low,Remote - US Client,A. Sonavane,11,48,16.89,Yes
+TCK-9630,2025-07-18,19,Friday,Software,Medium,Remote - US Client,A. Sonavane,12,24,61.36,No
+TCK-9631,2025-07-18,12,Friday,Software,Low,Bengaluru,M. Nair,11,48,36.2,Yes
+TCK-9632,2025-07-18,10,Friday,Hardware,Medium,Pune,R. Kulkarni,12,24,22.35,Yes
+TCK-9633,2025-07-18,14,Friday,Networking,High,Remote - US Client,P. Deshmukh,11,8,0.57,Yes
+TCK-9634,2025-07-18,10,Friday,Networking,Medium,Mumbai,J. Verma,12,24,21.79,Yes
+TCK-9635,2025-07-18,14,Friday,Software,Low,Remote - US Client,R. Kulkarni,11,48,19.13,Yes
+TCK-9636,2025-07-18,13,Friday,Networking,Critical,Pune,P. Deshmukh,12,4,9.79,No
+TCK-9637,2025-07-18,16,Friday,Access Management,Low,Bengaluru,M. Nair,12,48,9.88,Yes
+TCK-9638,2025-07-18,14,Friday,Networking,Medium,Hyderabad,K. Shah,11,24,12.58,Yes
+TCK-9639,2025-07-18,8,Friday,Access Management,Medium,Remote - US Client,A. Sonavane,12,24,17.28,Yes
+TCK-9640,2025-07-18,8,Friday,Networking,Medium,Pune,J. Verma,11,24,55.44,No
+TCK-9641,2025-07-18,8,Friday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,16.0,Yes
+TCK-9642,2025-07-18,17,Friday,Software,Medium,Pune,P. Deshmukh,12,24,28.93,No
+TCK-9643,2025-07-18,19,Friday,Software,Medium,Hyderabad,M. Nair,12,24,63.63,No
+TCK-9644,2025-07-18,17,Friday,Cloud Support,Low,Pune,S. Iyer,11,48,55.0,No
+TCK-9645,2025-07-18,9,Friday,Access Management,Medium,Mumbai,S. Iyer,11,24,18.78,Yes
+TCK-9646,2025-07-19,14,Saturday,Networking,High,Remote - US Client,R. Kulkarni,12,8,16.31,No
+TCK-9647,2025-07-19,8,Saturday,Hardware,High,Bengaluru,J. Verma,11,8,17.1,No
+TCK-9648,2025-07-20,19,Sunday,Software,Medium,Bengaluru,M. Nair,12,24,34.53,No
+TCK-9649,2025-07-20,13,Sunday,Hardware,High,Pune,P. Deshmukh,12,8,19.44,No
+TCK-9650,2025-07-20,18,Sunday,Cloud Support,High,Mumbai,J. Verma,12,8,19.04,No
+TCK-9651,2025-07-20,10,Sunday,Access Management,Medium,Bengaluru,P. Deshmukh,12,24,35.66,No
+TCK-9652,2025-07-20,9,Sunday,Access Management,High,Hyderabad,K. Shah,12,8,21.42,No
+TCK-9653,2025-07-21,15,Monday,Software,Medium,Hyderabad,P. Deshmukh,11,24,9.77,Yes
+TCK-9654,2025-07-21,16,Monday,Access Management,Medium,Remote - US Client,M. Nair,12,24,19.68,Yes
+TCK-9655,2025-07-21,8,Monday,Access Management,Medium,Hyderabad,A. Sonavane,11,24,5.68,Yes
+TCK-9656,2025-07-21,12,Monday,Software,Medium,Hyderabad,J. Verma,12,24,8.83,Yes
+TCK-9657,2025-07-21,14,Monday,Access Management,Medium,Mumbai,A. Sonavane,11,24,5.23,Yes
+TCK-9658,2025-07-21,9,Monday,Software,High,Bengaluru,A. Sonavane,11,8,8.88,No
+TCK-9659,2025-07-21,9,Monday,Cloud Support,High,Remote - US Client,S. Iyer,11,8,1.51,Yes
+TCK-9660,2025-07-22,12,Tuesday,Software,Low,Bengaluru,R. Kulkarni,12,48,7.4,Yes
+TCK-9661,2025-07-22,18,Tuesday,Access Management,High,Mumbai,A. Sonavane,11,8,15.64,No
+TCK-9662,2025-07-22,13,Tuesday,Software,Low,Remote - US Client,S. Iyer,12,48,90.92,No
+TCK-9663,2025-07-22,17,Tuesday,Access Management,Medium,Bengaluru,R. Kulkarni,11,24,2.86,Yes
+TCK-9664,2025-07-22,19,Tuesday,Access Management,Medium,Remote - US Client,J. Verma,11,24,20.95,Yes
+TCK-9665,2025-07-22,20,Tuesday,Hardware,Medium,Hyderabad,S. Iyer,12,24,14.66,Yes
+TCK-9666,2025-07-22,19,Tuesday,Software,Low,Mumbai,J. Verma,11,48,93.9,No
+TCK-9667,2025-07-22,10,Tuesday,Hardware,Medium,Remote - US Client,R. Kulkarni,11,24,36.7,No
+TCK-9668,2025-07-22,19,Tuesday,Networking,Low,Pune,M. Nair,11,48,85.47,No
+TCK-9669,2025-07-22,20,Tuesday,Cloud Support,High,Mumbai,J. Verma,11,8,21.15,No
+TCK-9670,2025-07-22,16,Tuesday,Access Management,Medium,Hyderabad,M. Nair,11,24,9.95,Yes
+TCK-9671,2025-07-22,18,Tuesday,Software,High,Bengaluru,M. Nair,11,8,4.07,Yes
+TCK-9672,2025-07-23,12,Wednesday,Software,Medium,Remote - US Client,S. Iyer,11,24,21.07,Yes
+TCK-9673,2025-07-23,8,Wednesday,Access Management,Medium,Mumbai,R. Kulkarni,12,24,9.4,Yes
+TCK-9674,2025-07-23,8,Wednesday,Software,Low,Mumbai,K. Shah,11,48,38.99,Yes
+TCK-9675,2025-07-23,17,Wednesday,Networking,Medium,Hyderabad,A. Sonavane,11,24,2.02,Yes
+TCK-9676,2025-07-23,19,Wednesday,Hardware,Critical,Mumbai,S. Iyer,12,4,9.16,No
+TCK-9677,2025-07-23,20,Wednesday,Software,Low,Mumbai,K. Shah,11,48,5.96,Yes
+TCK-9678,2025-07-23,17,Wednesday,Hardware,High,Mumbai,K. Shah,11,8,12.23,No
+TCK-9679,2025-07-23,14,Wednesday,Access Management,Medium,Remote - US Client,M. Nair,11,24,2.41,Yes
+TCK-9680,2025-07-23,10,Wednesday,Software,Medium,Hyderabad,M. Nair,11,24,20.15,Yes
+TCK-9681,2025-07-23,10,Wednesday,Networking,High,Mumbai,A. Sonavane,11,8,6.84,Yes
+TCK-9682,2025-07-23,13,Wednesday,Cloud Support,Medium,Remote - US Client,P. Deshmukh,11,24,58.52,No
+TCK-9683,2025-07-24,16,Thursday,Hardware,Low,Remote - US Client,A. Sonavane,11,48,23.0,Yes
+TCK-9684,2025-07-24,19,Thursday,Networking,High,Pune,J. Verma,12,8,9.96,No
+TCK-9685,2025-07-24,20,Thursday,Hardware,High,Pune,P. Deshmukh,11,8,15.68,No
+TCK-9686,2025-07-24,19,Thursday,Hardware,High,Bengaluru,S. Iyer,11,8,20.98,No
+TCK-9687,2025-07-24,11,Thursday,Hardware,Low,Remote - US Client,P. Deshmukh,12,48,33.04,Yes
+TCK-9688,2025-07-24,17,Thursday,Networking,Low,Mumbai,A. Sonavane,11,48,50.55,No
+TCK-9689,2025-07-24,8,Thursday,Hardware,High,Remote - US Client,P. Deshmukh,12,8,22.23,No
+TCK-9690,2025-07-24,15,Thursday,Cloud Support,Low,Remote - US Client,A. Sonavane,12,48,43.28,Yes
+TCK-9691,2025-07-24,8,Thursday,Cloud Support,Low,Bengaluru,P. Deshmukh,12,48,99.81,No
+TCK-9692,2025-07-24,10,Thursday,Software,Critical,Hyderabad,M. Nair,12,4,4.35,No
+TCK-9693,2025-07-24,12,Thursday,Hardware,Medium,Hyderabad,J. Verma,11,24,16.41,Yes
+TCK-9694,2025-07-24,19,Thursday,Software,Medium,Pune,S. Iyer,12,24,51.43,No
+TCK-9695,2025-07-24,13,Thursday,Cloud Support,Medium,Hyderabad,R. Kulkarni,12,24,25.37,No
+TCK-9696,2025-07-24,19,Thursday,Hardware,Medium,Hyderabad,M. Nair,12,24,10.4,Yes
+TCK-9697,2025-07-24,14,Thursday,Cloud Support,Critical,Bengaluru,M. Nair,12,4,4.32,No
+TCK-9698,2025-07-24,15,Thursday,Software,Low,Pune,M. Nair,11,48,55.6,No
+TCK-9699,2025-07-25,10,Friday,Networking,Medium,Bengaluru,R. Kulkarni,12,24,53.71,No
+TCK-9700,2025-07-25,12,Friday,Hardware,Low,Hyderabad,A. Sonavane,12,48,35.02,Yes
+TCK-9701,2025-07-25,18,Friday,Networking,Medium,Bengaluru,R. Kulkarni,11,24,38.86,No
+TCK-9702,2025-07-25,19,Friday,Access Management,High,Remote - US Client,M. Nair,12,8,10.59,No
+TCK-9703,2025-07-25,13,Friday,Hardware,Low,Bengaluru,P. Deshmukh,12,48,12.85,Yes
+TCK-9704,2025-07-25,16,Friday,Access Management,Low,Mumbai,A. Sonavane,11,48,10.79,Yes
+TCK-9705,2025-07-25,14,Friday,Cloud Support,Low,Hyderabad,M. Nair,12,48,97.15,No
+TCK-9706,2025-07-25,11,Friday,Software,Medium,Bengaluru,J. Verma,11,24,6.59,Yes
+TCK-9707,2025-07-25,13,Friday,Cloud Support,Critical,Bengaluru,M. Nair,11,4,10.59,No
+TCK-9708,2025-07-25,16,Friday,Access Management,Medium,Remote - US Client,K. Shah,11,24,0.85,Yes
+TCK-9709,2025-07-25,20,Friday,Cloud Support,Medium,Pune,J. Verma,11,24,34.86,No
+TCK-9710,2025-07-25,11,Friday,Software,Medium,Mumbai,A. Sonavane,11,24,51.42,No
+TCK-9711,2025-07-25,19,Friday,Hardware,Low,Remote - US Client,R. Kulkarni,12,48,20.69,Yes
+TCK-9712,2025-07-25,20,Friday,Software,Medium,Bengaluru,K. Shah,11,24,28.68,No
+TCK-9713,2025-07-25,11,Friday,Cloud Support,Low,Hyderabad,M. Nair,11,48,17.95,Yes
+TCK-9714,2025-07-26,16,Saturday,Networking,Critical,Remote - US Client,R. Kulkarni,11,4,6.17,No
+TCK-9715,2025-07-26,14,Saturday,Hardware,Low,Pune,M. Nair,12,48,117.48,No
+TCK-9716,2025-07-27,9,Sunday,Hardware,High,Bengaluru,P. Deshmukh,11,8,11.76,No
+TCK-9717,2025-07-27,11,Sunday,Cloud Support,Low,Pune,M. Nair,11,48,104.12,No
+TCK-9718,2025-07-27,17,Sunday,Networking,High,Mumbai,P. Deshmukh,12,8,17.85,No
+TCK-9719,2025-07-27,11,Sunday,Access Management,Low,Hyderabad,P. Deshmukh,11,48,85.42,No
+TCK-9720,2025-07-27,14,Sunday,Software,Critical,Hyderabad,S. Iyer,12,4,4.52,No
+TCK-9721,2025-07-28,14,Monday,Networking,Medium,Bengaluru,J. Verma,12,24,47.67,No
+TCK-9722,2025-07-28,13,Monday,Hardware,Medium,Remote - US Client,M. Nair,11,24,2.91,Yes
+TCK-9723,2025-07-28,14,Monday,Networking,Low,Remote - US Client,P. Deshmukh,11,48,70.6,No
+TCK-9724,2025-07-28,8,Monday,Hardware,High,Hyderabad,P. Deshmukh,11,8,21.35,No
+TCK-9725,2025-07-28,8,Monday,Hardware,Low,Hyderabad,S. Iyer,11,48,8.41,Yes
+TCK-9726,2025-07-28,18,Monday,Hardware,Low,Hyderabad,P. Deshmukh,11,48,43.69,Yes
+TCK-9727,2025-07-28,16,Monday,Hardware,Low,Pune,R. Kulkarni,12,48,7.68,Yes
+TCK-9728,2025-07-29,14,Tuesday,Cloud Support,High,Hyderabad,K. Shah,11,8,8.84,No
+TCK-9729,2025-07-29,12,Tuesday,Hardware,Low,Pune,S. Iyer,11,48,53.01,No
+TCK-9730,2025-07-29,20,Tuesday,Hardware,High,Pune,J. Verma,11,8,20.15,No
+TCK-9731,2025-07-29,19,Tuesday,Hardware,Medium,Remote - US Client,M. Nair,11,24,20.49,Yes
+TCK-9732,2025-07-29,13,Tuesday,Software,Low,Hyderabad,J. Verma,11,48,12.78,Yes
+TCK-9733,2025-07-29,9,Tuesday,Hardware,Medium,Bengaluru,K. Shah,11,24,39.7,No
+TCK-9734,2025-07-29,13,Tuesday,Access Management,Low,Hyderabad,A. Sonavane,11,48,15.88,Yes
+TCK-9735,2025-07-29,12,Tuesday,Hardware,Critical,Remote - US Client,A. Sonavane,12,4,8.64,No
+TCK-9736,2025-07-29,16,Tuesday,Networking,Medium,Pune,K. Shah,11,24,7.28,Yes
+TCK-9737,2025-07-29,20,Tuesday,Software,High,Remote - US Client,J. Verma,11,8,14.95,No
+TCK-9738,2025-07-29,12,Tuesday,Cloud Support,Medium,Bengaluru,M. Nair,11,24,15.05,Yes
+TCK-9739,2025-07-29,20,Tuesday,Hardware,Medium,Mumbai,K. Shah,11,24,6.63,Yes
+TCK-9740,2025-07-29,14,Tuesday,Software,Medium,Mumbai,M. Nair,11,24,3.5,Yes
+TCK-9741,2025-07-29,8,Tuesday,Access Management,High,Pune,M. Nair,12,8,5.14,Yes
+TCK-9742,2025-07-29,16,Tuesday,Hardware,Medium,Pune,S. Iyer,12,24,52.57,No
+TCK-9743,2025-07-29,14,Tuesday,Hardware,High,Hyderabad,A. Sonavane,12,8,8.45,No
+TCK-9744,2025-07-30,8,Wednesday,Hardware,Critical,Pune,K. Shah,12,4,7.23,No
+TCK-9745,2025-07-30,13,Wednesday,Software,Medium,Remote - US Client,P. Deshmukh,11,24,19.37,Yes
+TCK-9746,2025-07-30,15,Wednesday,Software,High,Hyderabad,S. Iyer,11,8,16.71,No
+TCK-9747,2025-07-30,18,Wednesday,Hardware,Medium,Mumbai,S. Iyer,11,24,53.56,No
+TCK-9748,2025-07-30,8,Wednesday,Cloud Support,Low,Mumbai,A. Sonavane,12,48,132.4,No
+TCK-9749,2025-07-30,11,Wednesday,Software,High,Mumbai,K. Shah,11,8,1.94,Yes
+TCK-9750,2025-07-30,17,Wednesday,Access Management,Low,Mumbai,A. Sonavane,11,48,18.32,Yes
+TCK-9751,2025-07-30,11,Wednesday,Access Management,High,Bengaluru,S. Iyer,11,8,10.47,No
+TCK-9752,2025-07-30,15,Wednesday,Cloud Support,High,Pune,P. Deshmukh,11,8,20.98,No
+TCK-9753,2025-07-30,15,Wednesday,Cloud Support,Low,Hyderabad,S. Iyer,11,48,26.94,Yes
+TCK-9754,2025-07-30,14,Wednesday,Software,Low,Mumbai,M. Nair,12,48,123.8,No
+TCK-9755,2025-07-30,15,Wednesday,Networking,Medium,Remote - US Client,J. Verma,11,24,52.81,No
+TCK-9756,2025-07-30,20,Wednesday,Access Management,Medium,Bengaluru,J. Verma,11,24,8.08,Yes
+TCK-9757,2025-07-30,9,Wednesday,Software,High,Bengaluru,R. Kulkarni,11,8,18.34,No
+TCK-9758,2025-07-31,8,Thursday,Hardware,High,Bengaluru,M. Nair,11,8,12.19,No
+TCK-9759,2025-07-31,16,Thursday,Cloud Support,Medium,Mumbai,R. Kulkarni,11,24,11.74,Yes
+TCK-9760,2025-07-31,15,Thursday,Networking,Medium,Pune,P. Deshmukh,12,24,51.54,No
+TCK-9761,2025-07-31,9,Thursday,Networking,Critical,Hyderabad,S. Iyer,11,4,9.63,No
+TCK-9762,2025-07-31,16,Thursday,Hardware,Medium,Bengaluru,P. Deshmukh,12,24,5.98,Yes
+TCK-9763,2025-07-31,19,Thursday,Software,Low,Hyderabad,J. Verma,12,48,113.77,No
+TCK-9764,2025-07-31,10,Thursday,Software,Low,Remote - US Client,P. Deshmukh,11,48,25.0,Yes
+TCK-9765,2025-07-31,13,Thursday,Cloud Support,Medium,Bengaluru,K. Shah,11,24,14.5,Yes
+TCK-9766,2025-07-31,9,Thursday,Access Management,Medium,Pune,M. Nair,12,24,2.63,Yes
+TCK-9767,2025-07-31,12,Thursday,Networking,Low,Bengaluru,S. Iyer,12,48,94.59,No
+TCK-9768,2025-08-01,8,Friday,Cloud Support,Critical,Remote - US Client,P. Deshmukh,12,4,4.85,No
+TCK-9769,2025-08-01,9,Friday,Cloud Support,Medium,Remote - US Client,S. Iyer,12,24,51.66,No
+TCK-9770,2025-08-01,9,Friday,Software,Low,Remote - US Client,P. Deshmukh,11,48,36.23,Yes
+TCK-9771,2025-08-01,12,Friday,Networking,Low,Remote - US Client,P. Deshmukh,11,48,17.8,Yes
+TCK-9772,2025-08-01,12,Friday,Cloud Support,Low,Remote - US Client,J. Verma,11,48,20.05,Yes
+TCK-9773,2025-08-01,8,Friday,Access Management,Medium,Pune,S. Iyer,11,24,14.42,Yes
+TCK-9774,2025-08-01,14,Friday,Access Management,Low,Hyderabad,S. Iyer,12,48,25.7,Yes
+TCK-9775,2025-08-01,9,Friday,Hardware,Critical,Bengaluru,J. Verma,11,4,11.06,No
+TCK-9776,2025-08-01,11,Friday,Cloud Support,Medium,Pune,A. Sonavane,12,24,60.58,No
+TCK-9777,2025-08-01,10,Friday,Cloud Support,Medium,Remote - US Client,A. Sonavane,11,24,54.0,No
+TCK-9778,2025-08-01,17,Friday,Networking,High,Remote - US Client,J. Verma,11,8,13.29,No
+TCK-9779,2025-08-01,13,Friday,Software,Low,Remote - US Client,M. Nair,11,48,2.99,Yes
+TCK-9780,2025-08-02,16,Saturday,Networking,Medium,Hyderabad,K. Shah,11,24,15.6,Yes
+TCK-9781,2025-08-02,15,Saturday,Cloud Support,Medium,Bengaluru,P. Deshmukh,12,24,34.6,No
+TCK-9782,2025-08-02,12,Saturday,Software,Medium,Pune,M. Nair,11,24,16.21,Yes
+TCK-9783,2025-08-03,10,Sunday,Access Management,Critical,Pune,P. Deshmukh,11,4,8.77,No
+TCK-9784,2025-08-03,11,Sunday,Networking,Critical,Pune,J. Verma,11,4,10.22,No
+TCK-9785,2025-08-03,8,Sunday,Hardware,Medium,Remote - US Client,P. Deshmukh,11,24,1.83,Yes
+TCK-9786,2025-08-03,19,Sunday,Networking,High,Remote - US Client,S. Iyer,11,8,15.15,No
+TCK-9787,2025-08-03,19,Sunday,Software,Low,Remote - US Client,K. Shah,11,48,78.98,No
+TCK-9788,2025-08-04,11,Monday,Hardware,High,Mumbai,P. Deshmukh,11,8,2.93,Yes
+TCK-9789,2025-08-04,14,Monday,Access Management,Low,Mumbai,R. Kulkarni,11,48,12.11,Yes
+TCK-9790,2025-08-04,8,Monday,Software,High,Hyderabad,S. Iyer,11,8,6.41,Yes
+TCK-9791,2025-08-04,8,Monday,Hardware,Medium,Bengaluru,R. Kulkarni,11,24,10.66,Yes
+TCK-9792,2025-08-04,12,Monday,Cloud Support,High,Mumbai,R. Kulkarni,12,8,16.1,No
+TCK-9793,2025-08-04,10,Monday,Access Management,Medium,Bengaluru,A. Sonavane,12,24,30.14,No
+TCK-9794,2025-08-04,18,Monday,Access Management,Medium,Pune,A. Sonavane,11,24,12.9,Yes
+TCK-9795,2025-08-04,16,Monday,Networking,Critical,Hyderabad,J. Verma,11,4,8.63,No
+TCK-9796,2025-08-04,15,Monday,Access Management,Critical,Remote - US Client,M. Nair,11,4,5.07,No
+TCK-9797,2025-08-05,12,Tuesday,Access Management,Low,Bengaluru,J. Verma,12,48,15.78,Yes
+TCK-9798,2025-08-05,9,Tuesday,Hardware,Low,Pune,A. Sonavane,11,48,12.52,Yes
+TCK-9799,2025-08-05,10,Tuesday,Software,Critical,Bengaluru,M. Nair,11,4,8.07,No
+TCK-9800,2025-08-05,13,Tuesday,Cloud Support,Medium,Bengaluru,R. Kulkarni,11,24,2.27,Yes
+TCK-9801,2025-08-05,17,Tuesday,Software,Low,Pune,P. Deshmukh,12,48,132.97,No
+TCK-9802,2025-08-05,9,Tuesday,Hardware,Low,Mumbai,J. Verma,12,48,18.04,Yes
+TCK-9803,2025-08-05,11,Tuesday,Access Management,High,Mumbai,M. Nair,11,8,7.07,Yes
+TCK-9804,2025-08-05,11,Tuesday,Software,Medium,Remote - US Client,S. Iyer,11,24,1.27,Yes
+TCK-9805,2025-08-05,20,Tuesday,Access Management,High,Hyderabad,M. Nair,11,8,18.91,No
+TCK-9806,2025-08-05,20,Tuesday,Hardware,Critical,Mumbai,R. Kulkarni,11,4,10.5,No
+TCK-9807,2025-08-05,17,Tuesday,Cloud Support,High,Mumbai,J. Verma,11,8,14.56,No
+TCK-9808,2025-08-05,20,Tuesday,Hardware,Medium,Bengaluru,K. Shah,11,24,8.85,Yes
+TCK-9809,2025-08-05,20,Tuesday,Software,Low,Pune,J. Verma,11,48,28.57,Yes
+TCK-9810,2025-08-06,17,Wednesday,Access Management,Medium,Hyderabad,P. Deshmukh,12,24,38.04,No
+TCK-9811,2025-08-06,9,Wednesday,Software,Low,Remote - US Client,J. Verma,11,48,11.61,Yes
+TCK-9812,2025-08-06,19,Wednesday,Access Management,High,Pune,A. Sonavane,12,8,21.19,No
+TCK-9813,2025-08-06,8,Wednesday,Software,High,Bengaluru,P. Deshmukh,12,8,17.41,No
+TCK-9814,2025-08-06,18,Wednesday,Networking,Low,Bengaluru,J. Verma,11,48,92.27,No
+TCK-9815,2025-08-06,20,Wednesday,Hardware,Low,Remote - US Client,M. Nair,11,48,21.23,Yes
+TCK-9816,2025-08-06,14,Wednesday,Cloud Support,Low,Mumbai,K. Shah,12,48,36.38,Yes
+TCK-9817,2025-08-06,20,Wednesday,Hardware,High,Hyderabad,K. Shah,11,8,18.75,No
+TCK-9818,2025-08-06,14,Wednesday,Access Management,Medium,Hyderabad,K. Shah,12,24,6.77,Yes
+TCK-9819,2025-08-07,11,Thursday,Hardware,Low,Pune,S. Iyer,11,48,14.59,Yes
+TCK-9820,2025-08-07,14,Thursday,Access Management,Medium,Hyderabad,K. Shah,11,24,9.64,Yes
+TCK-9821,2025-08-07,18,Thursday,Access Management,High,Pune,R. Kulkarni,11,8,9.18,No
+TCK-9822,2025-08-07,16,Thursday,Networking,Critical,Mumbai,R. Kulkarni,12,4,7.14,No
+TCK-9823,2025-08-07,17,Thursday,Software,Low,Mumbai,J. Verma,11,48,5.69,Yes
+TCK-9824,2025-08-07,18,Thursday,Hardware,Critical,Bengaluru,J. Verma,11,4,8.86,No
+TCK-9825,2025-08-07,16,Thursday,Access Management,High,Bengaluru,P. Deshmukh,11,8,2.86,Yes
+TCK-9826,2025-08-07,17,Thursday,Access Management,Medium,Hyderabad,P. Deshmukh,12,24,7.77,Yes
+TCK-9827,2025-08-07,10,Thursday,Networking,Medium,Bengaluru,M. Nair,12,24,34.36,No
+TCK-9828,2025-08-07,20,Thursday,Access Management,Medium,Remote - US Client,P. Deshmukh,11,24,35.72,No
+TCK-9829,2025-08-07,16,Thursday,Hardware,Low,Remote - US Client,K. Shah,12,48,10.85,Yes
+TCK-9830,2025-08-07,8,Thursday,Hardware,Low,Bengaluru,J. Verma,11,48,40.46,Yes
+TCK-9831,2025-08-08,19,Friday,Access Management,Medium,Pune,M. Nair,11,24,10.64,Yes
+TCK-9832,2025-08-08,9,Friday,Access Management,High,Bengaluru,S. Iyer,11,8,4.38,Yes
+TCK-9833,2025-08-08,14,Friday,Networking,Low,Remote - US Client,R. Kulkarni,12,48,14.89,Yes
+TCK-9834,2025-08-08,20,Friday,Software,Medium,Hyderabad,K. Shah,11,24,21.76,Yes
+TCK-9835,2025-08-08,9,Friday,Hardware,Low,Mumbai,P. Deshmukh,12,48,27.5,Yes
+TCK-9836,2025-08-08,12,Friday,Software,Medium,Pune,S. Iyer,11,24,4.29,Yes
+TCK-9837,2025-08-08,16,Friday,Cloud Support,Low,Remote - US Client,R. Kulkarni,11,48,107.55,No
+TCK-9838,2025-08-08,14,Friday,Hardware,Medium,Mumbai,A. Sonavane,11,24,0.52,Yes
+TCK-9839,2025-08-08,9,Friday,Hardware,Medium,Mumbai,J. Verma,11,24,22.69,Yes
+TCK-9840,2025-08-08,9,Friday,Networking,High,Pune,A. Sonavane,12,8,18.77,No
+TCK-9841,2025-08-08,14,Friday,Access Management,Medium,Hyderabad,J. Verma,12,24,5.26,Yes
+TCK-9842,2025-08-08,12,Friday,Cloud Support,Medium,Bengaluru,R. Kulkarni,11,24,43.23,No
+TCK-9843,2025-08-08,12,Friday,Software,Medium,Hyderabad,P. Deshmukh,11,24,20.78,Yes
+TCK-9844,2025-08-08,8,Friday,Software,High,Hyderabad,R. Kulkarni,11,8,5.99,Yes
+TCK-9845,2025-08-09,11,Saturday,Hardware,Low,Pune,A. Sonavane,11,48,116.39,No
+TCK-9846,2025-08-09,13,Saturday,Software,Low,Remote - US Client,S. Iyer,11,48,99.12,No
+TCK-9847,2025-08-09,20,Saturday,Access Management,Low,Remote - US Client,A. Sonavane,11,48,66.95,No
+TCK-9848,2025-08-09,18,Saturday,Hardware,Medium,Mumbai,S. Iyer,11,24,52.56,No
+TCK-9849,2025-08-09,16,Saturday,Networking,High,Mumbai,P. Deshmukh,11,8,16.5,No
+TCK-9850,2025-08-10,10,Sunday,Networking,Medium,Hyderabad,S. Iyer,11,24,31.53,No
+TCK-9851,2025-08-10,12,Sunday,Software,High,Mumbai,P. Deshmukh,12,8,9.19,No
+TCK-9852,2025-08-10,18,Sunday,Networking,High,Mumbai,P. Deshmukh,12,8,15.76,No
+TCK-9853,2025-08-11,17,Monday,Hardware,Low,Hyderabad,M. Nair,11,48,41.87,Yes
+TCK-9854,2025-08-11,19,Monday,Software,High,Remote - US Client,K. Shah,12,8,12.99,No
+TCK-9855,2025-08-11,20,Monday,Access Management,Low,Mumbai,A. Sonavane,11,48,103.98,No
+TCK-9856,2025-08-11,19,Monday,Software,Low,Mumbai,M. Nair,12,48,59.15,No
+TCK-9857,2025-08-11,14,Monday,Cloud Support,Low,Hyderabad,A. Sonavane,11,48,40.11,Yes
+TCK-9858,2025-08-11,19,Monday,Hardware,Medium,Pune,M. Nair,12,24,62.47,No
+TCK-9859,2025-08-11,19,Monday,Software,Low,Pune,P. Deshmukh,11,48,14.06,Yes
+TCK-9860,2025-08-11,10,Monday,Networking,High,Bengaluru,A. Sonavane,11,8,18.46,No
+TCK-9861,2025-08-11,11,Monday,Software,Low,Hyderabad,M. Nair,12,48,33.87,Yes
+TCK-9862,2025-08-11,17,Monday,Hardware,Medium,Remote - US Client,K. Shah,11,24,43.32,No
+TCK-9863,2025-08-11,11,Monday,Access Management,Low,Bengaluru,S. Iyer,11,48,40.21,Yes
+TCK-9864,2025-08-11,10,Monday,Networking,Medium,Bengaluru,P. Deshmukh,11,24,27.16,No
+TCK-9865,2025-08-11,11,Monday,Networking,Low,Mumbai,R. Kulkarni,11,48,13.49,Yes
+TCK-9866,2025-08-11,19,Monday,Hardware,Critical,Bengaluru,S. Iyer,12,4,5.02,No
+TCK-9867,2025-08-12,19,Tuesday,Software,High,Pune,M. Nair,11,8,19.97,No
+TCK-9868,2025-08-12,12,Tuesday,Cloud Support,High,Hyderabad,M. Nair,11,8,18.74,No
+TCK-9869,2025-08-12,9,Tuesday,Hardware,Low,Hyderabad,M. Nair,12,48,10.83,Yes
+TCK-9870,2025-08-12,20,Tuesday,Software,High,Remote - US Client,J. Verma,12,8,17.63,No
+TCK-9871,2025-08-12,20,Tuesday,Access Management,Medium,Mumbai,J. Verma,12,24,46.68,No
+TCK-9872,2025-08-12,14,Tuesday,Hardware,Low,Pune,J. Verma,11,48,26.1,Yes
+TCK-9873,2025-08-13,8,Wednesday,Hardware,High,Bengaluru,J. Verma,12,8,14.23,No
+TCK-9874,2025-08-13,9,Wednesday,Access Management,Low,Remote - US Client,P. Deshmukh,12,48,26.04,Yes
+TCK-9875,2025-08-13,9,Wednesday,Hardware,Medium,Pune,M. Nair,12,24,12.99,Yes
+TCK-9876,2025-08-13,16,Wednesday,Software,Low,Bengaluru,M. Nair,11,48,14.9,Yes
+TCK-9877,2025-08-13,19,Wednesday,Networking,Medium,Hyderabad,M. Nair,11,24,40.61,No
+TCK-9878,2025-08-13,14,Wednesday,Hardware,High,Bengaluru,M. Nair,11,8,10.68,No
+TCK-9879,2025-08-13,11,Wednesday,Software,Medium,Pune,R. Kulkarni,11,24,14.57,Yes
+TCK-9880,2025-08-13,13,Wednesday,Cloud Support,Low,Mumbai,J. Verma,11,48,37.5,Yes
+TCK-9881,2025-08-13,13,Wednesday,Networking,Low,Pune,P. Deshmukh,11,48,10.8,Yes
+TCK-9882,2025-08-13,12,Wednesday,Software,Low,Mumbai,P. Deshmukh,12,48,99.85,No
+TCK-9883,2025-08-13,11,Wednesday,Cloud Support,Medium,Pune,K. Shah,11,24,41.58,No
+TCK-9884,2025-08-13,20,Wednesday,Hardware,Low,Remote - US Client,M. Nair,11,48,8.67,Yes
+TCK-9885,2025-08-13,16,Wednesday,Hardware,Low,Remote - US Client,A. Sonavane,11,48,3.33,Yes
+TCK-9886,2025-08-13,8,Wednesday,Hardware,Medium,Mumbai,M. Nair,12,24,1.33,Yes
+TCK-9887,2025-08-13,20,Wednesday,Software,Medium,Mumbai,K. Shah,12,24,56.44,No
+TCK-9888,2025-08-14,11,Thursday,Cloud Support,High,Hyderabad,A. Sonavane,11,8,10.27,No
+TCK-9889,2025-08-14,9,Thursday,Hardware,High,Bengaluru,R. Kulkarni,11,8,12.35,No
+TCK-9890,2025-08-14,13,Thursday,Software,High,Mumbai,P. Deshmukh,11,8,15.54,No
+TCK-9891,2025-08-14,8,Thursday,Access Management,Medium,Hyderabad,M. Nair,12,24,4.91,Yes
+TCK-9892,2025-08-14,8,Thursday,Hardware,Medium,Bengaluru,P. Deshmukh,11,24,13.45,Yes
+TCK-9893,2025-08-14,19,Thursday,Hardware,High,Pune,M. Nair,11,8,3.87,Yes
+TCK-9894,2025-08-14,15,Thursday,Cloud Support,Low,Pune,J. Verma,12,48,10.57,Yes
+TCK-9895,2025-08-14,13,Thursday,Software,Medium,Remote - US Client,M. Nair,12,24,53.7,No
+TCK-9896,2025-08-14,18,Thursday,Cloud Support,Critical,Bengaluru,R. Kulkarni,12,4,8.68,No
+TCK-9897,2025-08-14,18,Thursday,Software,High,Mumbai,J. Verma,11,8,21.71,No
+TCK-9898,2025-08-14,13,Thursday,Software,Critical,Bengaluru,A. Sonavane,12,4,6.55,No
+TCK-9899,2025-08-14,20,Thursday,Hardware,High,Pune,P. Deshmukh,12,8,19.27,No
+TCK-9900,2025-08-14,11,Thursday,Software,Low,Remote - US Client,S. Iyer,12,48,102.77,No
+TCK-9901,2025-08-14,16,Thursday,Networking,Low,Bengaluru,S. Iyer,12,48,26.28,Yes
+TCK-9902,2025-08-14,19,Thursday,Software,High,Mumbai,M. Nair,12,8,8.91,No
+TCK-9903,2025-08-14,10,Thursday,Hardware,Low,Mumbai,S. Iyer,12,48,76.25,No
+TCK-9904,2025-08-15,19,Friday,Software,Low,Pune,R. Kulkarni,12,48,86.44,No
+TCK-9905,2025-08-15,20,Friday,Hardware,Critical,Bengaluru,S. Iyer,11,4,4.52,No
+TCK-9906,2025-08-15,16,Friday,Software,Low,Remote - US Client,M. Nair,11,48,4.97,Yes
+TCK-9907,2025-08-15,8,Friday,Software,Low,Bengaluru,K. Shah,11,48,37.67,Yes
+TCK-9908,2025-08-15,15,Friday,Networking,High,Bengaluru,S. Iyer,11,8,9.96,No
+TCK-9909,2025-08-15,15,Friday,Access Management,High,Hyderabad,R. Kulkarni,11,8,16.24,No
+TCK-9910,2025-08-15,8,Friday,Cloud Support,Low,Remote - US Client,K. Shah,11,48,11.26,Yes
+TCK-9911,2025-08-15,11,Friday,Hardware,Medium,Hyderabad,A. Sonavane,11,24,12.24,Yes
+TCK-9912,2025-08-16,11,Saturday,Access Management,Low,Remote - US Client,R. Kulkarni,11,48,18.17,Yes
+TCK-9913,2025-08-16,13,Saturday,Access Management,High,Bengaluru,A. Sonavane,12,8,12.13,No
+TCK-9914,2025-08-16,19,Saturday,Hardware,Low,Hyderabad,M. Nair,11,48,88.78,No
+TCK-9915,2025-08-16,20,Saturday,Hardware,High,Pune,M. Nair,11,8,12.29,No
+TCK-9916,2025-08-17,13,Sunday,Hardware,High,Mumbai,K. Shah,11,8,21.62,No
+TCK-9917,2025-08-17,15,Sunday,Software,Medium,Bengaluru,R. Kulkarni,12,24,10.76,Yes
+TCK-9918,2025-08-18,9,Monday,Cloud Support,Medium,Mumbai,J. Verma,12,24,30.53,No
+TCK-9919,2025-08-18,20,Monday,Networking,High,Mumbai,K. Shah,11,8,18.79,No
+TCK-9920,2025-08-18,16,Monday,Hardware,Low,Remote - US Client,A. Sonavane,11,48,7.91,Yes
+TCK-9921,2025-08-18,12,Monday,Access Management,Medium,Remote - US Client,P. Deshmukh,12,24,17.09,Yes
+TCK-9922,2025-08-18,15,Monday,Hardware,High,Mumbai,R. Kulkarni,11,8,19.25,No
+TCK-9923,2025-08-18,8,Monday,Hardware,High,Mumbai,P. Deshmukh,12,8,7.05,Yes
+TCK-9924,2025-08-18,11,Monday,Networking,Low,Mumbai,J. Verma,11,48,23.89,Yes
+TCK-9925,2025-08-18,9,Monday,Software,Low,Pune,M. Nair,12,48,34.2,Yes
+TCK-9926,2025-08-18,11,Monday,Hardware,High,Mumbai,R. Kulkarni,11,8,19.48,No
+TCK-9927,2025-08-18,16,Monday,Software,Low,Hyderabad,S. Iyer,11,48,37.25,Yes
+TCK-9928,2025-08-18,16,Monday,Hardware,High,Pune,M. Nair,11,8,16.88,No
+TCK-9929,2025-08-18,20,Monday,Cloud Support,High,Mumbai,S. Iyer,12,8,20.92,No
+TCK-9930,2025-08-18,17,Monday,Cloud Support,Medium,Bengaluru,M. Nair,11,24,56.49,No
+TCK-9931,2025-08-18,15,Monday,Cloud Support,Low,Remote - US Client,S. Iyer,12,48,82.51,No
+TCK-9932,2025-08-18,12,Monday,Networking,Medium,Hyderabad,M. Nair,11,24,40.69,No
+TCK-9933,2025-08-19,16,Tuesday,Cloud Support,Low,Mumbai,P. Deshmukh,12,48,38.38,Yes
+TCK-9934,2025-08-19,16,Tuesday,Networking,Medium,Hyderabad,M. Nair,12,24,64.14,No
+TCK-9935,2025-08-19,12,Tuesday,Hardware,Low,Mumbai,S. Iyer,11,48,17.52,Yes
+TCK-9936,2025-08-19,9,Tuesday,Software,Low,Pune,J. Verma,11,48,42.13,Yes
+TCK-9937,2025-08-19,8,Tuesday,Cloud Support,High,Pune,M. Nair,11,8,19.51,No
+TCK-9938,2025-08-19,8,Tuesday,Hardware,Medium,Pune,J. Verma,12,24,16.02,Yes
+TCK-9939,2025-08-19,11,Tuesday,Hardware,Medium,Bengaluru,J. Verma,11,24,8.05,Yes
+TCK-9940,2025-08-19,8,Tuesday,Networking,Medium,Mumbai,A. Sonavane,11,24,6.64,Yes
+TCK-9941,2025-08-19,13,Tuesday,Cloud Support,Low,Pune,A. Sonavane,12,48,74.76,No
+TCK-9942,2025-08-19,13,Tuesday,Hardware,High,Bengaluru,R. Kulkarni,12,8,18.01,No
+TCK-9943,2025-08-19,11,Tuesday,Software,Medium,Bengaluru,K. Shah,12,24,10.82,Yes
+TCK-9944,2025-08-19,9,Tuesday,Access Management,High,Pune,M. Nair,11,8,11.52,No
+TCK-9945,2025-08-20,16,Wednesday,Cloud Support,Medium,Pune,A. Sonavane,12,24,31.35,No
+TCK-9946,2025-08-20,19,Wednesday,Cloud Support,Medium,Mumbai,A. Sonavane,11,24,59.21,No
+TCK-9947,2025-08-20,8,Wednesday,Software,Low,Hyderabad,S. Iyer,11,48,9.1,Yes
+TCK-9948,2025-08-20,16,Wednesday,Hardware,Low,Hyderabad,J. Verma,11,48,8.21,Yes
+TCK-9949,2025-08-20,16,Wednesday,Software,Low,Remote - US Client,K. Shah,12,48,95.03,No
+TCK-9950,2025-08-21,13,Thursday,Networking,Low,Bengaluru,P. Deshmukh,12,48,54.98,No
+TCK-9951,2025-08-21,11,Thursday,Networking,Medium,Hyderabad,J. Verma,11,24,42.19,No
+TCK-9952,2025-08-21,15,Thursday,Access Management,Medium,Hyderabad,J. Verma,11,24,5.03,Yes
+TCK-9953,2025-08-21,15,Thursday,Software,Low,Mumbai,A. Sonavane,11,48,39.24,Yes
+TCK-9954,2025-08-21,18,Thursday,Access Management,Medium,Mumbai,A. Sonavane,12,24,48.48,No
+TCK-9955,2025-08-21,18,Thursday,Software,Low,Hyderabad,J. Verma,12,48,22.77,Yes
+TCK-9956,2025-08-21,9,Thursday,Cloud Support,Low,Mumbai,M. Nair,12,48,21.62,Yes
+TCK-9957,2025-08-21,12,Thursday,Software,High,Bengaluru,J. Verma,11,8,0.63,Yes
+TCK-9958,2025-08-21,17,Thursday,Hardware,Low,Remote - US Client,A. Sonavane,11,48,38.55,Yes
+TCK-9959,2025-08-21,13,Thursday,Access Management,High,Pune,M. Nair,11,8,21.63,No
+TCK-9960,2025-08-21,20,Thursday,Access Management,High,Mumbai,R. Kulkarni,11,8,8.51,No
+TCK-9961,2025-08-21,13,Thursday,Software,Low,Hyderabad,K. Shah,11,48,25.98,Yes
+TCK-9962,2025-08-21,19,Thursday,Cloud Support,Low,Pune,K. Shah,12,48,116.45,No
+TCK-9963,2025-08-21,18,Thursday,Hardware,Critical,Remote - US Client,R. Kulkarni,11,4,10.13,No
+TCK-9964,2025-08-21,15,Thursday,Hardware,Medium,Pune,R. Kulkarni,11,24,21.86,Yes
+TCK-9965,2025-08-22,9,Friday,Hardware,Low,Mumbai,S. Iyer,11,48,41.29,Yes
+TCK-9966,2025-08-22,12,Friday,Software,Medium,Remote - US Client,K. Shah,11,24,20.24,Yes
+TCK-9967,2025-08-22,8,Friday,Cloud Support,Medium,Bengaluru,M. Nair,12,24,31.36,No
+TCK-9968,2025-08-22,10,Friday,Access Management,Low,Mumbai,M. Nair,11,48,45.35,Yes
+TCK-9969,2025-08-22,19,Friday,Cloud Support,Medium,Hyderabad,K. Shah,12,24,66.56,No
+TCK-9970,2025-08-22,19,Friday,Software,Low,Bengaluru,S. Iyer,11,48,29.55,Yes
+TCK-9971,2025-08-22,15,Friday,Networking,Low,Remote - US Client,S. Iyer,11,48,40.09,Yes
+TCK-9972,2025-08-22,17,Friday,Hardware,Low,Pune,A. Sonavane,11,48,12.27,Yes
+TCK-9973,2025-08-22,18,Friday,Access Management,Low,Mumbai,P. Deshmukh,12,48,86.7,No
+TCK-9974,2025-08-22,17,Friday,Networking,Low,Remote - US Client,M. Nair,11,48,5.42,Yes
+TCK-9975,2025-08-22,20,Friday,Hardware,Medium,Hyderabad,S. Iyer,11,24,45.0,No
+TCK-9976,2025-08-23,15,Saturday,Access Management,Medium,Pune,J. Verma,11,24,66.83,No
+TCK-9977,2025-08-23,10,Saturday,Software,High,Remote - US Client,M. Nair,12,8,18.27,No
+TCK-9978,2025-08-23,13,Saturday,Cloud Support,Low,Pune,M. Nair,11,48,21.23,Yes
+TCK-9979,2025-08-24,15,Sunday,Access Management,High,Hyderabad,K. Shah,11,8,12.81,No
+TCK-9980,2025-08-24,18,Sunday,Access Management,Critical,Bengaluru,K. Shah,12,4,5.68,No
+TCK-9981,2025-08-24,11,Sunday,Hardware,Medium,Hyderabad,S. Iyer,12,24,43.26,No
+TCK-9982,2025-08-25,13,Monday,Hardware,High,Bengaluru,J. Verma,12,8,2.55,Yes
+TCK-9983,2025-08-25,14,Monday,Access Management,Medium,Remote - US Client,A. Sonavane,12,24,11.4,Yes
+TCK-9984,2025-08-25,11,Monday,Access Management,Medium,Remote - US Client,M. Nair,12,24,49.2,No
+TCK-9985,2025-08-25,20,Monday,Networking,High,Remote - US Client,R. Kulkarni,11,8,14.08,No
+TCK-9986,2025-08-25,17,Monday,Access Management,Critical,Hyderabad,M. Nair,11,4,8.35,No
+TCK-9987,2025-08-25,17,Monday,Access Management,High,Bengaluru,A. Sonavane,11,8,14.19,No
+TCK-9988,2025-08-26,20,Tuesday,Cloud Support,Medium,Bengaluru,A. Sonavane,12,24,11.6,Yes
+TCK-9989,2025-08-26,19,Tuesday,Software,Medium,Pune,A. Sonavane,11,24,45.61,No
+TCK-9990,2025-08-26,18,Tuesday,Access Management,Medium,Bengaluru,S. Iyer,11,24,60.6,No
+TCK-9991,2025-08-26,16,Tuesday,Access Management,High,Remote - US Client,K. Shah,12,8,20.93,No
+TCK-9992,2025-08-26,18,Tuesday,Cloud Support,Critical,Bengaluru,R. Kulkarni,11,4,8.29,No
+TCK-9993,2025-08-26,12,Tuesday,Networking,Medium,Pune,S. Iyer,11,24,57.05,No
+TCK-9994,2025-08-26,9,Tuesday,Networking,High,Bengaluru,R. Kulkarni,11,8,12.63,No
+TCK-9995,2025-08-26,11,Tuesday,Software,Low,Bengaluru,S. Iyer,11,48,64.08,No
+TCK-9996,2025-08-26,13,Tuesday,Cloud Support,Medium,Bengaluru,R. Kulkarni,11,24,7.51,Yes
+TCK-9997,2025-08-26,9,Tuesday,Networking,Medium,Remote - US Client,M. Nair,11,24,31.04,No
+TCK-9998,2025-08-26,16,Tuesday,Hardware,Low,Pune,A. Sonavane,11,48,35.03,Yes
+TCK-9999,2025-08-26,19,Tuesday,Cloud Support,Critical,Mumbai,S. Iyer,12,4,10.61,No
+TCK-10000,2025-08-26,10,Tuesday,Hardware,High,Mumbai,M. Nair,12,8,17.39,No
+TCK-10001,2025-08-26,10,Tuesday,Access Management,Low,Hyderabad,M. Nair,12,48,10.36,Yes
+TCK-10002,2025-08-26,13,Tuesday,Software,High,Mumbai,S. Iyer,11,8,10.23,No
+TCK-10003,2025-08-27,18,Wednesday,Cloud Support,Low,Bengaluru,P. Deshmukh,11,48,115.19,No
+TCK-10004,2025-08-27,9,Wednesday,Software,Critical,Mumbai,K. Shah,12,4,8.22,No
+TCK-10005,2025-08-27,17,Wednesday,Hardware,Low,Bengaluru,J. Verma,11,48,7.06,Yes
+TCK-10006,2025-08-27,8,Wednesday,Hardware,Low,Mumbai,K. Shah,11,48,45.3,Yes
+TCK-10007,2025-08-27,17,Wednesday,Hardware,Low,Pune,A. Sonavane,12,48,113.66,No
+TCK-10008,2025-08-27,10,Wednesday,Hardware,Medium,Bengaluru,R. Kulkarni,11,24,21.97,Yes
+TCK-10009,2025-08-27,20,Wednesday,Cloud Support,High,Pune,M. Nair,11,8,22.17,No
+TCK-10010,2025-08-27,18,Wednesday,Hardware,Medium,Hyderabad,P. Deshmukh,11,24,58.13,No
+TCK-10011,2025-08-27,14,Wednesday,Access Management,Low,Bengaluru,P. Deshmukh,11,48,42.4,Yes
+TCK-10012,2025-08-27,8,Wednesday,Software,High,Mumbai,P. Deshmukh,11,8,7.2,Yes
+TCK-10013,2025-08-27,18,Wednesday,Hardware,High,Remote - US Client,M. Nair,11,8,10.63,No
+TCK-10014,2025-08-27,17,Wednesday,Software,High,Mumbai,P. Deshmukh,11,8,13.25,No
+TCK-10015,2025-08-28,17,Thursday,Software,High,Bengaluru,R. Kulkarni,11,8,15.92,No
+TCK-10016,2025-08-28,8,Thursday,Networking,Medium,Hyderabad,J. Verma,11,24,14.73,Yes
+TCK-10017,2025-08-28,12,Thursday,Hardware,Medium,Hyderabad,K. Shah,11,24,31.56,No
+TCK-10018,2025-08-28,11,Thursday,Networking,Low,Pune,R. Kulkarni,11,48,12.75,Yes
+TCK-10019,2025-08-28,18,Thursday,Networking,Low,Hyderabad,S. Iyer,12,48,115.27,No
+TCK-10020,2025-08-28,15,Thursday,Hardware,Medium,Pune,M. Nair,11,24,22.06,Yes
+TCK-10021,2025-08-28,11,Thursday,Access Management,High,Mumbai,J. Verma,11,8,3.88,Yes
+TCK-10022,2025-08-28,18,Thursday,Hardware,High,Mumbai,A. Sonavane,11,8,21.46,No
+TCK-10023,2025-08-28,9,Thursday,Cloud Support,Low,Hyderabad,M. Nair,12,48,123.91,No
+TCK-10024,2025-08-28,11,Thursday,Software,Low,Hyderabad,A. Sonavane,11,48,41.13,Yes
+TCK-10025,2025-08-28,12,Thursday,Access Management,Medium,Remote - US Client,K. Shah,11,24,4.72,Yes
+TCK-10026,2025-08-29,17,Friday,Access Management,Critical,Pune,S. Iyer,12,4,6.89,No
+TCK-10027,2025-08-29,17,Friday,Cloud Support,Low,Bengaluru,M. Nair,12,48,106.14,No
+TCK-10028,2025-08-29,20,Friday,Access Management,Low,Hyderabad,R. Kulkarni,11,48,37.14,Yes
+TCK-10029,2025-08-29,17,Friday,Software,Critical,Hyderabad,M. Nair,11,4,10.02,No
+TCK-10030,2025-08-29,8,Friday,Networking,Medium,Bengaluru,A. Sonavane,12,24,30.25,No
+TCK-10031,2025-08-29,10,Friday,Networking,Medium,Pune,M. Nair,12,24,53.65,No
+TCK-10032,2025-08-29,13,Friday,Networking,Low,Pune,P. Deshmukh,12,48,1.65,Yes
+TCK-10033,2025-08-29,14,Friday,Networking,Low,Hyderabad,K. Shah,12,48,76.5,No
+TCK-10034,2025-08-30,13,Saturday,Software,Low,Bengaluru,R. Kulkarni,12,48,54.77,No
+TCK-10035,2025-08-30,13,Saturday,Access Management,Medium,Hyderabad,R. Kulkarni,11,24,46.66,No
+TCK-10036,2025-08-30,8,Saturday,Access Management,High,Bengaluru,S. Iyer,11,8,10.17,No
+TCK-10037,2025-08-30,19,Saturday,Hardware,Medium,Hyderabad,J. Verma,12,24,52.9,No
+TCK-10038,2025-08-31,16,Sunday,Cloud Support,Medium,Pune,S. Iyer,11,24,42.34,No
+TCK-10039,2025-08-31,9,Sunday,Access Management,High,Bengaluru,J. Verma,11,8,19.74,No
+TCK-10040,2025-09-01,16,Monday,Cloud Support,High,Pune,R. Kulkarni,11,8,12.93,No
+TCK-10041,2025-09-01,15,Monday,Cloud Support,Low,Pune,R. Kulkarni,11,48,133.6,No
+TCK-10042,2025-09-01,11,Monday,Networking,Medium,Remote - US Client,J. Verma,11,24,30.19,No
+TCK-10043,2025-09-01,16,Monday,Cloud Support,Low,Pune,P. Deshmukh,11,48,4.19,Yes
+TCK-10044,2025-09-01,17,Monday,Software,Low,Pune,P. Deshmukh,11,48,23.05,Yes
+TCK-10045,2025-09-01,8,Monday,Cloud Support,High,Mumbai,K. Shah,11,8,15.43,No
+TCK-10046,2025-09-01,19,Monday,Access Management,Low,Bengaluru,R. Kulkarni,11,48,38.61,Yes
+TCK-10047,2025-09-02,15,Tuesday,Cloud Support,Medium,Remote - US Client,K. Shah,11,24,1.09,Yes
+TCK-10048,2025-09-02,16,Tuesday,Hardware,Critical,Bengaluru,P. Deshmukh,12,4,5.47,No
+TCK-10049,2025-09-02,9,Tuesday,Networking,Medium,Bengaluru,P. Deshmukh,11,24,5.97,Yes
+TCK-10050,2025-09-02,18,Tuesday,Access Management,Low,Pune,M. Nair,11,48,20.07,Yes
+TCK-10051,2025-09-02,16,Tuesday,Access Management,Critical,Bengaluru,S. Iyer,12,4,9.95,No
+TCK-10052,2025-09-02,17,Tuesday,Hardware,Medium,Remote - US Client,R. Kulkarni,12,24,53.07,No
+TCK-10053,2025-09-02,11,Tuesday,Software,High,Remote - US Client,P. Deshmukh,11,8,2.18,Yes
+TCK-10054,2025-09-02,13,Tuesday,Software,Low,Remote - US Client,S. Iyer,11,48,17.99,Yes
+TCK-10055,2025-09-02,12,Tuesday,Cloud Support,Medium,Mumbai,A. Sonavane,12,24,57.42,No
+TCK-10056,2025-09-02,18,Tuesday,Software,Low,Hyderabad,A. Sonavane,11,48,97.11,No
+TCK-10057,2025-09-02,11,Tuesday,Software,High,Mumbai,M. Nair,11,8,9.91,No
+TCK-10058,2025-09-03,14,Wednesday,Cloud Support,Low,Hyderabad,A. Sonavane,12,48,80.67,No
+TCK-10059,2025-09-03,19,Wednesday,Cloud Support,Medium,Bengaluru,P. Deshmukh,11,24,26.22,No
+TCK-10060,2025-09-03,15,Wednesday,Cloud Support,Critical,Pune,R. Kulkarni,12,4,7.39,No
+TCK-10061,2025-09-03,8,Wednesday,Networking,High,Bengaluru,K. Shah,12,8,11.64,No
+TCK-10062,2025-09-03,18,Wednesday,Networking,Low,Pune,S. Iyer,11,48,75.71,No
+TCK-10063,2025-09-03,9,Wednesday,Networking,Low,Pune,P. Deshmukh,11,48,15.8,Yes
+TCK-10064,2025-09-03,19,Wednesday,Access Management,Low,Pune,A. Sonavane,12,48,39.51,Yes
+TCK-10065,2025-09-03,18,Wednesday,Access Management,Medium,Mumbai,J. Verma,11,24,28.7,No
+TCK-10066,2025-09-04,20,Thursday,Hardware,Low,Pune,M. Nair,11,48,4.53,Yes
+TCK-10067,2025-09-04,11,Thursday,Access Management,High,Mumbai,K. Shah,11,8,1.43,Yes
+TCK-10068,2025-09-04,9,Thursday,Networking,High,Mumbai,K. Shah,12,8,14.39,No
+TCK-10069,2025-09-04,16,Thursday,Hardware,Low,Hyderabad,M. Nair,12,48,20.12,Yes
+TCK-10070,2025-09-04,20,Thursday,Hardware,Medium,Mumbai,K. Shah,12,24,64.29,No
+TCK-10071,2025-09-04,15,Thursday,Access Management,Medium,Bengaluru,A. Sonavane,11,24,16.71,Yes
+TCK-10072,2025-09-04,15,Thursday,Cloud Support,Medium,Mumbai,P. Deshmukh,11,24,6.49,Yes
+TCK-10073,2025-09-04,8,Thursday,Hardware,Low,Hyderabad,M. Nair,11,48,6.43,Yes
+TCK-10074,2025-09-04,11,Thursday,Cloud Support,High,Remote - US Client,A. Sonavane,11,8,4.39,Yes
+TCK-10075,2025-09-04,20,Thursday,Access Management,High,Bengaluru,S. Iyer,11,8,20.05,No
+TCK-10076,2025-09-04,11,Thursday,Networking,High,Hyderabad,M. Nair,11,8,11.55,No
+TCK-10077,2025-09-05,19,Friday,Networking,Medium,Remote - US Client,P. Deshmukh,12,24,57.33,No
+TCK-10078,2025-09-05,14,Friday,Hardware,Medium,Remote - US Client,M. Nair,11,24,8.62,Yes
+TCK-10079,2025-09-05,15,Friday,Hardware,Medium,Hyderabad,M. Nair,12,24,65.41,No
+TCK-10080,2025-09-05,18,Friday,Hardware,High,Pune,A. Sonavane,11,8,21.78,No
+TCK-10081,2025-09-05,18,Friday,Software,Medium,Remote - US Client,P. Deshmukh,12,24,32.52,No
+TCK-10082,2025-09-05,20,Friday,Hardware,Critical,Pune,K. Shah,12,4,9.84,No
+TCK-10083,2025-09-05,8,Friday,Cloud Support,Low,Bengaluru,P. Deshmukh,11,48,27.14,Yes
+TCK-10084,2025-09-05,13,Friday,Networking,High,Hyderabad,M. Nair,12,8,13.82,No
+TCK-10085,2025-09-05,10,Friday,Hardware,High,Hyderabad,M. Nair,11,8,4.18,Yes
+TCK-10086,2025-09-05,19,Friday,Software,High,Hyderabad,R. Kulkarni,11,8,21.08,No
+TCK-10087,2025-09-05,9,Friday,Hardware,Low,Mumbai,S. Iyer,11,48,22.21,Yes
+TCK-10088,2025-09-06,20,Saturday,Access Management,High,Hyderabad,A. Sonavane,11,8,16.3,No
+TCK-10089,2025-09-06,13,Saturday,Hardware,Medium,Pune,R. Kulkarni,12,24,45.98,No
+TCK-10090,2025-09-06,18,Saturday,Cloud Support,Low,Bengaluru,S. Iyer,11,48,52.47,No
+TCK-10091,2025-09-07,19,Sunday,Networking,Low,Bengaluru,J. Verma,12,48,114.13,No
+TCK-10092,2025-09-07,19,Sunday,Hardware,Low,Pune,P. Deshmukh,11,48,59.19,No
+TCK-10093,2025-09-08,11,Monday,Software,Medium,Pune,R. Kulkarni,12,24,20.57,Yes
+TCK-10094,2025-09-08,9,Monday,Software,High,Remote - US Client,J. Verma,11,8,0.55,Yes
+TCK-10095,2025-09-08,10,Monday,Networking,Low,Bengaluru,P. Deshmukh,11,48,26.1,Yes
+TCK-10096,2025-09-08,18,Monday,Access Management,Medium,Hyderabad,P. Deshmukh,11,24,35.92,No
+TCK-10097,2025-09-08,20,Monday,Software,Low,Bengaluru,K. Shah,11,48,107.92,No
+TCK-10098,2025-09-08,18,Monday,Networking,Low,Remote - US Client,M. Nair,11,48,102.94,No
+TCK-10099,2025-09-08,8,Monday,Hardware,Low,Pune,R. Kulkarni,11,48,34.18,Yes
+TCK-10100,2025-09-08,18,Monday,Hardware,Medium,Mumbai,R. Kulkarni,12,24,59.63,No
+TCK-10101,2025-09-09,19,Tuesday,Hardware,Low,Mumbai,M. Nair,12,48,45.06,Yes
+TCK-10102,2025-09-09,13,Tuesday,Networking,Low,Bengaluru,R. Kulkarni,12,48,60.19,No
+TCK-10103,2025-09-09,15,Tuesday,Software,Medium,Bengaluru,M. Nair,11,24,34.84,No
+TCK-10104,2025-09-09,9,Tuesday,Software,High,Bengaluru,P. Deshmukh,11,8,15.18,No
+TCK-10105,2025-09-09,16,Tuesday,Access Management,Medium,Mumbai,K. Shah,11,24,64.17,No
+TCK-10106,2025-09-09,20,Tuesday,Networking,Medium,Mumbai,S. Iyer,11,24,9.34,Yes
+TCK-10107,2025-09-09,13,Tuesday,Cloud Support,Medium,Remote - US Client,M. Nair,12,24,5.13,Yes
+TCK-10108,2025-09-09,20,Tuesday,Cloud Support,Low,Mumbai,R. Kulkarni,12,48,94.43,No
+TCK-10109,2025-09-09,10,Tuesday,Software,Low,Remote - US Client,K. Shah,11,48,14.73,Yes
+TCK-10110,2025-09-10,10,Wednesday,Cloud Support,Low,Mumbai,S. Iyer,12,48,4.05,Yes
+TCK-10111,2025-09-10,19,Wednesday,Software,Low,Bengaluru,P. Deshmukh,11,48,36.92,Yes
+TCK-10112,2025-09-10,8,Wednesday,Cloud Support,Low,Hyderabad,A. Sonavane,11,48,21.04,Yes
+TCK-10113,2025-09-10,19,Wednesday,Networking,Medium,Remote - US Client,R. Kulkarni,12,24,60.6,No
+TCK-10114,2025-09-10,14,Wednesday,Networking,Medium,Pune,M. Nair,12,24,2.83,Yes
+TCK-10115,2025-09-10,14,Wednesday,Cloud Support,High,Bengaluru,M. Nair,11,8,13.13,No
+TCK-10116,2025-09-10,19,Wednesday,Networking,High,Pune,A. Sonavane,12,8,10.04,No
+TCK-10117,2025-09-10,14,Wednesday,Software,High,Mumbai,J. Verma,11,8,20.24,No
+TCK-10118,2025-09-10,10,Wednesday,Access Management,Low,Mumbai,P. Deshmukh,11,48,20.65,Yes
+TCK-10119,2025-09-10,19,Wednesday,Cloud Support,Critical,Mumbai,R. Kulkarni,11,4,8.44,No
+TCK-10120,2025-09-10,19,Wednesday,Access Management,Low,Mumbai,K. Shah,11,48,2.79,Yes
+TCK-10121,2025-09-10,20,Wednesday,Hardware,Low,Pune,R. Kulkarni,11,48,87.39,No
+TCK-10122,2025-09-10,17,Wednesday,Access Management,Low,Remote - US Client,J. Verma,12,48,83.0,No
+TCK-10123,2025-09-10,20,Wednesday,Hardware,Medium,Remote - US Client,S. Iyer,11,24,16.21,Yes
+TCK-10124,2025-09-10,16,Wednesday,Access Management,High,Bengaluru,P. Deshmukh,11,8,11.71,No
+TCK-10125,2025-09-10,10,Wednesday,Software,High,Mumbai,K. Shah,11,8,22.18,No
+TCK-10126,2025-09-11,13,Thursday,Networking,Low,Bengaluru,R. Kulkarni,11,48,15.34,Yes
+TCK-10127,2025-09-11,10,Thursday,Software,Medium,Bengaluru,R. Kulkarni,12,24,11.96,Yes
+TCK-10128,2025-09-11,16,Thursday,Cloud Support,High,Remote - US Client,K. Shah,12,8,14.99,No
+TCK-10129,2025-09-11,16,Thursday,Cloud Support,Medium,Hyderabad,M. Nair,12,24,39.62,No
+TCK-10130,2025-09-11,17,Thursday,Networking,High,Hyderabad,J. Verma,12,8,9.2,No
+TCK-10131,2025-09-11,15,Thursday,Networking,Medium,Pune,S. Iyer,11,24,26.85,No
+TCK-10132,2025-09-11,13,Thursday,Hardware,Low,Bengaluru,M. Nair,11,48,41.71,Yes
+TCK-10133,2025-09-11,16,Thursday,Cloud Support,Low,Bengaluru,K. Shah,11,48,44.68,Yes
+TCK-10134,2025-09-11,15,Thursday,Networking,Medium,Remote - US Client,R. Kulkarni,12,24,14.19,Yes
+TCK-10135,2025-09-11,14,Thursday,Software,Medium,Bengaluru,K. Shah,12,24,30.81,No
+TCK-10136,2025-09-11,11,Thursday,Software,Medium,Mumbai,K. Shah,11,24,4.82,Yes
+TCK-10137,2025-09-11,16,Thursday,Networking,Low,Mumbai,R. Kulkarni,12,48,77.26,No
+TCK-10138,2025-09-11,13,Thursday,Cloud Support,Low,Pune,M. Nair,11,48,2.03,Yes
+TCK-10139,2025-09-12,17,Friday,Access Management,Low,Mumbai,M. Nair,12,48,15.92,Yes
+TCK-10140,2025-09-12,12,Friday,Cloud Support,High,Pune,M. Nair,12,8,12.35,No
+TCK-10141,2025-09-12,11,Friday,Cloud Support,Low,Bengaluru,P. Deshmukh,11,48,77.81,No
+TCK-10142,2025-09-12,15,Friday,Access Management,Low,Bengaluru,K. Shah,12,48,120.77,No
+TCK-10143,2025-09-12,19,Friday,Access Management,Medium,Remote - US Client,S. Iyer,12,24,48.66,No
+TCK-10144,2025-09-12,10,Friday,Access Management,Low,Remote - US Client,S. Iyer,11,48,45.57,Yes
+TCK-10145,2025-09-12,12,Friday,Networking,Medium,Hyderabad,K. Shah,11,24,7.35,Yes
+TCK-10146,2025-09-12,11,Friday,Software,Medium,Remote - US Client,K. Shah,11,24,28.15,No
+TCK-10147,2025-09-12,11,Friday,Networking,High,Remote - US Client,P. Deshmukh,12,8,19.08,No
+TCK-10148,2025-09-12,8,Friday,Access Management,Medium,Remote - US Client,A. Sonavane,11,24,55.78,No
+TCK-10149,2025-09-13,20,Saturday,Hardware,Low,Remote - US Client,J. Verma,11,48,119.05,No
+TCK-10150,2025-09-13,9,Saturday,Hardware,Low,Remote - US Client,P. Deshmukh,12,48,81.64,No
+TCK-10151,2025-09-14,17,Sunday,Cloud Support,High,Mumbai,K. Shah,12,8,19.8,No
+TCK-10152,2025-09-14,11,Sunday,Cloud Support,Low,Mumbai,A. Sonavane,12,48,58.76,No
+TCK-10153,2025-09-15,11,Monday,Cloud Support,Low,Remote - US Client,P. Deshmukh,12,48,33.05,Yes
+TCK-10154,2025-09-15,20,Monday,Software,Low,Bengaluru,A. Sonavane,12,48,31.74,Yes
+TCK-10155,2025-09-15,9,Monday,Hardware,High,Pune,R. Kulkarni,12,8,16.32,No
+TCK-10156,2025-09-15,19,Monday,Cloud Support,Medium,Mumbai,K. Shah,11,24,51.03,No
+TCK-10157,2025-09-15,17,Monday,Networking,Medium,Remote - US Client,A. Sonavane,12,24,44.68,No
+TCK-10158,2025-09-15,13,Monday,Hardware,Low,Hyderabad,A. Sonavane,11,48,19.88,Yes
+TCK-10159,2025-09-15,18,Monday,Hardware,High,Mumbai,A. Sonavane,12,8,15.05,No
+TCK-10160,2025-09-15,15,Monday,Hardware,High,Remote - US Client,S. Iyer,12,8,16.91,No
+TCK-10161,2025-09-15,9,Monday,Networking,Critical,Remote - US Client,K. Shah,11,4,10.13,No
+TCK-10162,2025-09-15,16,Monday,Access Management,Medium,Mumbai,S. Iyer,11,24,7.99,Yes
+TCK-10163,2025-09-15,14,Monday,Software,High,Pune,A. Sonavane,11,8,4.45,Yes
+TCK-10164,2025-09-15,19,Monday,Access Management,Medium,Pune,R. Kulkarni,11,24,9.19,Yes
+TCK-10165,2025-09-15,12,Monday,Networking,Low,Remote - US Client,A. Sonavane,11,48,8.23,Yes
+TCK-10166,2025-09-16,11,Tuesday,Networking,High,Pune,M. Nair,11,8,5.5,Yes
+TCK-10167,2025-09-16,12,Tuesday,Cloud Support,Medium,Remote - US Client,M. Nair,11,24,25.47,No
+TCK-10168,2025-09-16,17,Tuesday,Access Management,Low,Remote - US Client,P. Deshmukh,11,48,40.11,Yes
+TCK-10169,2025-09-16,17,Tuesday,Cloud Support,Critical,Pune,A. Sonavane,11,4,4.55,No
+TCK-10170,2025-09-16,15,Tuesday,Cloud Support,Medium,Mumbai,R. Kulkarni,11,24,4.27,Yes
+TCK-10171,2025-09-16,14,Tuesday,Hardware,Low,Pune,K. Shah,11,48,34.11,Yes
+TCK-10172,2025-09-16,18,Tuesday,Cloud Support,Low,Mumbai,S. Iyer,12,48,86.88,No
+TCK-10173,2025-09-16,11,Tuesday,Cloud Support,Low,Hyderabad,M. Nair,11,48,14.0,Yes
+TCK-10174,2025-09-16,14,Tuesday,Access Management,Medium,Remote - US Client,R. Kulkarni,12,24,11.39,Yes
+TCK-10175,2025-09-16,17,Tuesday,Networking,Low,Pune,K. Shah,11,48,42.5,Yes
+TCK-10176,2025-09-16,19,Tuesday,Access Management,Low,Pune,A. Sonavane,11,48,29.64,Yes
+TCK-10177,2025-09-16,17,Tuesday,Access Management,Medium,Bengaluru,P. Deshmukh,12,24,40.36,No
+TCK-10178,2025-09-16,18,Tuesday,Software,High,Pune,J. Verma,12,8,21.68,No
+TCK-10179,2025-09-16,14,Tuesday,Software,High,Bengaluru,M. Nair,12,8,2.23,Yes
+TCK-10180,2025-09-16,15,Tuesday,Access Management,Low,Hyderabad,J. Verma,11,48,4.77,Yes
+TCK-10181,2025-09-17,17,Wednesday,Access Management,Low,Mumbai,R. Kulkarni,12,48,112.07,No
+TCK-10182,2025-09-17,18,Wednesday,Networking,Medium,Mumbai,P. Deshmukh,11,24,18.4,Yes
+TCK-10183,2025-09-17,18,Wednesday,Networking,Medium,Hyderabad,S. Iyer,12,24,58.63,No
+TCK-10184,2025-09-17,18,Wednesday,Cloud Support,Critical,Mumbai,J. Verma,11,4,6.98,No
+TCK-10185,2025-09-17,20,Wednesday,Networking,Low,Hyderabad,S. Iyer,12,48,107.66,No
+TCK-10186,2025-09-17,15,Wednesday,Cloud Support,Low,Mumbai,S. Iyer,11,48,9.99,Yes
+TCK-10187,2025-09-17,17,Wednesday,Cloud Support,Low,Remote - US Client,R. Kulkarni,12,48,72.89,No
+TCK-10188,2025-09-17,17,Wednesday,Networking,Medium,Bengaluru,S. Iyer,11,24,64.77,No
+TCK-10189,2025-09-17,11,Wednesday,Networking,Medium,Remote - US Client,J. Verma,11,24,19.48,Yes
+TCK-10190,2025-09-17,8,Wednesday,Cloud Support,Medium,Remote - US Client,J. Verma,11,24,21.58,Yes
+TCK-10191,2025-09-17,17,Wednesday,Hardware,High,Hyderabad,R. Kulkarni,12,8,16.13,No
+TCK-10192,2025-09-17,16,Wednesday,Networking,Low,Bengaluru,R. Kulkarni,11,48,32.53,Yes
+TCK-10193,2025-09-18,10,Thursday,Hardware,Medium,Hyderabad,M. Nair,11,24,8.58,Yes
+TCK-10194,2025-09-18,15,Thursday,Networking,Low,Pune,A. Sonavane,11,48,18.41,Yes
+TCK-10195,2025-09-18,9,Thursday,Hardware,Low,Pune,A. Sonavane,11,48,42.32,Yes
+TCK-10196,2025-09-18,15,Thursday,Software,High,Pune,J. Verma,11,8,18.83,No
+TCK-10197,2025-09-18,8,Thursday,Hardware,Medium,Mumbai,J. Verma,12,24,21.45,Yes
+TCK-10198,2025-09-18,18,Thursday,Hardware,Low,Mumbai,S. Iyer,12,48,7.32,Yes
+TCK-10199,2025-09-18,19,Thursday,Networking,High,Hyderabad,J. Verma,11,8,14.18,No
+TCK-10200,2025-09-18,15,Thursday,Hardware,Medium,Remote - US Client,J. Verma,11,24,63.74,No
+TCK-10201,2025-09-19,11,Friday,Cloud Support,High,Mumbai,J. Verma,12,8,21.38,No
+TCK-10202,2025-09-19,12,Friday,Networking,Medium,Pune,A. Sonavane,12,24,18.77,Yes
+TCK-10203,2025-09-19,19,Friday,Hardware,High,Hyderabad,S. Iyer,12,8,20.8,No
+TCK-10204,2025-09-19,9,Friday,Access Management,Medium,Remote - US Client,M. Nair,11,24,36.3,No
+TCK-10205,2025-09-19,10,Friday,Networking,Medium,Bengaluru,M. Nair,11,24,16.42,Yes
+TCK-10206,2025-09-20,15,Saturday,Access Management,Medium,Hyderabad,K. Shah,12,24,29.63,No
+TCK-10207,2025-09-20,17,Saturday,Software,High,Remote - US Client,K. Shah,12,8,14.81,No
+TCK-10208,2025-09-20,12,Saturday,Networking,High,Hyderabad,S. Iyer,12,8,8.56,No
+TCK-10209,2025-09-21,17,Sunday,Cloud Support,Low,Remote - US Client,R. Kulkarni,12,48,86.76,No
+TCK-10210,2025-09-21,14,Sunday,Software,Medium,Pune,R. Kulkarni,12,24,33.36,No
+TCK-10211,2025-09-21,8,Sunday,Cloud Support,Critical,Hyderabad,J. Verma,11,4,7.07,No
+TCK-10212,2025-09-21,15,Sunday,Networking,Medium,Pune,S. Iyer,11,24,53.36,No
+TCK-10213,2025-09-21,20,Sunday,Hardware,Critical,Mumbai,J. Verma,12,4,8.93,No
+TCK-10214,2025-09-22,13,Monday,Networking,Low,Pune,R. Kulkarni,11,48,40.28,Yes
+TCK-10215,2025-09-22,18,Monday,Software,Critical,Hyderabad,R. Kulkarni,12,4,10.74,No
+TCK-10216,2025-09-22,20,Monday,Cloud Support,Medium,Hyderabad,R. Kulkarni,11,24,38.07,No
+TCK-10217,2025-09-22,18,Monday,Hardware,Critical,Remote - US Client,P. Deshmukh,12,4,6.54,No
+TCK-10218,2025-09-22,19,Monday,Hardware,High,Hyderabad,M. Nair,12,8,14.27,No
+TCK-10219,2025-09-22,19,Monday,Software,Low,Hyderabad,M. Nair,11,48,71.72,No
+TCK-10220,2025-09-22,19,Monday,Cloud Support,Low,Pune,P. Deshmukh,11,48,121.25,No
+TCK-10221,2025-09-23,19,Tuesday,Software,Low,Bengaluru,P. Deshmukh,12,48,36.27,Yes
+TCK-10222,2025-09-23,8,Tuesday,Networking,Medium,Pune,M. Nair,12,24,53.07,No
+TCK-10223,2025-09-23,14,Tuesday,Software,Medium,Remote - US Client,K. Shah,11,24,14.96,Yes
+TCK-10224,2025-09-23,16,Tuesday,Networking,Low,Bengaluru,M. Nair,11,48,13.73,Yes
+TCK-10225,2025-09-23,20,Tuesday,Hardware,Low,Mumbai,M. Nair,12,48,73.72,No
+TCK-10226,2025-09-24,13,Wednesday,Hardware,Low,Bengaluru,S. Iyer,11,48,34.8,Yes
+TCK-10227,2025-09-24,16,Wednesday,Networking,Medium,Bengaluru,J. Verma,11,24,2.56,Yes
+TCK-10228,2025-09-24,20,Wednesday,Cloud Support,Low,Mumbai,P. Deshmukh,12,48,45.22,Yes
+TCK-10229,2025-09-24,13,Wednesday,Access Management,Medium,Pune,K. Shah,11,24,3.73,Yes
+TCK-10230,2025-09-24,10,Wednesday,Hardware,Medium,Hyderabad,A. Sonavane,11,24,5.14,Yes
+TCK-10231,2025-09-24,13,Wednesday,Access Management,Medium,Remote - US Client,J. Verma,12,24,17.46,Yes
+TCK-10232,2025-09-24,10,Wednesday,Networking,High,Hyderabad,R. Kulkarni,11,8,21.16,No
+TCK-10233,2025-09-24,19,Wednesday,Hardware,Medium,Remote - US Client,P. Deshmukh,12,24,31.76,No
+TCK-10234,2025-09-24,12,Wednesday,Access Management,Low,Bengaluru,P. Deshmukh,12,48,42.87,Yes
+TCK-10235,2025-09-24,12,Wednesday,Hardware,Medium,Remote - US Client,R. Kulkarni,12,24,11.87,Yes
+TCK-10236,2025-09-24,16,Wednesday,Cloud Support,Low,Mumbai,A. Sonavane,11,48,6.13,Yes
+TCK-10237,2025-09-24,8,Wednesday,Networking,Low,Bengaluru,R. Kulkarni,11,48,25.13,Yes
+TCK-10238,2025-09-24,8,Wednesday,Hardware,Low,Hyderabad,S. Iyer,12,48,10.94,Yes
+TCK-10239,2025-09-24,17,Wednesday,Access Management,Low,Bengaluru,J. Verma,11,48,29.71,Yes
+TCK-10240,2025-09-24,16,Wednesday,Access Management,High,Mumbai,R. Kulkarni,11,8,17.19,No
+TCK-10241,2025-09-25,20,Thursday,Cloud Support,Critical,Bengaluru,A. Sonavane,12,4,10.04,No
+TCK-10242,2025-09-25,12,Thursday,Access Management,Medium,Remote - US Client,J. Verma,11,24,21.02,Yes
+TCK-10243,2025-09-25,10,Thursday,Access Management,Medium,Mumbai,P. Deshmukh,11,24,19.73,Yes
+TCK-10244,2025-09-25,18,Thursday,Hardware,Critical,Pune,M. Nair,12,4,8.92,No
+TCK-10245,2025-09-25,13,Thursday,Hardware,Low,Remote - US Client,M. Nair,11,48,33.4,Yes
+TCK-10246,2025-09-25,18,Thursday,Hardware,Critical,Hyderabad,R. Kulkarni,11,4,10.28,No
+TCK-10247,2025-09-25,20,Thursday,Software,High,Bengaluru,J. Verma,11,8,20.12,No
+TCK-10248,2025-09-25,20,Thursday,Cloud Support,Medium,Hyderabad,J. Verma,12,24,46.02,No
+TCK-10249,2025-09-26,8,Friday,Access Management,Low,Bengaluru,K. Shah,11,48,42.92,Yes
+TCK-10250,2025-09-26,19,Friday,Cloud Support,Low,Remote - US Client,A. Sonavane,12,48,131.16,No
+TCK-10251,2025-09-26,10,Friday,Hardware,Medium,Mumbai,J. Verma,12,24,4.9,Yes
+TCK-10252,2025-09-26,15,Friday,Hardware,Medium,Pune,J. Verma,12,24,5.22,Yes
+TCK-10253,2025-09-26,16,Friday,Hardware,High,Bengaluru,R. Kulkarni,11,8,17.0,No
+TCK-10254,2025-09-26,18,Friday,Hardware,Critical,Bengaluru,S. Iyer,12,4,8.02,No
+TCK-10255,2025-09-26,9,Friday,Networking,Low,Hyderabad,J. Verma,11,48,85.88,No
+TCK-10256,2025-09-27,12,Saturday,Cloud Support,Medium,Bengaluru,S. Iyer,12,24,46.12,No
+TCK-10257,2025-09-27,18,Saturday,Software,High,Remote - US Client,P. Deshmukh,11,8,11.31,No
+TCK-10258,2025-09-27,10,Saturday,Access Management,Low,Hyderabad,M. Nair,12,48,85.47,No
+TCK-10259,2025-09-27,16,Saturday,Software,Medium,Hyderabad,M. Nair,12,24,50.12,No
